@@ -1,0 +1,397 @@
+{
+  "categoria": "games",
+  "data": "2026-11-28",
+  "geradoEm": "2026-11-28T21:45:00-03:00",
+  "janela": { "inicio": "2026-11-27T21:00:00-03:00", "fim": "2026-11-28T21:00:00-03:00" },
+  "observacao": null,
+  "itens": [
+    {
+      "posicao": 1,
+      "slug": "fluxo-w7m-bicampeao-mundial-free-fire-ffws-2026",
+      "titulo": "Fluxo W7M é bicampeã mundial de Free Fire no FFWS 2026",
+      "resumo": "A organização brasileira Fluxo W7M venceu a Grande Final da FFWS 2026 Global Finals em Bangkok, no formato Champion Rush, somando 145 pontos e quatro Booyahs. Com o título, a equipe se tornou bicampeã mundial de Free Fire (também venceu em 2024) e faturou US$ 350 mil de uma bolsa total de US$ 1,2 milhão.",
+      "tipo": "esports",
+      "escopo": "nacional",
+      "confiabilidade": "confirmado",
+      "plataformas": [],
+      "tags": ["free-fire", "esports", "mundial", "brasil"],
+      "dataFato": "2026-11-28",
+      "janelaEstendida": false,
+      "fonte": { "nome": "Mais Esports", "url": "https://maisesports.com.br/free-fire-fluxo-w7m-e-bicampeao-mundial-e-fatura-r-1-9-milhao", "dominio": "maisesports.com.br" },
+      "fontesSecundarias": [
+        { "nome": "Sportskeeda", "url": "https://www.sportskeeda.com/free-fire/news-fluxo-w7m-crowned-champion-ffws-2026-global-finals", "dominio": "sportskeeda.com" },
+        { "nome": "Terra", "url": "https://www.terra.com.br/esportes/fluxo-w7m-conquista-bicampeonato-mundial-de-free-fire,d8ec3e7241837f231546f20f2da68712ziv2wbhe.html", "dominio": "terra.com.br" }
+      ],
+      "nota": 9.3,
+      "justificativa": "Título mundial concreto conquistado por organização brasileira, com ampla cobertura nacional e internacional e resultado datado do dia.",
+      "pesquisador": "radar-esports"
+    },
+    {
+      "posicao": 2,
+      "slug": "gta-6-esgota-estoques-ps5-xbox-mundo",
+      "titulo": "Lançamento de GTA 6 esgota estoques de PS5 e Xbox no mundo todo",
+      "resumo": "O lançamento de GTA VI em 19/11 provocou desabastecimento global de PS5 e Xbox Series, agravado por escassez de chips de memória; a CEO da rede francesa Fnac Darty alertou que os estoques de PS5 na Europa se esgotarão até o fim do ano. No Japão a Sony restringiu a compra do PS5 por loteria para combater cambistas, e em Singapura o console está esgotado em toda a ilha.",
+      "tipo": "noticia",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PS5", "Xbox Series"],
+      "tags": ["gta-6", "hardware", "mercado", "sony", "microsoft"],
+      "dataFato": "2026-11-27",
+      "janelaEstendida": false,
+      "fonte": { "nome": "Washington Post", "url": "https://www.washingtonpost.com/world/2026/11/27/gta-vi-release-has-swept-playstation-5-off-shelves-worldwide/", "dominio": "washingtonpost.com" },
+      "fontesSecundarias": [
+        { "nome": "Pro-Gamer.gg", "url": "https://pro-gamer.gg/fnac-darty-ceo-warns-ps5-stock-shortage-christmas-2026-gta-6/", "dominio": "pro-gamer.gg" },
+        { "nome": "Time News", "url": "https://time.news/gta-vi-release-triggers-global-playstation-5-shortage/", "dominio": "time.news" }
+      ],
+      "nota": 9.0,
+      "justificativa": "Impacto direto e global no mercado de consoles de duas fabricantes, com dados concretos confirmados por fonte secundária que corrobora o relato.",
+      "pesquisador": "radar-empresas-internacionais"
+    },
+    {
+      "posicao": 3,
+      "slug": "pesquisa-abragames-2026-industria-brasileira-games",
+      "titulo": "Pesquisa Abragames 2026 mapeia 1.680 operações de games no Brasil",
+      "resumo": "A Abragames, em parceria com a Go Gamers (SX Group), divulgou prévia da Pesquisa da Indústria Brasileira de Games 2026, apontando cerca de 1.680 operações ativas (estúdios, coletivos e desenvolvedores independentes) e faturamento estimado em R$ 495 milhões, com 66% dos estúdios operando com até cinco pessoas. O jornalista Pedro Zambarda (Drops de Jogos) criticou a metodologia, apontando falta de transparência na amostra, três cenários distintos de faturamento (R$ 373 mi a R$ 617 mi) e ausência de menção às demissões recentes do setor.",
+      "tipo": "noticia",
+      "escopo": "nacional",
+      "confiabilidade": "confirmado",
+      "plataformas": [],
+      "tags": ["industria", "brasil", "abragames", "mercado"],
+      "dataFato": "2026-11-27",
+      "janelaEstendida": false,
+      "fonte": { "nome": "Mercado&Consumo", "url": "https://mercadoeconsumo.com.br/27/11/2026/economia/industria-brasileira-de-games-reune-168-mil-operacoes-e-fatura-r-495-milhoes/", "dominio": "mercadoeconsumo.com.br" },
+      "fontesSecundarias": [
+        { "nome": "Arkade", "url": "https://arkade.com.br/pesquisa-abragames-2026-industria-brasileira-de-games-tem-cerca-de-1-680-operacoes-e-faturamento-estimado-de-r-495-milhoes", "dominio": "arkade.com.br" },
+        { "nome": "Drops de Jogos", "url": "https://dropsdejogos.uai.com.br/noticias/indie/apos-atraso-no-levantamento-anterior-pesquisa-abragames-segue-com-problemas-por-pedro-zambarda/", "dominio": "dropsdejogos.uai.com.br" }
+      ],
+      "nota": 7.8,
+      "justificativa": "Dado estrutural relevante sobre a indústria nacional, de fonte oficial do setor, com repercussão crítica que traz contexto importante ao leitor.",
+      "pesquisador": "radar-empresas-nacionais"
+    },
+    {
+      "posicao": 4,
+      "slug": "hollow-knight-silksong-dlc-sea-of-sorrow-dezembro",
+      "titulo": "Hollow Knight: Silksong confirma DLC gratuita Sea of Sorrow para 11 de dezembro",
+      "resumo": "A Team Cherry anunciou, durante o evento Cherry Time, que a expansão gratuita Sea of Sorrow de Hollow Knight: Silksong chega em 11 de dezembro de 2026 para todas as plataformas, incluindo Xbox Game Pass. A DLC traz novas áreas subaquáticas, chefes, personagens e trilha sonora de Christopher Larkin.",
+      "tipo": "lancamento",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PC", "PS5", "Xbox Series", "Switch"],
+      "tags": ["hollow-knight-silksong", "dlc", "indie", "team-cherry"],
+      "dataFato": "2026-11-27",
+      "janelaEstendida": false,
+      "fonte": { "nome": "Pure Xbox", "url": "https://www.purexbox.com/news/2026/11/hollow-knight-silksongs-sea-of-sorrow-dlc-is-coming-to-xbox-next-month-and-its-free", "dominio": "purexbox.com" },
+      "fontesSecundarias": [
+        { "nome": "KeenGamer", "url": "https://www.keengamer.com/articles/news/hollow-knight-silksong-sea-of-sorrow-dlc-launches-december-11-for-free/", "dominio": "keengamer.com" },
+        { "nome": "Beebom", "url": "https://beebom.com/hollow-knight-silksong-dlc-sea-of-sorrow-release-date-announced/", "dominio": "beebom.com" }
+      ],
+      "nota": 8.0,
+      "justificativa": "Anúncio de data concreta para expansão muito aguardada de um dos jogos indie mais relevantes do ano, com conteúdo substancial e gratuito.",
+      "pesquisador": "radar-lancamentos-internacionais"
+    },
+    {
+      "posicao": 5,
+      "slug": "los-oficializa-saida-feisty-cblol",
+      "titulo": "LOS oficializa saída de Feisty após título do CBLOL e campanha no Worlds",
+      "resumo": "A organização LOS anunciou oficialmente, em 28 de novembro, a saída do mid laner sul-coreano Feisty, peça-chave na conquista do título do CBLOL 2026 e na campanha histórica da equipe no Mundial de League of Legends. Seu contrato expirou em 16 de novembro, e fontes apontam acordo verbal com a GIANTX para disputar a LEC 2027.",
+      "tipo": "esports",
+      "escopo": "nacional",
+      "confiabilidade": "confirmado",
+      "plataformas": [],
+      "tags": ["cblol", "league-of-legends", "transferencia", "lec"],
+      "dataFato": "2026-11-28",
+      "janelaEstendida": false,
+      "fonte": { "nome": "Mais Esports", "url": "https://maisesports.com.br/cblol-2026-los-oficializa-a-saida-de-feisty", "dominio": "maisesports.com.br" },
+      "fontesSecundarias": [
+        { "nome": "Sheep Esports", "url": "https://www.sheepesports.com/pt/articles/sources-feisty-reaches-verbal-agreement-with-giantx/pt", "dominio": "sheepesports.com" }
+      ],
+      "nota": 7.5,
+      "justificativa": "Oficialização de saída de jogador-chave do campeão do CBLOL, com repercussão em fontes especializadas de esports.",
+      "pesquisador": "radar-esports"
+    },
+    {
+      "posicao": 6,
+      "slug": "pgl-major-singapore-2026-stage-2-abertura",
+      "titulo": "G2 vence Liquid e Astralis bate NAVI na abertura do Stage 2 do PGL Major Singapore",
+      "resumo": "No dia 28 de novembro, a G2 venceu a Liquid por 13-8 no Mirage na rodada de abertura do Stage 2 do PGL Major Singapore 2026, encerrando o dia com campanha perfeita de 2-0. A Astralis derrotou a Natus Vincere e a Liquid venceu a Eternal Fire por 19-17 em overtime no Anubis, a partida mais longa do torneio até então.",
+      "tipo": "esports",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PC"],
+      "tags": ["counter-strike", "cs2", "major", "pgl"],
+      "dataFato": "2026-11-28",
+      "janelaEstendida": false,
+      "fonte": { "nome": "HLTV", "url": "https://www.hltv.org/events/9304/pgl-major-singapore-2026-stage-2", "dominio": "hltv.org" },
+      "fontesSecundarias": [
+        { "nome": "Hotspawn", "url": "https://www.hotspawn.com/counter-strike/news/pgl-major-singapore-2026-stage-2-day-1-results", "dominio": "hotspawn.com" },
+        { "nome": "Dust2.us", "url": "https://www.dust2.us/news/80413/liquid-win-barnburner-to-go-1-1-in-pgl-major-singapore-stage-2", "dominio": "dust2.us" }
+      ],
+      "nota": 7.8,
+      "justificativa": "Resultados concretos de etapa relevante de Major de CS2, confirmados por múltiplas fontes especializadas, mas de apelo mais restrito ao público de CS.",
+      "pesquisador": "radar-esports"
+    },
+    {
+      "posicao": 7,
+      "slug": "warframe-atualizacao-tau-dezembro-2026",
+      "titulo": "Warframe anuncia atualização Tau para 9 de dezembro, com novo sistema solar",
+      "resumo": "A Digital Extremes confirmou que a atualização Tau de Warframe chega em 9 de dezembro de 2026, trazendo o primeiro novo sistema solar do jogo (planeta Fornax e sua lua Perita), uma quest de duas horas, carros voadores e um modo de passeio não-combativo com o pet senciente Laika. A diretora criativa Rebecca Ford descreveu o conteúdo como praticamente grande o suficiente para ser uma sequência.",
+      "tipo": "noticia",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PC", "PS5", "Xbox Series", "Switch"],
+      "tags": ["warframe", "atualizacao", "digital-extremes"],
+      "dataFato": "2026-11-27",
+      "janelaEstendida": false,
+      "fonte": { "nome": "PCGamesN", "url": "https://www.pcgamesn.com/warframe/tau-release-date", "dominio": "pcgamesn.com" },
+      "fontesSecundarias": [
+        { "nome": "Urgent News", "url": "https://urgent.news/2026/11/27/digital-extremes-says-warframes-imminent-tau-update-is-practically", "dominio": "urgent.news" }
+      ],
+      "nota": 7.3,
+      "justificativa": "Atualização de peso para jogo com base de jogadores grande e fiel, com data confirmada e conteúdo substancial.",
+      "pesquisador": "radar-lancamentos-internacionais"
+    },
+    {
+      "posicao": 8,
+      "slug": "fluxo-w7m-uniforme-pink-lotus-ea-sports-fc-27",
+      "titulo": "Fluxo W7M lança uniforme Pink Lotus com ASICS e Banco do Brasil no EA SPORTS FC 27",
+      "resumo": "A organização brasileira de esports Fluxo W7M estreou o uniforme Pink Lotus, desenvolvido com a ASICS e patrocinado virtualmente pelo Banco do Brasil, no modo Ultimate Team do EA SPORTS FC 27. A peça pode ser desbloqueada gratuitamente no jogo e também será vendida como produto físico.",
+      "tipo": "esports",
+      "escopo": "nacional",
+      "confiabilidade": "confirmado",
+      "plataformas": [],
+      "tags": ["fifa", "ea-sports-fc", "esports", "patrocinio", "brasil"],
+      "dataFato": "2026-11-27",
+      "janelaEstendida": false,
+      "fonte": { "nome": "Revista Business", "url": "https://revistabusiness.com.br/2026/11/27/fluxo-w7m-leva-uniforme-desenvolvido-com-a-asics-ao-ea-sports-fc-27-e-amplia-presenca-brasileira-no-game/", "dominio": "revistabusiness.com.br" },
+      "fontesSecundarias": [
+        { "nome": "Canal Tadeu Ramos", "url": "https://www.canaltadeuramos.com.br/2026/11/fluxo-w7m-ea-sports-fc-27-uniforme-pink-lotus.html", "dominio": "canaltadeuramos.com.br" },
+        { "nome": "A Cidade ON", "url": "https://www.acidadeon.com/tudoep/epgames/noticias/fluxo-w7m-estreia-no-ea-sports-fc-27-com-novo-uniforme-pink-lotus/", "dominio": "acidadeon.com" }
+      ],
+      "nota": 6.0,
+      "justificativa": "Ação de marketing confirmada por múltiplas fontes, com relevância moderada por envolver organização brasileira em jogo global.",
+      "pesquisador": "radar-empresas-nacionais"
+    },
+    {
+      "posicao": 9,
+      "slug": "build-a-rocket-boy-processo-sabotadores-mindseye",
+      "titulo": "Processo contra suposto sabotador de MindsEye avança na Justiça do Reino Unido",
+      "resumo": "A Build A Rocket Boy, estúdio britânico de MindsEye em processo de administração judicial com cerca de £62 milhões em dívidas, levou à Justiça do Reino Unido uma ação contra supostos sabotadores do jogo, incluindo a agência de influenciadores Ritual Network. Audiência sobre o caso de um YouTuber (CYBERBOI), alvo de ordem de busca domiciliar relacionada ao processo, ocorreu em 26-27 de novembro, com decisão esperada em janeiro de 2027.",
+      "tipo": "noticia",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": [],
+      "tags": ["mindseye", "build-a-rocket-boy", "justica", "influenciadores"],
+      "dataFato": "2026-11-27",
+      "janelaEstendida": false,
+      "fonte": { "nome": "Insider Gaming", "url": "https://insider-gaming.com/build-a-rocket-boy-youtuber/", "dominio": "insider-gaming.com" },
+      "fontesSecundarias": [
+        { "nome": "Zubiqo", "url": "https://zubiqo.com/news/build-a-rocket-boy-takes-ritual-network-to-high-court-over-alleged-mindseye-sabotage-25tedw", "dominio": "zubiqo.com" },
+        { "nome": "N4G", "url": "https://n4g.com/mindseye-build-a-rocket-boy-62m-litigation-biggest-asset", "dominio": "n4g.com" }
+      ],
+      "nota": 6.2,
+      "justificativa": "Desdobramento relevante de disputa entre publisher e criadores de conteúdo, mas é continuidade de processo já em curso, sem decisão final.",
+      "pesquisador": "radar-empresas-internacionais"
+    },
+    {
+      "posicao": 10,
+      "slug": "marvel-rivals-colaboracao-ateez-doomsday",
+      "titulo": "Marvel Rivals anuncia colaboração com ATEEZ e música Doomsday para Temporada 11",
+      "resumo": "A NetEase anunciou que Marvel Rivals terá colaboração com o grupo de K-pop ATEEZ, com a música Doomsday chegando em 4 de dezembro de 2026 dentro da Temporada 11, promovendo o filme Avengers: Doomsday, que estreia em 18 de dezembro. A ação segue modelo similar às colaborações musicais de Overwatch.",
+      "tipo": "noticia",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PC", "PS5", "Xbox Series"],
+      "tags": ["marvel-rivals", "netease", "k-pop", "colaboracao"],
+      "dataFato": "2026-11-28",
+      "janelaEstendida": false,
+      "fonte": { "nome": "Insider Gaming", "url": "https://insider-gaming.com/marvel-rivals-ateez-collab-season-11/", "dominio": "insider-gaming.com" },
+      "fontesSecundarias": [
+        { "nome": "GamesRadar+", "url": "https://www.gamesradar.com/games/third-person-shooter/marvel-rivals-takes-another-page-from-overwatchs-playbook-this-time-with-a-k-pop-collab-promoting-its-avengers-doomsday-season/", "dominio": "gamesradar.com" },
+        { "nome": "GGRecon", "url": "https://www.ggrecon.com/articles/marvel-rivals-ateez-doomsday/", "dominio": "ggrecon.com" }
+      ],
+      "nota": 6.0,
+      "justificativa": "Ação promocional relevante para o live-service de maior crescimento do momento, cruzando com cinema, mas de impacto moderado fora da base de jogadores.",
+      "pesquisador": "radar-lancamentos-internacionais"
+    }
+  ],
+  "tambemNoRadar": [
+    {
+      "slug": "restaurant-rush-together-pastelaria-brasileira-steam",
+      "titulo": "Desenvolvedor brasileiro lança Restaurant Rush Together na Steam",
+      "resumo": "O desenvolvedor independente brasileiro Lucas Candido da Silva lançou Restaurant Rush Together (anteriormente Pastelaria Idle) exclusivamente para PC via Steam durante a Black Friday. O jogo mistura gerenciamento de recursos, preparo de comida em primeira pessoa e multiplayer cooperativo para até dez jogadores, com temática de pastelaria brasileira.",
+      "tipo": "lancamento",
+      "escopo": "nacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PC"],
+      "tags": ["indie", "brasil", "steam", "cooperativo"],
+      "dataFato": "2026-11-27",
+      "janelaEstendida": false,
+      "fonte": { "nome": "Folha do Leste", "url": "https://folhadoleste.com.br/restaurant-rush-together-pastelaria-brasileira-steam/", "dominio": "folhadoleste.com.br" },
+      "fontesSecundarias": [
+        { "nome": "Indie Game Brazil", "url": "https://indiegamebrazil.com/cinco-indies-brasileiros-lancam-novembro-2026/", "dominio": "indiegamebrazil.com" }
+      ],
+      "nota": 5.5,
+      "justificativa": "Lançamento indie nacional confirmado e representativo da produção independente brasileira, mas de visibilidade modesta.",
+      "pesquisador": "radar-empresas-nacionais"
+    },
+    {
+      "slug": "nintendo-pikmin-4-switch-2-bug-carregamento",
+      "titulo": "Nintendo confirma problema de carregamento em Pikmin 4 – Switch 2 Edition",
+      "resumo": "A Nintendo confirmou estar ciente de tempos de carregamento mais longos que o esperado em Pikmin 4 – Nintendo Switch 2 Edition + Dandori Academy, especialmente ao viajar para áreas de superfície, e está preparando uma atualização corretiva. A empresa também investiga lentidão com rede instável e um bug que restringe o alcance do cursor com giroscópio.",
+      "tipo": "noticia",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["Switch 2"],
+      "tags": ["nintendo", "pikmin", "switch-2", "bug"],
+      "dataFato": "2026-11-27",
+      "janelaEstendida": false,
+      "fonte": { "nome": "My Nintendo News", "url": "https://mynintendonews.com/2026/11/27/nintendo-investigating-pikmin-4-switch-2-load-time-issues-and-working-on-fix/", "dominio": "mynintendonews.com" },
+      "fontesSecundarias": [
+        { "nome": "Nintendo Life", "url": "https://www.nintendolife.com/news/2026/11/nintendo-promises-to-fix-the-long-load-times-on-pikmin-4-switch-2-edition", "dominio": "nintendolife.com" }
+      ],
+      "nota": 5.3,
+      "justificativa": "Relevante para a comunidade de Switch 2, mas é problema técnico pontual sem data de correção definida.",
+      "pesquisador": "radar-empresas-internacionais"
+    },
+    {
+      "slug": "subnautica-2-tar-trek-showcase-leap-forward",
+      "titulo": "Krafton/Unknown Worlds revela update Tar Trek de Subnautica 2 em showcase",
+      "resumo": "A Unknown Worlds realizou o showcase Leap Forward em 28/11, exibindo pela primeira vez trailer e gameplay da atualização Tar Trek de Subnautica 2, que chega em acesso antecipado em 1º de dezembro trazendo o FROG Chassis, Tar Delta e rework do Collector Leviathan. O evento também trouxe de volta o Twitch Drop da Seamoth Statue.",
+      "tipo": "lancamento",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PC"],
+      "tags": ["subnautica", "krafton", "acesso-antecipado"],
+      "dataFato": "2026-11-28",
+      "janelaEstendida": false,
+      "fonte": { "nome": "Steam News", "url": "https://store.steampowered.com/news/app/1962700/view/670634371777037443", "dominio": "store.steampowered.com" },
+      "fontesSecundarias": [
+        { "nome": "Output Lag", "url": "https://outputlag.com/news/subnautica-2s-tar-trek-update-lands-december-1-with-a-first-look-november-28/", "dominio": "outputlag.com" },
+        { "nome": "Save Point Mag", "url": "https://savepointmag.com/2026/11/27/subnautica-2-tar-trek-leap-forward-showcase-en/", "dominio": "savepointmag.com" }
+      ],
+      "nota": 5.2,
+      "justificativa": "Movimento de conteúdo relevante para um dos principais jogos em acesso antecipado da Krafton, mas de apelo nichado.",
+      "pesquisador": "radar-empresas-internacionais"
+    },
+    {
+      "slug": "no-mans-sky-qssr-upgrade-ps5",
+      "titulo": "No Man's Sky ganha upgrade visual QSSR no PS5",
+      "resumo": "A Hello Games confirmou que No Man's Sky passará a usar a tecnologia QSSR (upscaling guiado por IA) da Sony no PS5 padrão, substituindo o FSR anterior; um desenvolvedor da Hello Games descreveu a melhoria como 'noite e dia'. O jogo integra a lista inicial de títulos com suporte QSSR da Sony, ao lado de Marvel's Spider-Man 2 e The Finals.",
+      "tipo": "noticia",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PS5"],
+      "tags": ["no-mans-sky", "sony", "upscaling", "hello-games"],
+      "dataFato": "2026-11-28",
+      "janelaEstendida": false,
+      "fonte": { "nome": "Game2Wins News", "url": "https://news.game2wins.com/news/no-mans-skys-qssr-upgrade-on-ps5-is-night-and-day-says-hello-games-developer", "dominio": "news.game2wins.com" },
+      "fontesSecundarias": [
+        { "nome": "TechRadar", "url": "https://www.techradar.com/gaming/new-no-mans-sky-ps5-pro-details-reveal-8k-support", "dominio": "techradar.com" }
+      ],
+      "nota": 5.0,
+      "justificativa": "Melhoria técnica relevante para a comunidade PS5, mas ainda sem data de lançamento exata confirmada.",
+      "pesquisador": "radar-lancamentos-internacionais"
+    },
+    {
+      "slug": "deadlock-hotfix-apollo-baba",
+      "titulo": "Deadlock recebe hotfix emergencial reformulando Apollo e Baba",
+      "resumo": "A Valve lançou um hotfix para Deadlock em 28/11 que reforça Apollo (nova mecânica de Riposte contra ataques corpo-a-corpo, cooldown reduzido) e Baba (cooldowns menores e escalonamento de dano por espírito aumentado), após ambos terem sido enfraquecidos demais na grande atualização de Ação de Graças de 26/11.",
+      "tipo": "noticia",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PC"],
+      "tags": ["deadlock", "valve", "patch", "moba"],
+      "dataFato": "2026-11-28",
+      "janelaEstendida": false,
+      "fonte": { "nome": "PCGamesN", "url": "https://www.pcgamesn.com/deadlock/hotfix-patch-notes-baba-apollo-buffs", "dominio": "pcgamesn.com" },
+      "fontesSecundarias": [
+        { "nome": "Deadlock Tracker", "url": "https://deadlock-tracker.com/news/deadlock-patch-november-26-2026-top-tier-nerfs-apollo-riposte", "dominio": "deadlock-tracker.com" }
+      ],
+      "nota": 4.8,
+      "justificativa": "Patch relevante para a base ativa de Deadlock, mas de interesse nichado em jogo ainda em acesso antecipado.",
+      "pesquisador": "radar-lancamentos-internacionais"
+    },
+    {
+      "slug": "arkheron-acesso-antecipado-game-pass-brasil",
+      "titulo": "Arkheron chega em acesso antecipado ao Brasil via Xbox Game Pass",
+      "resumo": "O jogo de combate 3v3 Arkheron entrou em acesso antecipado em 27 de novembro para PC, Xbox Series X|S e PS5 com crossplay, custando R$ 73,99 no Brasil e disponível no Game Pass Ultimate e PC Game Pass. O título oferece fim de semana de teste gratuito (27 a 29/11) e um sistema Friend Pass que permite jogar com amigos sem compra.",
+      "tipo": "lancamento",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PC", "Xbox Series", "PS5"],
+      "tags": ["arkheron", "game-pass", "acesso-antecipado"],
+      "dataFato": "2026-11-27",
+      "janelaEstendida": false,
+      "fonte": { "nome": "Critical Hits", "url": "https://criticalhits.com.br/games/arkheron-chega-ao-game-pass-e-permite-jogar-com-amigos-sem-compra/", "dominio": "criticalhits.com.br" },
+      "fontesSecundarias": [
+        { "nome": "Arkade", "url": "https://arkade.com.br/arkheron-chega-ao-acesso-antecipado-em-27-de-novembro-por-r-7399-com-fim-de-semana-gratis", "dominio": "arkade.com.br" },
+        { "nome": "Gamers & Games", "url": "https://www.gamersegames.com.br/2026/11/11/arkheron-chega-em-acesso-antecipado-em-27-de-novembro-com-friend-pass-e-fim-de-semana-gratuito/", "dominio": "gamersegames.com.br" }
+      ],
+      "nota": 5.1,
+      "justificativa": "Relevante para o mercado brasileiro por preço e disponibilidade via Game Pass, mas é lançamento internacional sem exclusividade local.",
+      "pesquisador": "radar-lancamentos-nacionais"
+    },
+    {
+      "slug": "ps-plus-premium-desconto-black-friday-2026",
+      "titulo": "PS Plus Premium tem até 33% de desconto na Black Friday 2026",
+      "resumo": "A Sony mantém promoção de Black Friday até 30/11/2026 com até 33% de desconto na assinatura anual do PS Plus Premium (de US$ 160 para US$ 107,19), 25% off em Extra e 20% off em Essential, válida apenas para novos assinantes ou quem não é membro atualmente.",
+      "tipo": "noticia",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PS5", "PS4"],
+      "tags": ["ps-plus", "sony", "promocao", "black-friday"],
+      "dataFato": "2026-11-27",
+      "janelaEstendida": false,
+      "fonte": { "nome": "GGRecon", "url": "https://www.ggrecon.com/articles/ps-plus-black-friday-2026-33-percent-off/", "dominio": "ggrecon.com" },
+      "fontesSecundarias": [
+        { "nome": "Push Square", "url": "https://www.pushsquare.com/news/2026/11/ps-plus-subscriptions-on-sale-now-but-theres-a-big-catch", "dominio": "pushsquare.com" }
+      ],
+      "nota": 4.8,
+      "justificativa": "Promoção comercial relevante para consumidores, mas recorrente e sem caráter de anúncio de produto.",
+      "pesquisador": "radar-lancamentos-internacionais"
+    },
+    {
+      "slug": "fnatic-contrata-minny-valorant",
+      "titulo": "Fnatic anuncia contratação de Minny para o elenco de Valorant",
+      "resumo": "A Fnatic oficializou a assinatura do jogador Minny em 27 de novembro, movimento listado no rastreador de rostermania da VCT 2027. A contratação ocorre em meio à ampla janela de trocas de elenco para a temporada 2027 do circuito competitivo de Valorant.",
+      "tipo": "esports",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PC"],
+      "tags": ["valorant", "fnatic", "transferencia", "vct"],
+      "dataFato": "2026-11-27",
+      "janelaEstendida": false,
+      "fonte": { "nome": "The Spike", "url": "https://www.thespike.gg/valorant/news/vct-2027-roster-changes/9236", "dominio": "thespike.gg" },
+      "fontesSecundarias": [
+        { "nome": "Liquipedia", "url": "https://liquipedia.net/valorant/Player_Transfers/2026/November", "dominio": "liquipedia.net" }
+      ],
+      "nota": 5.0,
+      "justificativa": "Transferência confirmada por rastreador especializado, mas com cobertura jornalística mais limitada em comparação aos demais destaques.",
+      "pesquisador": "radar-esports"
+    },
+    {
+      "slug": "xbox-reforcar-marca-jogos-proprios-2027",
+      "titulo": "Xbox promete reforçar vínculo de marca com jogos próprios a partir de 2027",
+      "resumo": "Matthew Ball, diretor de estratégia da Xbox, respondeu a críticas de fãs sobre a fraca associação entre a marca Xbox e seus próprios jogos, afirmando que mudanças vão ocorrer em 2027. Ball não detalhou se envolverão mais logos em trailers ou campanhas maiores, e reforçou que não há alteração nos planos multiplataforma da Microsoft.",
+      "tipo": "noticia",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["Xbox Series", "PC"],
+      "tags": ["xbox", "microsoft", "marca", "estrategia"],
+      "dataFato": "2026-11-26",
+      "janelaEstendida": true,
+      "fonte": { "nome": "Pure Xbox", "url": "https://www.purexbox.com/news/2026/11/xbox-cso-responds-to-criticism-around-game-branding-promises-to-fix-in-2027", "dominio": "purexbox.com" },
+      "fontesSecundarias": [
+        { "nome": "TweakTown", "url": "https://www.tweaktown.com/news/114944/xbox-says-it-will-fix-how-it-brands-its-own-games-with-changes-rolling-out-in-2027/index.html", "dominio": "tweaktown.com" },
+        { "nome": "GamingBolt", "url": "https://gamingbolt.com/xbox-is-working-on-fixing-its-weakness-at-linking-games-to-its-brand-says-chief-strategist", "dominio": "gamingbolt.com" }
+      ],
+      "nota": 4.3,
+      "justificativa": "Sinaliza mudança de estratégia de marca da Microsoft, mas é declaração sem detalhes concretos e fora da janela principal do dia.",
+      "pesquisador": "radar-empresas-internacionais"
+    }
+  ],
+  "descartados": [
+    { "titulo": "paiN Gaming oficializa saída de três integrantes em reestruturação pós-CBLOL 2026", "motivo": "fato considerado continuidade de processo de reestruturação já noticiado anteriormente (saída do CarioK), sem fato novo suficientemente distinto na janela" },
+    { "titulo": "Estúdio Gravity Well entra em hibernação após não encontrar financiamento", "motivo": "fato de 24/11/2026, fora da janela de referência mesmo com extensão de 48h" }
+  ]
+}
