@@ -1,0 +1,338 @@
+{
+  "categoria": "games",
+  "data": "2026-12-01",
+  "geradoEm": "2026-12-01T21:30:00-03:00",
+  "janela": { "inicio": "2026-11-30T21:00:00-03:00", "fim": "2026-12-01T21:00:00-03:00" },
+  "observacao": null,
+  "itens": [
+    {
+      "posicao": 1,
+      "slug": "furia-lidera-ranking-hltv-fallen-cancela-aposentadoria",
+      "titulo": "FURIA chega ao 1º lugar do ranking mundial da HLTV e FalleN cancela aposentadoria",
+      "resumo": "A FURIA atingiu 1.000 pontos no ranking da HLTV e assumiu o 1º lugar mundial de CS2 em 30 de novembro, após vencer três torneios desde outubro (Thunderpick World Championship, PGL Masters Bucharest e BLAST Rivals Season 2). No mesmo dia, o capitão Gabriel 'FalleN' Toledo, de 35 anos, anunciou que vai reverter a aposentadoria planejada para o fim de 2026 e seguirá jogando pela equipe durante toda a temporada de 2027, motivado pela sequência de títulos e pela estreia iminente no PGL Singapore Major.",
+      "tipo": "esports",
+      "escopo": "nacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PC"],
+      "tags": ["cs2", "furia", "esports", "ranking", "hltv"],
+      "dataFato": "2026-11-30",
+      "janelaEstendida": false,
+      "fonte": { "nome": "HLTV", "url": "https://www.hltv.org/news/46118/fallen-to-continue-playing-after-2026", "dominio": "hltv.org" },
+      "fontesSecundarias": [
+        { "nome": "Critical Hits", "url": "https://criticalhits.com.br/games/esports/furia-chega-a-1-000-pontos-e-lidera-o-ranking-da-hltv-antes-do-major/", "dominio": "criticalhits.com.br" },
+        { "nome": "Dust2", "url": "https://www.dust2.com.br/noticias/79982/furia-volta-a-liderar-ranking-mundial-da-hltv", "dominio": "dust2.com.br" },
+        { "nome": "AntiHype", "url": "https://antihype.com.br/c/games/aposentadoria-fallen-cancelada-furia-2027/", "dominio": "antihype.com.br" },
+        { "nome": "Strafe", "url": "https://www.strafe.com/news/read/fallen-postpones-retirement-and-will-continue-playing-for-furia-in-2027/", "dominio": "strafe.com" },
+        { "nome": "The Loadout", "url": "https://theloadout.com/fallen-reverses-retirement-and-will-play-for-furia-in-2027", "dominio": "theloadout.com" },
+        { "nome": "TVSIM Brasil", "url": "https://tvsimbrasil.com.br/brasil/esportes/noticia/2026/12/01/furia-chega-topo-cs2-fallen-adia-aposentadoria", "dominio": "tvsimbrasil.com.br" }
+      ],
+      "nota": 9.0,
+      "justificativa": "Maior fato esportivo nacional do dia: liderança histórica da FURIA no ranking mundial de CS2 somada à reviravolta pessoal de um dos jogadores mais populares do país, confirmado por múltiplas fontes de peso, incluindo a própria HLTV.",
+      "pesquisador": "radar-esports"
+    },
+    {
+      "posicao": 2,
+      "slug": "quantic-dream-demite-equipe-star-wars-eclipse",
+      "titulo": "Quantic Dream demite equipe de longa data de Star Wars Eclipse",
+      "resumo": "A Quantic Dream (estúdio francês dono dos direitos de Star Wars Eclipse) demitiu desenvolvedores de longa data do projeto como parte de um plano de redundâncias de cerca de 100 pessoas, anunciado após o cancelamento de Spellcasters Chronicles. Cortes atingem QA, ferramentas internas e efeitos visuais; o supervisor líder de VFX Florent Ducasse confirmou no LinkedIn que seu cargo terminou em 1º de dezembro de 2026, após cinco anos no projeto, que segue sem data de lançamento anunciada.",
+      "tipo": "noticia",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": [],
+      "tags": ["quantic-dream", "star-wars", "demissoes", "desenvolvimento"],
+      "dataFato": "2026-12-01",
+      "janelaEstendida": false,
+      "fonte": { "nome": "Star Wars News Net", "url": "https://www.starwarsnewsnet.com/2026/12/star-wars-eclipse-studio-quantic-dream-has-laid-off-long-time-staff-amidst-strikes.html", "dominio": "starwarsnewsnet.com" },
+      "fontesSecundarias": [
+        { "nome": "PSU", "url": "https://www.psu.com/news/star-wars-eclipse-developers-laid-off-as-quantic-dream-prepares-for-redundancies", "dominio": "psu.com" },
+        { "nome": "Niche Gamer", "url": "https://nichegamer.com/quantic-dream-layoffs-affect-star-wars-eclipse-developers/", "dominio": "nichegamer.com" }
+      ],
+      "nota": 8.3,
+      "justificativa": "Movimento corporativo relevante que afeta um projeto de alto perfil ligado à franquia Star Wars, com nomes e datas confirmados por múltiplas fontes especializadas.",
+      "pesquisador": "radar-empresas-internacionais"
+    },
+    {
+      "posicao": 3,
+      "slug": "valve-cancela-steam-next-fest-fevereiro-2027",
+      "titulo": "Valve cancela Steam Next Fest de fevereiro de 2027 por excesso de submissões",
+      "resumo": "A Valve anunciou em 1º de dezembro de 2026 o cancelamento do Steam Next Fest previsto para fevereiro de 2027, citando aumento substancial de submissões de jogos, crescimento de inscrições via Steam Direct e atrasos na aprovação de novos parceiros. Segundo o SteamDB, mais de 29.000 jogos foram lançados na Steam em 2026 até agora, e a última edição do Next Fest teve mais de 8.000 demos, quase o dobro da anterior; a Valve planeja retomar o evento em junho de 2027.",
+      "tipo": "noticia",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PC", "Steam"],
+      "tags": ["valve", "steam", "evento", "indie"],
+      "dataFato": "2026-12-01",
+      "janelaEstendida": false,
+      "fonte": { "nome": "Game Informer", "url": "https://gameinformer.com/2026/12/01/valve-cancels-february-steam-next-fest-to-address-substantial-increase-of-game", "dominio": "gameinformer.com" },
+      "fontesSecundarias": [
+        { "nome": "Digital Trends", "url": "https://www.digitaltrends.com/gaming/valve-cancels-steam-next-fest-as-ai-slop-floods-its-platform/", "dominio": "digitaltrends.com" },
+        { "nome": "Aftermath", "url": "https://aftermath.site/valve-cancel-next-fest-steam/", "dominio": "aftermath.site" }
+      ],
+      "nota": 7.8,
+      "justificativa": "Decisão concreta da Valve com impacto direto no ecossistema indie global, bem documentada com dados numéricos e data precisa.",
+      "pesquisador": "radar-empresas-internacionais"
+    },
+    {
+      "posicao": 4,
+      "slug": "pain-gaming-smiley-head-coach-cblol-2027",
+      "titulo": "paiN Gaming acerta Smiley como head coach para o CBLOL 2027 e mantém Sarkis",
+      "resumo": "A paiN Gaming fechou acordo verbal com o treinador sueco Ludvig 'Smiley' Granquist para ser head coach da equipe de League of Legends no CBLOL 2027, após ele ter liderado a Vivo Keyd Stars no segundo semestre de 2026. Matheus 'Sarkis' Guimarães permanece como assistente técnico, decisão que gerou forte reação crítica na comunidade, com cerca de 86% de sentimento negativo monitorado nas redes.",
+      "tipo": "esports",
+      "escopo": "nacional",
+      "confiabilidade": "confirmado",
+      "plataformas": [],
+      "tags": ["cblol", "lol", "pain-gaming", "esports"],
+      "dataFato": "2026-12-01",
+      "janelaEstendida": false,
+      "fonte": { "nome": "Quenty", "url": "https://quenty.com.br/resumo/1-dezembro-2026/pain-gaming-fecha-com-smiley-como-head-coach-no-cblol-2027-e-mantem-sarkis-na-comissao-tecnica", "dominio": "quenty.com.br" },
+      "fontesSecundarias": [
+        { "nome": "Mais Esports", "url": "https://maisesports.com.br/cblol-2026-smiley-vai-ser-o-novo-tecnico-da-pain-diz-site", "dominio": "maisesports.com.br" }
+      ],
+      "nota": 7.0,
+      "justificativa": "Movimento relevante de uma das principais organizações de esports do país para 2027, confirmado por dois pesquisadores e com repercussão mensurada na comunidade.",
+      "pesquisador": "radar-empresas-nacionais"
+    },
+    {
+      "posicao": 5,
+      "slug": "precos-consoles-brasil-sobem-escassez-memoria-ia",
+      "titulo": "Preços de consoles no Brasil sobem por escassez de memória ligada à IA",
+      "resumo": "Reportagem publicada em 1º de dezembro de 2026 mostra que a demanda por chips de memória RAM para data centers de IA reduziu a oferta para consoles, elevando preços. No Brasil, o PS5 com leitor subiu de R$ 4.499,90 para R$ 5.099,90 (alta de 13,3%) e o PS5 Digital foi de R$ 3.999,90 para R$ 4.599,90; a Microsoft prevê nova duplicação dos preços de memória até o outono de 2027.",
+      "tipo": "noticia",
+      "escopo": "nacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PS5", "Xbox Series", "Switch 2"],
+      "tags": ["consoles", "precos", "mercado", "ia"],
+      "dataFato": "2026-12-01",
+      "janelaEstendida": false,
+      "fonte": { "nome": "Olhar Digital", "url": "https://olhardigital.com.br/2026/12/01/games-e-consoles/preco-dos-consoles-ia-memoria", "dominio": "olhardigital.com.br" },
+      "fontesSecundarias": [],
+      "nota": 7.3,
+      "justificativa": "Fato concreto com impacto direto no bolso do consumidor brasileiro de consoles, com números específicos e datados, ainda que seja mais análise de mercado do que um anúncio pontual.",
+      "pesquisador": "radar-lancamentos-nacionais"
+    },
+    {
+      "posicao": 6,
+      "slug": "fenris-creations-corta-equipe-eve-online",
+      "titulo": "Fenris Creations corta equipe de EVE Online em Reykjavik e propõe demissões em Londres",
+      "resumo": "A Fenris Creations, estúdio responsável por EVE Online, EVE Frontier e EVE Vanguard, confirmou cortes de pessoal em seu escritório de Reykjavik e propôs reduções adicionais em Londres, sujeitas a consulta. A empresa afirma que os cortes afetam principalmente os times de Frontier e Vanguard, com EVE Online 'minimamente afetado', e que os planos de lançamento para 2027 permanecem no caminho certo.",
+      "tipo": "noticia",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PC"],
+      "tags": ["eve-online", "demissoes", "mmo"],
+      "dataFato": "2026-11-30",
+      "janelaEstendida": false,
+      "fonte": { "nome": "MassivelyOP", "url": "https://massivelyop.com/2026/11/30/eve-online-studio-fenris-creations-confirms-staff-reductions-in-reykjavik-and-london/", "dominio": "massivelyop.com" },
+      "fontesSecundarias": [
+        { "nome": "PocketGamer.biz", "url": "https://www.pocketgamer.biz/fenris-creations-cuts-reykjavk-team-and-proposes-london-layoffs/", "dominio": "pocketgamer.biz" },
+        { "nome": "MMORPG.com", "url": "https://www.mmorpg.com/news/layoffs-have-hit-eve-online-developer-fenris-creations-though-2027-plans-remain-on-track-2000139389", "dominio": "mmorpg.com" }
+      ],
+      "nota": 6.8,
+      "justificativa": "Segunda rodada de demissões da Fenris em seis meses, relevante para o ecossistema de MMOs e confirmada por comunicado oficial da empresa.",
+      "pesquisador": "radar-empresas-internacionais"
+    },
+    {
+      "posicao": 7,
+      "slug": "og-rescinde-roster-cs2-pausa-operacoes",
+      "titulo": "OG rescinde contratos do roster de CS2 e pausa operações na modalidade",
+      "resumo": "A organização OG rescindiu os contratos de todo o elenco de CS2 e vai pausar as operações na modalidade, segundo reportagem publicada em 1º de dezembro. A decisão ocorre apenas dois meses após a reconstrução do line-up com Ex3rcice, nut nut e Chucky, que terminou na 142ª posição do ranking mundial; Ex3rcice confirmou sua saída nas redes sociais.",
+      "tipo": "noticia",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PC"],
+      "tags": ["cs2", "og", "esports", "roster"],
+      "dataFato": "2026-12-01",
+      "janelaEstendida": false,
+      "fonte": { "nome": "TalkEsport", "url": "https://www.talkesport.com/news/cs2/og-cs2-roster-released-pauses-operations/", "dominio": "talkesport.com" },
+      "fontesSecundarias": [
+        { "nome": "RUR.rs", "url": "https://rur.rs/2026/12/01/og-navodno-raspusta-sastav-i-povlaci-se-sa-cs2-scene", "dominio": "rur.rs" }
+      ],
+      "nota": 6.7,
+      "justificativa": "Saída de organização tradicional do cenário competitivo de CS2 é fato relevante para o público de esports, bem documentado por mais de uma fonte.",
+      "pesquisador": "radar-esports"
+    },
+    {
+      "posicao": 8,
+      "slug": "pgl-major-singapore-2026-stage-2-define-stage-3",
+      "titulo": "PGL Major Singapore 2026: Stage 2 termina e define vagas do Stage 3, com eliminação da MIBR",
+      "resumo": "O Stage 2 do PGL Major Singapore 2026 foi concluído em 1º de dezembro, com Natus Vincere, 100 Thieves e Nemiga Gaming garantindo as últimas três vagas no Stage 3, ao lado de G2 Esports, FUT Esports, Ninjas in Pyjamas, Astralis e The One. MIBR, FlyQuest e The MongolZ foram eliminados; o Stage 3 ocorre de 2 a 6 de dezembro.",
+      "tipo": "esports",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PC"],
+      "tags": ["cs2", "pgl", "major", "mibr"],
+      "dataFato": "2026-12-01",
+      "janelaEstendida": false,
+      "fonte": { "nome": "Strafe", "url": "https://www.strafe.com/news/read/pgl-singapore-major-2026-stage-2-day-4-final-three-teams-advance-to-stage-3/", "dominio": "strafe.com" },
+      "fontesSecundarias": [
+        { "nome": "Liquipedia", "url": "https://liquipedia.net/counterstrike/PGL/2026/Singapore/Stage_2", "dominio": "liquipedia.net" },
+        { "nome": "Esport.vision", "url": "https://esport.vision/cs2/news/pgl-major-singapore-2026-stage-2-round-5-schedule-december-1", "dominio": "esport.vision" }
+      ],
+      "nota": 6.9,
+      "justificativa": "Resultado de campeonato Major relevante para o calendário competitivo global, com a eliminação da MIBR interessando também ao público brasileiro.",
+      "pesquisador": "radar-esports"
+    },
+    {
+      "posicao": 9,
+      "slug": "krafton-lucro-operacional-cai-36-por-cento-q3-2026",
+      "titulo": "Krafton registra queda de 36% no lucro operacional do 3º trimestre apesar de receita recorde",
+      "resumo": "A Krafton reportou receita de KRW 971,4 bilhões no terceiro trimestre de 2026, alta de 11,6% ano a ano, mas lucro operacional de KRW 225 bilhões, queda de 36% em relação a 2025, atribuída a custos com a gamescom e outras atividades. Nos nove meses do ano, a receita acumulada subiu 51% e o lucro operacional atingiu KRW 1,2 trilhão, recorde para o período, impulsionado pelo crescimento contínuo de PUBG: Battlegrounds.",
+      "tipo": "noticia",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PC", "Steam"],
+      "tags": ["krafton", "pubg", "financeiro", "resultados"],
+      "dataFato": "2026-11-30",
+      "janelaEstendida": true,
+      "fonte": { "nome": "Krafton Press", "url": "https://press.krafton.com/KRAFTON-ANNOUNCES-THIRD-QUARTER-2026-RESULTS", "dominio": "press.krafton.com" },
+      "fontesSecundarias": [
+        { "nome": "TalkEsport", "url": "https://www.talkesport.com/business/krafton-q3-2026-earnings-results-pubg-subnautica-2/", "dominio": "talkesport.com" },
+        { "nome": "Zero1.gg", "url": "https://zero1.gg/news/krafton-q3-2026-sales-rise-operating-profit-falls", "dominio": "zero1.gg" }
+      ],
+      "nota": 6.3,
+      "justificativa": "Resultado financeiro relevante de uma das maiores publishers asiáticas, com fonte primária oficial, embora de menor apelo direto ao público gamer que notícias de produto.",
+      "pesquisador": "radar-empresas-internacionais"
+    },
+    {
+      "posicao": 10,
+      "slug": "mombo-combo-legacy-orube-multiplataforma",
+      "titulo": "Mombo Combo Legacy, do estúdio brasileiro Orube, chega a Xbox, Steam, PS5 e Switch",
+      "resumo": "O estúdio brasileiro Orube Game Studio (Niterói, RJ) lança Mombo Combo Legacy, sequência de Super Mombo Quest, em 2 de dezembro de 2026, simultaneamente em Steam, Xbox One/Series X|S, PlayStation e Nintendo Switch. O jogo de plataforma 2D traz combos de combate, transformações do protagonista e criaturas colecionáveis chamadas Orumons.",
+      "tipo": "lancamento",
+      "escopo": "nacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["Steam", "Xbox Series", "PS5", "Switch"],
+      "tags": ["lancamento", "estudio-brasileiro", "plataforma"],
+      "dataFato": "2026-12-02",
+      "janelaEstendida": true,
+      "fonte": { "nome": "Steam", "url": "https://store.steampowered.com/app/4194840/Mombo_Combo_Legacy/", "dominio": "store.steampowered.com" },
+      "fontesSecundarias": [
+        { "nome": "Xbox", "url": "https://www.xbox.com/en-us/games/store/mombo-combo-legacy/9PN8N0XZMLZG", "dominio": "xbox.com" },
+        { "nome": "Indústria de Jogos", "url": "https://www.industriadejogos.com.br/estudio/orube-game-studio/", "dominio": "industriadejogos.com.br" },
+        { "nome": "Folha do Leste", "url": "https://folhadoleste.com.br/xbox-lancamentos-30-novembro-4-dezembro-2026/", "dominio": "folhadoleste.com.br" }
+      ],
+      "nota": 6.6,
+      "justificativa": "Lançamento concreto de estúdio genuinamente brasileiro em múltiplas plataformas simultaneamente, reforçando a cota de conteúdo nacional de qualidade na edição.",
+      "pesquisador": "radar-lancamentos-nacionais"
+    }
+  ],
+  "tambemNoRadar": [
+    {
+      "slug": "poby-desiste-red-canids-fica-navi",
+      "titulo": "Poby desiste da RED Canids e permanece no banco da NAVI em 2027",
+      "resumo": "O mid laner sul-coreano Poby encerrou as negociações com a RED Canids para o CBLOL 2027 e optou por permanecer como reserva da NAVI, time europeu onde tem contrato até novembro de 2027, por razões salariais. A decisão deixa em dúvida a vinda do ADC Wayne e mantém a RED Canids com apenas zynts garantido no elenco para a próxima temporada.",
+      "tipo": "noticia",
+      "escopo": "nacional",
+      "confiabilidade": "confirmado",
+      "plataformas": [],
+      "tags": ["cblol", "lol", "red-canids", "mercado"],
+      "dataFato": "2026-11-30",
+      "janelaEstendida": false,
+      "fonte": { "nome": "Quenty", "url": "https://quenty.com.br/resumo/30-novembro-2026/poby-desiste-da-red-canids-e-fica-no-banco-da-navi-em-2027-o-que-muda-para-o-cblol-e-para-wayne", "dominio": "quenty.com.br" },
+      "fontesSecundarias": [],
+      "nota": 5.8,
+      "justificativa": "Movimentação de mercado relevante para o CBLOL 2027, mas com fonte única e impacto mais restrito ao nicho de LoL competitivo nacional.",
+      "pesquisador": "radar-esports"
+    },
+    {
+      "slug": "g2-esports-roster-lol-2027-caps",
+      "titulo": "G2 Esports revela roster de 2027 para LoL com Caps escolhendo os companheiros",
+      "resumo": "A G2 Esports anunciou oficialmente, em 30 de novembro, o roster de League of Legends para 2027, com Caps definindo a composição ao lado de Hans Sama, além das chegadas de Lynca (top) e SHFT Rooster (jungle) e a manutenção de Mikyx. O anúncio foi feito pela conta oficial de LoL da organização nas redes sociais.",
+      "tipo": "noticia",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PC"],
+      "tags": ["lol", "g2-esports", "roster"],
+      "dataFato": "2026-11-30",
+      "janelaEstendida": false,
+      "fonte": { "nome": "Yahoo Sports", "url": "https://sports.yahoo.com/general/articles/g2-esports-reveals-2027-league-030357969.html", "dominio": "sports.yahoo.com" },
+      "fontesSecundarias": [],
+      "nota": 5.5,
+      "justificativa": "Movimentação relevante de uma das maiores organizações de LoL, mas com cobertura ainda limitada e menor apelo ao público brasileiro em comparação aos itens do TOP 10.",
+      "pesquisador": "radar-esports"
+    },
+    {
+      "slug": "hela-of-mice-and-magic-lancamento-game-pass",
+      "titulo": "Hela: of Mice & Magic chega ao Xbox Game Pass em lançamento day one",
+      "resumo": "Hela: of Mice & Magic, aventura de mundo aberto em terceira pessoa inspirada no folclore escandinavo, foi lançado em 1º de dezembro de 2026 simultaneamente para PS5, Xbox Series X|S, Switch 2 e PC, entrando no Xbox Game Pass como título day one. O jogo recebeu recepção 'Strong' nos agregadores de crítica, com média de 76-78.",
+      "tipo": "lancamento",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PS5", "Xbox Series", "Switch 2", "PC"],
+      "tags": ["lancamento", "game-pass", "mundo-aberto"],
+      "dataFato": "2026-12-01",
+      "janelaEstendida": false,
+      "fonte": { "nome": "Pure Xbox", "url": "https://www.purexbox.com/news/2026/12/eight-xbox-games-are-releasing-today-including-two-new-additions-to-xbox-game-pass-december-1", "dominio": "purexbox.com" },
+      "fontesSecundarias": [
+        { "nome": "Windows Forum", "url": "https://windowsforum.com/news/xbox-game-pass-december-1-2026-hela-and-the-outlast-trials-arrive-tier-access-explained.453691/", "dominio": "windowsforum.com" },
+        { "nome": "Metacritic", "url": "https://www.metacritic.com/game/hela-of-mice-and-magic/", "dominio": "metacritic.com" }
+      ],
+      "nota": 6.4,
+      "justificativa": "Lançamento multiplataforma confirmado com entrada simultânea no Game Pass, relevante para o calendário de dezembro, mas de menor repercussão que os destaques do TOP 10.",
+      "pesquisador": "radar-lancamentos-internacionais"
+    },
+    {
+      "slug": "ps-plus-essential-dezembro-2026",
+      "titulo": "PS Plus Essential de dezembro traz Tony Hawk's Pro Skater 3+4, Dragon Ball Xenoverse 2 e Amnesia: The Bunker",
+      "resumo": "A Sony liberou os três jogos mensais do PS Plus Essential de dezembro de 2026 a partir de 1º de dezembro: Tony Hawk's Pro Skater 3+4, Dragon Ball Xenoverse 2 e Amnesia: The Bunker. Os assinantes têm até 4 de janeiro para resgatar os títulos, todos jogáveis também em PS4.",
+      "tipo": "lancamento",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PS5", "PS4"],
+      "tags": ["ps-plus", "sony", "catalogo"],
+      "dataFato": "2026-12-01",
+      "janelaEstendida": false,
+      "fonte": { "nome": "TheGamer", "url": "https://www.thegamer.com/every-game-ps-plus-december-2026/", "dominio": "thegamer.com" },
+      "fontesSecundarias": [
+        { "nome": "ScreenRant", "url": "https://screenrant.com/playstation-plus-december-2026-games-ps4-perk/", "dominio": "screenrant.com" },
+        { "nome": "Windows Report", "url": "https://windowsreport.com/ps-plus-december-2026-games-lineup-revealed/", "dominio": "windowsreport.com" }
+      ],
+      "nota": 6.6,
+      "justificativa": "Atualização mensal de serviço com título de peso (Tony Hawk 3+4), relevante para assinantes, mas previsível e sem ineditismo.",
+      "pesquisador": "radar-lancamentos-internacionais"
+    },
+    {
+      "slug": "dune-awakening-expansao-blood-and-ice",
+      "titulo": "Dune: Awakening lança expansão gratuita Blood and Ice",
+      "resumo": "A Funcom lançou em 1º de dezembro de 2026 a expansão gratuita 'Blood and Ice' para Dune: Awakening, levando os jogadores ao norte congelado de Arrakis com cerca de 35 horas de novo conteúdo de progressão. A atualização inclui novos eventos, modo single-player offline, transferência de personagens e crossplay completo.",
+      "tipo": "lancamento",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PC", "Steam"],
+      "tags": ["dune-awakening", "expansao", "funcom"],
+      "dataFato": "2026-12-01",
+      "janelaEstendida": false,
+      "fonte": { "nome": "Steam", "url": "https://store.steampowered.com/news/app/1172710/view/714542561332560354", "dominio": "store.steampowered.com" },
+      "fontesSecundarias": [
+        { "nome": "Dune Awakening", "url": "https://duneawakening.com/news/free-blood-and-ice-expansion/", "dominio": "duneawakening.com" },
+        { "nome": "RPG Site", "url": "https://www.rpgsite.net/news/21662-dune-awakening-blood-ice-expansion-free-dlc-release-date", "dominio": "rpgsite.net" }
+      ],
+      "nota": 6.1,
+      "justificativa": "Expansão gratuita relevante para base ativa de jogadores, mas de alcance mais restrito ao público já engajado com o título.",
+      "pesquisador": "radar-lancamentos-internacionais"
+    },
+    {
+      "slug": "pixel-vs-pixel-lanca-grid-and-loot",
+      "titulo": "Pixel vs Pixel lança RPG Grid & Loot no Steam",
+      "resumo": "O estúdio brasileiro Pixel vs Pixel, sediado em São Paulo, lançou oficialmente no Steam o RPG casual por turnos 'Grid & Loot' em 1º de dezembro de 2026. O jogo usa um sistema de combate resolvido em grade 3x3 com um clique, e é o sexto título do estúdio.",
+      "tipo": "lancamento",
+      "escopo": "nacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PC", "Steam"],
+      "tags": ["lancamento", "estudio-brasileiro", "rpg"],
+      "dataFato": "2026-12-01",
+      "janelaEstendida": false,
+      "fonte": { "nome": "Steam", "url": "https://store.steampowered.com/app/5430350/Grid__Loot/", "dominio": "store.steampowered.com" },
+      "fontesSecundarias": [
+        { "nome": "Indústria de Jogos", "url": "https://www.industriadejogos.com.br/estudio/pixel-vs-pixel/", "dominio": "industriadejogos.com.br" },
+        { "nome": "Steam Statistics", "url": "https://steamstatistics.com/pt-BR/games/grid-loot", "dominio": "steamstatistics.com" }
+      ],
+      "nota": 5.2,
+      "justificativa": "Lançamento legítimo e confirmado de estúdio nacional, mas de alcance comercial modesto diante dos demais destaques da edição.",
+      "pesquisador": "radar-empresas-nacionais"
+    }
+  ],
+  "descartados": [
+    { "titulo": "Banishers: Ghosts of New Eden sai do Xbox Game Pass", "motivo": "fato de baixo impacto noticioso (saída de catálogo sem anúncio oficial dedicado) frente aos demais candidatos da janela" }
+  ]
+}
