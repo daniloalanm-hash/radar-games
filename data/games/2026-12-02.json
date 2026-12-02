@@ -1,0 +1,401 @@
+{
+  "categoria": "games",
+  "data": "2026-12-02",
+  "geradoEm": "2026-12-02T21:00:00-03:00",
+  "janela": { "inicio": "2026-12-01T21:00:00-03:00", "fim": "2026-12-02T21:00:00-03:00" },
+  "observacao": null,
+  "itens": [
+    {
+      "posicao": 1,
+      "slug": "xbox-perto-de-vender-arkane-lyon-blade-adiado-2028",
+      "titulo": "Xbox está perto de vender Arkane Lyon sem ser para a Ubisoft; Marvel's Blade adiado para 2028",
+      "resumo": "Segundo reportagem do The Verge publicada em 2 de dezembro, a Microsoft está perto de fechar a venda do estúdio Arkane Lyon, descartando Ubisoft e um management buyout — o comprador ainda não foi identificado publicamente. O acordo deve ser assinado após o fim da consulta sindical, no fim de dezembro, e Marvel's Blade teria sido adiado para 2028.",
+      "tipo": "rumor",
+      "escopo": "internacional",
+      "confiabilidade": "rumor",
+      "plataformas": ["PC", "Xbox Series"],
+      "tags": ["microsoft", "arkane", "aquisicao", "marvels-blade"],
+      "dataFato": "2026-12-02",
+      "janelaEstendida": false,
+      "fonte": { "nome": "Video Games Chronicle", "url": "https://www.videogameschronicle.com/news/xbox-is-reportedly-close-to-selling-arkane-lyon-saving-the-studio-and-its-blade-game/", "dominio": "videogameschronicle.com" },
+      "fontesSecundarias": [
+        { "nome": "Outputlag", "url": "https://outputlag.com/news/microsoft-passes-on-ubisofts-arkane-lyon-bid-and-nears-a-deal-with-a-buyer-it-hasnt-named-a-report-says/", "dominio": "outputlag.com" },
+        { "nome": "The Geek", "url": "https://thegeek.games/2026/12/02/arkane-lyon-potential-buyer-marvels-blade/", "dominio": "thegeek.games" }
+      ],
+      "nota": 8.3,
+      "justificativa": "Maior repercussão do dia: envolve o futuro de um estúdio histórico, o destino de um jogo AAA e desdobra uma novela de meses sobre a Xbox. Fica no topo mesmo sendo rumor pelo impacto e pela credibilidade das fontes (The Verge).",
+      "pesquisador": "radar-empresas-internacionais"
+    },
+    {
+      "posicao": 2,
+      "slug": "yager-development-pedido-insolvencia-berlim",
+      "titulo": "Yager Development, criadora de Spec Ops: The Line, entra com pedido de insolvência preliminar",
+      "resumo": "O tribunal de Charlottenburg, em Berlim, determinou medidas de insolvência preliminar para a Yager Development em 26 de novembro, afetando cerca de 80 funcionários; a notícia ganhou ampla cobertura internacional em 1-2 de dezembro. A Tencent é acionista majoritária desde 2021; projetos de co-desenvolvimento como Dune: Awakening e Exoborne não são afetados.",
+      "tipo": "noticia",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PC", "PS5", "Xbox Series"],
+      "tags": ["insolvencia", "tencent", "estudio", "demissoes"],
+      "dataFato": "2026-11-26",
+      "janelaEstendida": true,
+      "fonte": { "nome": "Heise Online", "url": "https://www.heise.de/en/news/Yager-Berlin-s-Spec-Ops-studio-files-for-insolvency-11543849.html", "dominio": "heise.de" },
+      "fontesSecundarias": [
+        { "nome": "Inven Global", "url": "https://www.invenglobal.com/articles/29283/yager-development-files-for-insolvency-in-berlin", "dominio": "invenglobal.com" },
+        { "nome": "GamesWirtschaft", "url": "https://www.gameswirtschaft.de/wirtschaft/yager-insolvenzantrag-berlin-301126/", "dominio": "gameswirtschaft.de" }
+      ],
+      "nota": 7.6,
+      "justificativa": "Impacto relevante para a indústria: estúdio histórico em dificuldade, sob a Tencent, com 80 empregos em risco. Perde um pouco de força por ser fato de 26/11 que ganhou tração só agora.",
+      "pesquisador": "radar-empresas-internacionais"
+    },
+    {
+      "posicao": 3,
+      "slug": "carta-13-times-valve-receita-major-cs2",
+      "titulo": "13 times de CS2 enviam carta à Valve contestando modelo de receita do Major",
+      "resumo": "Treze organizações — entre elas NIP, HEROIC, FlyQuest, Imperial e Nemiga — enviaram carta à Valve classificando o atual modelo de distribuição de receita dos Majors como 'insustentável'. Pedem que todo o share de 50% destinado à comunidade vá para times e jogadores, citando ganhos de apenas US$ 30 mil a US$ 70 mil por estágio do PGL Major Singapore 2026.",
+      "tipo": "esports",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PC"],
+      "tags": ["cs2", "valve", "esports", "major"],
+      "dataFato": "2026-12-02",
+      "janelaEstendida": false,
+      "fonte": { "nome": "HLTV", "url": "https://www.hltv.org/news/46110/13-singapore-major-teams-write-letter-to-valve-over-major-revenue-system-we-believe-the-current-model-is-not-sustainable", "dominio": "hltv.org" },
+      "fontesSecundarias": [
+        { "nome": "Dust2", "url": "https://www.dust2.in/news/80585/13-teams-from-the-singapore-major-write-a-letter-to-valve", "dominio": "dust2.in" },
+        { "nome": "TalkEsport", "url": "https://www.talkesport.com/news/cs2/cs2-singapore-major-teams-letter-valve-major-revenue-stickers/", "dominio": "talkesport.com" }
+      ],
+      "nota": 7.5,
+      "justificativa": "Movimento coletivo inédito de organizações de CS2 que pode mudar o modelo econômico dos Majors, tema de alto interesse para a cena competitiva.",
+      "pesquisador": "radar-esports"
+    },
+    {
+      "posicao": 4,
+      "slug": "embratur-abragames-brasil-ta-pra-game-ministerio-cultura",
+      "titulo": "Embratur e Abragames lançam 4ª edição do Brasil Tá Pra Game com parceria inédita do Ministério da Cultura",
+      "resumo": "A Embratur e a Abragames lançaram em São Paulo a quarta edição do prêmio Brasil Tá Pra Game, com R$ 190 mil em prêmios para jogos que retratem a cultura brasileira. A novidade é a parceria com o Ministério da Cultura, que vai criar a plataforma Game Brasil para catalogar a produção nacional; inscrições gratuitas vão de 7/12/2026 a 29/1/2027.",
+      "tipo": "noticia",
+      "escopo": "nacional",
+      "confiabilidade": "confirmado",
+      "plataformas": [],
+      "tags": ["brasil", "premio", "fomento", "cultura"],
+      "dataFato": "2026-12-02",
+      "janelaEstendida": false,
+      "fonte": { "nome": "Nos Bastidores", "url": "https://nosbastidores.com.br/brasil-ta-pra-game-abre-inscricoes-com-r-190-mil-em-premios-para-jogos-que-mostram-a-cultura-brasileira/", "dominio": "nosbastidores.com.br" },
+      "fontesSecundarias": [
+        { "nome": "Pichau Arena", "url": "https://www.pichauarena.com.br/games/brasil-ta-pra-game-edicao-mil-premios/", "dominio": "pichauarena.com.br" }
+      ],
+      "nota": 7.4,
+      "justificativa": "Política pública relevante para o setor nacional, com participação inédita do Ministério da Cultura e impacto direto no fomento de estúdios brasileiros.",
+      "pesquisador": "radar-empresas-nacionais"
+    },
+    {
+      "posicao": 5,
+      "slug": "canaltech-abragames-17-mil-estudios-495-milhoes",
+      "titulo": "Brasil tem 1,7 mil operações de games e fatura R$ 495 milhões, apontam Abragames e Go Gamers",
+      "resumo": "Pesquisa da Abragames em parceria com a Go Gamers mapeou cerca de 1.680 operações de desenvolvimento de games no Brasil — estúdios formalizados, coletivos e autônomos — com faturamento estimado de R$ 495 milhões, crescimento de 61% frente à edição anterior (1.042 estúdios em 2024). O levantamento mostra que 66% dos estúdios têm até cinco pessoas e quase um terço começou a operar a partir de 2024.",
+      "tipo": "noticia",
+      "escopo": "nacional",
+      "confiabilidade": "confirmado",
+      "plataformas": [],
+      "tags": ["brasil", "mercado", "abragames", "estudios"],
+      "dataFato": "2026-12-02",
+      "janelaEstendida": false,
+      "fonte": { "nome": "Canaltech", "url": "https://canaltech.com.br/games/brasil-ja-tem-17-mil-estudios-e-fatura-r-495-milhoes-com-desenvolvimento-de-games/", "dominio": "canaltech.com.br" },
+      "fontesSecundarias": [
+        { "nome": "PSX Brasil", "url": "https://psxbrasil.com.br/abragames-brasil-tem-cerca-de-17-mil-operacoes-de-desenvolvimento-de-games/", "dominio": "psxbrasil.com.br" },
+        { "nome": "Pichau Arena", "url": "https://www.pichauarena.com.br/games/abragames-desenvolver-games-brasil-dinheiro/", "dominio": "pichauarena.com.br" }
+      ],
+      "nota": 7.2,
+      "justificativa": "Retrato atualizado e relevante do tamanho da indústria nacional, com crescimento expressivo frente à edição anterior da pesquisa.",
+      "pesquisador": "radar-empresas-nacionais"
+    },
+    {
+      "posicao": 6,
+      "slug": "furia-vence-nip-avanca-pgl-major-singapore-2026",
+      "titulo": "FURIA vence NIP 2-0 e avança no PGL Major Singapore 2026; Legacy busca reabilitação",
+      "resumo": "A FURIA venceu a Ninjas in Pyjamas por 2-0 na abertura do Stage 3 do PGL Major Singapore 2026 e avançou para enfrentar a Natus Vincere nas oitavas de final, em busca do 2-0 geral. A Legacy, outra brasileira no torneio, perdeu sua estreia no Stage 3 e enfrentará a BetBoom para evitar eliminação.",
+      "tipo": "esports",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PC"],
+      "tags": ["cs2", "furia", "legacy", "major", "esports"],
+      "dataFato": "2026-12-02",
+      "janelaEstendida": false,
+      "fonte": { "nome": "Dust2", "url": "https://www.dust2.com.br/noticias/80572/furia-e-legacy-conhecem-proximas-adversarias-no-major", "dominio": "dust2.com.br" },
+      "fontesSecundarias": [
+        { "nome": "HLTV", "url": "https://www.hltv.org/matches/2400770/furia-vs-natus-vincere-pgl-major-singapore-2026", "dominio": "hltv.org" },
+        { "nome": "HLTV", "url": "https://www.hltv.org/news/46147/furia-to-face-navi-as-round-2-matches-are-set", "dominio": "hltv.org" }
+      ],
+      "nota": 7.0,
+      "justificativa": "Resultado de alto interesse para o público brasileiro de CS2, com duas equipes nacionais ainda vivas no Major mais importante do ano.",
+      "pesquisador": "radar-esports"
+    },
+    {
+      "posicao": 7,
+      "slug": "valve-cancela-steam-next-fest-fevereiro-2027",
+      "titulo": "Valve cancela edição de fevereiro de 2027 do Steam Next Fest por excesso de submissões",
+      "resumo": "A Valve anunciou o cancelamento do Steam Next Fest de fevereiro de 2027 (22/02 a 01/03), citando atrasos no processo de revisão causados pelo aumento expressivo de jogos e demos submetidos. Não haverá evento substituto; a próxima edição está agendada para 14-21 de junho de 2027, e desenvolvedores já inscritos serão removidos automaticamente da lista.",
+      "tipo": "noticia",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PC", "Steam"],
+      "tags": ["valve", "steam", "steam-next-fest", "indie"],
+      "dataFato": "2026-12-01",
+      "janelaEstendida": true,
+      "fonte": { "nome": "Video Games Chronicle", "url": "https://www.videogameschronicle.com/news/valve-has-cancelled-its-february-2027-steam-next-fest-so-it-can-take-time-to-improve-how-it-works/", "dominio": "videogameschronicle.com" },
+      "fontesSecundarias": [
+        { "nome": "VideoCardz", "url": "https://videocardz.com/newz/valve-cancels-february-2027-steam-next-fest-following-surge-in-game-submissions", "dominio": "videocardz.com" },
+        { "nome": "Tom's Hardware", "url": "https://www.tomshardware.com/video-games/valve-cancels-steams-february-2027-next-fest-as-it-faces-deluge-of-ai-generated-games-platform-promises-to-make-improvements-to-event-format", "dominio": "tomshardware.com" }
+      ],
+      "nota": 6.8,
+      "justificativa": "Afeta diretamente desenvolvedores indie que dependem do evento para visibilidade; sintoma do crescimento descontrolado de submissões na Steam, incluindo jogos gerados por IA.",
+      "pesquisador": "radar-empresas-internacionais"
+    },
+    {
+      "posicao": 8,
+      "slug": "twitch-ceo-dan-clancy-anuncia-saida",
+      "titulo": "CEO da Twitch, Dan Clancy, anuncia saída do cargo",
+      "resumo": "Dan Clancy anunciou que deixará o cargo de CEO da Twitch após quase quatro anos na função, por meio de post no blog oficial da empresa e em sua conta no X. Nenhum sucessor foi nomeado; Clancy permanecerá no cargo até a chegada de um substituto.",
+      "tipo": "noticia",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": [],
+      "tags": ["twitch", "streaming", "executivos"],
+      "dataFato": "2026-12-02",
+      "janelaEstendida": false,
+      "fonte": { "nome": "Dexerto", "url": "https://www.dexerto.com/twitch/twitch-ceo-dan-clancy-says-hes-stepping-down-and-plans-to-stream-more-3433458/", "dominio": "dexerto.com" },
+      "fontesSecundarias": [
+        { "nome": "The Hollywood Reporter", "url": "https://www.hollywoodreporter.com/business/digital/twitch-ceo-dan-clancy-out-livestream-platform-1236767561/", "dominio": "hollywoodreporter.com" },
+        { "nome": "Inven Global", "url": "https://www.invenglobal.com/articles/29418/dan-clancy-to-step-down-as-twitch-ceo-after-nearly-four-years", "dominio": "invenglobal.com" }
+      ],
+      "nota": 6.7,
+      "justificativa": "Mudança de liderança na maior plataforma de streaming de games, com impacto direto no ecossistema de criadores de conteúdo.",
+      "pesquisador": "radar-lancamentos-internacionais"
+    },
+    {
+      "posicao": 9,
+      "slug": "riot-games-arena-sao-paulo-2-anunciada",
+      "titulo": "Riot Games anuncia segunda arena de esports em São Paulo para CBLOL e VCT",
+      "resumo": "A Riot Games anunciou a construção da Riot Games Arena São Paulo 2, na Barra Funda, com inauguração prevista para 14 de janeiro de 2027, durante o VCT Americas Kickoff. A nova estrutura permitirá operações simultâneas de VCT e CBLOL nos mesmos finais de semana, com venda de ingressos do VCT a partir de 15 de dezembro de 2026.",
+      "tipo": "esports",
+      "escopo": "nacional",
+      "confiabilidade": "confirmado",
+      "plataformas": [],
+      "tags": ["riot-games", "cblol", "valorant", "arena", "esports"],
+      "dataFato": "2026-12-02",
+      "janelaEstendida": false,
+      "fonte": { "nome": "Gamers & Games", "url": "https://www.gamersegames.com.br/2026/12/02/riot-games-arena-sao-paulo-2-e-anunciada-com-plateia-para-2027/", "dominio": "gamersegames.com.br" },
+      "fontesSecundarias": [
+        { "nome": "Pichau Arena", "url": "https://www.pichauarena.com.br/valorant/riot-games-anuncia-nova-arena/", "dominio": "pichauarena.com.br" },
+        { "nome": "J-WAVE", "url": "https://www.jwave.com.br/2026/12/riot-games-anuncia-segunda-arena-em-sao-paulo-para-receber-vct-americas-e-cblol-em-2027/", "dominio": "jwave.com.br" }
+      ],
+      "nota": 6.9,
+      "justificativa": "Investimento relevante em infraestrutura de esports no Brasil, com impacto direto no calendário de CBLOL e VCT a partir de 2027.",
+      "pesquisador": "radar-lancamentos-nacionais"
+    },
+    {
+      "posicao": 10,
+      "slug": "ence-marca-comprada-investidores-suecos",
+      "titulo": "ENCE tem marca comprada por investidores suecos após falência",
+      "resumo": "A marca ENCE foi comprada da massa falida por mais de €100.000 por um grupo de investidores suecos, articulado pelo ex-jogador Dennis 'walle' Wallenberg, um mês após a antiga organização entrar em processo de falência. O negócio inclui nome, logo, marcas registradas e contas de redes sociais; um retorno ao CS2 é visto como 'muito provável'.",
+      "tipo": "noticia",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PC"],
+      "tags": ["cs2", "ence", "falencia", "esports"],
+      "dataFato": "2026-12-02",
+      "janelaEstendida": false,
+      "fonte": { "nome": "HLTV", "url": "https://www.hltv.org/news/46150/ence-brand-sold-to-swedish-ownership", "dominio": "hltv.org" },
+      "fontesSecundarias": [
+        { "nome": "Pley", "url": "https://pley.gg/cs2/ence-brand-sold-to-swedish-group-cs-return-very-likely/", "dominio": "pley.gg" },
+        { "nome": "WiseVoter", "url": "https://wisevoter.com/world/2026/12/02/swedish-investors-buy-ence-esports-brand-bankruptcy", "dominio": "wisevoter.com" }
+      ],
+      "nota": 6.5,
+      "justificativa": "Desfecho relevante de uma das falências mais notórias da cena de CS2 em 2026, reabrindo a possibilidade de retorno da marca à competição.",
+      "pesquisador": "radar-esports"
+    }
+  ],
+  "tambemNoRadar": [
+    {
+      "slug": "spcine-gamer-plataforma-demos-nuuvem",
+      "titulo": "Spcine anuncia plataforma Spcine Gamer em parceria com a Nuuvem para demos de jogos paulistanos",
+      "resumo": "A Spcine, empresa pública de fomento ao audiovisual de São Paulo, anunciou a plataforma Spcine Gamer, desenvolvida com a Nuuvem, usando tecnologia webgaming que permite jogar demos de games paulistanos direto do navegador, sem download ou cadastro. Apresentada na CCXP26, a iniciativa prevê edital para financiar até 50 demos no primeiro trimestre de 2027.",
+      "tipo": "noticia",
+      "escopo": "nacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PC"],
+      "tags": ["brasil", "spcine", "nuuvem", "fomento"],
+      "dataFato": "2026-12-02",
+      "janelaEstendida": false,
+      "fonte": { "nome": "Geek Blast", "url": "https://www.geekblast.com.br/2026/12/spcine-gamer-plataforma-jogos-independentes.html", "dominio": "geekblast.com.br" },
+      "fontesSecundarias": [
+        { "nome": "GameVicio", "url": "https://www.gamevicio.com/noticias/2026/12/spcine-gamer-nuuvem-plataforma-jogos-gratuitos/", "dominio": "gamevicio.com" }
+      ],
+      "nota": 6.3,
+      "justificativa": "Iniciativa de fomento interessante para estúdios paulistanos, mas de alcance mais local e com efeitos práticos só a partir de 2027.",
+      "pesquisador": "radar-empresas-nacionais"
+    },
+    {
+      "slug": "mombo-combo-legacy-lancamento-orube",
+      "titulo": "Mombo Combo Legacy, de estúdio brasileiro Orube Game Studio, chega à Steam e consoles",
+      "resumo": "A Orube Game Studio, estúdio indie de Niterói (RJ), lançou Mombo Combo Legacy na Steam, além de PS4, PS5, Xbox One, Xbox Series X|S e Nintendo Switch. O jogo é um platformer 2D de ação, sequência espiritual de Super Mombo Quest, com oito novos mundos e novas formas do protagonista.",
+      "tipo": "lancamento",
+      "escopo": "nacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PC", "PS4", "PS5", "Xbox One", "Xbox Series", "Switch"],
+      "tags": ["brasil", "indie", "lancamento", "plataforma-2d"],
+      "dataFato": "2026-12-02",
+      "janelaEstendida": false,
+      "fonte": { "nome": "Steam", "url": "https://store.steampowered.com/app/4194840/Mombo_Combo_Legacy/?l=brazilian", "dominio": "store.steampowered.com" },
+      "fontesSecundarias": [
+        { "nome": "Indústria de Jogos", "url": "https://www.industriadejogos.com.br/estudio/orube-game-studio/", "dominio": "industriadejogos.com.br" },
+        { "nome": "Indie Brasilis", "url": "https://indiebrasilis.com.br/?p=947", "dominio": "indiebrasilis.com.br" }
+      ],
+      "nota": 6.2,
+      "justificativa": "Lançamento indie brasileiro multiplataforma de interesse para o público nacional, mas de alcance comercial limitado frente aos destaques do dia.",
+      "pesquisador": "radar-lancamentos-nacionais"
+    },
+    {
+      "slug": "smilegate-absurd-ventures-segundo-acordo-publicacao",
+      "titulo": "Dan Houser (Absurd Ventures) assina segundo acordo de publicação com a sul-coreana Smilegate",
+      "resumo": "A Smilegate confirmou que vai publicar um novo jogo AAA mundo-aberto satírico ainda sem nome, da Absurd Ventures (estúdio do cocriador de GTA Dan Houser), ambientado no universo 'Absurdaverse'. É o segundo acordo entre as empresas, após o jogo de ficção científica 'A Better Paradise' firmado em 2025.",
+      "tipo": "noticia",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": [],
+      "tags": ["smilegate", "absurd-ventures", "dan-houser", "publisher"],
+      "dataFato": "2026-12-02",
+      "janelaEstendida": false,
+      "fonte": { "nome": "Gematsu", "url": "https://www.gematsu.com/2026/12/smilegate-to-publish-absurd-ventures-untitled-aaa-open-world-satirical-action-adventure-game", "dominio": "gematsu.com" },
+      "fontesSecundarias": [
+        { "nome": "GTABoom", "url": "https://www.gtaboom.com/rockstar-co-founder-dan-houser-signs-a-second-smilegate-deal-for-a-new-open-world-game-78d9", "dominio": "gtaboom.com" },
+        { "nome": "KeenGamer", "url": "https://www.keengamer.com/articles/news/smilegate-will-publish-dan-housers-open-world-absurdaverse-game/", "dominio": "keengamer.com" }
+      ],
+      "nota": 6.0,
+      "justificativa": "Acordo relevante pelo nome de Dan Houser, mas ainda sem detalhes concretos do jogo, com revelações só previstas para 2027.",
+      "pesquisador": "radar-empresas-internacionais"
+    },
+    {
+      "slug": "epic-fortnite-beta-linux-cutuca-valve",
+      "titulo": "Epic Games lança beta do Fortnite para Linux e cutuca a Valve sobre suporte ao Steam Deck",
+      "resumo": "A Epic Games abriu o beta do Fortnite para Linux, viabilizado pela nova versão do anti-cheat Easy Anti-Cheat v2 rodando via Proton em distribuições como Bazzite, CachyOS, Fedora e Ubuntu. A empresa afirmou que o Steam Deck fica de fora por falta de suporte a Secure Boot, dizendo que a responsabilidade é da Valve.",
+      "tipo": "noticia",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PC"],
+      "tags": ["epic-games", "fortnite", "linux", "anti-cheat"],
+      "dataFato": "2026-12-02",
+      "janelaEstendida": false,
+      "fonte": { "nome": "PC Gamer", "url": "https://www.pcgamer.com/software/linux/epic-gets-fortnites-anti-cheat-working-on-linux-but-gets-passive-aggressive-with-valve-over-steamos/", "dominio": "pcgamer.com" },
+      "fontesSecundarias": [
+        { "nome": "Linuxiac", "url": "https://linuxiac.com/fortnite-is-finally-playable-on-linux-thanks-to-easy-anti-cheat-v2/", "dominio": "linuxiac.com" },
+        { "nome": "HWBusters", "url": "https://hwbusters.com/news/fortnite-on-linux-is-now-in-beta-and-epic-says-the-steam-deck-is-valves-problem/", "dominio": "hwbusters.com" }
+      ],
+      "nota": 5.9,
+      "justificativa": "Avanço técnico de nicho, relevante para a comunidade Linux/SteamOS, mas sem o alcance de massa dos destaques do topo.",
+      "pesquisador": "radar-empresas-internacionais"
+    },
+    {
+      "slug": "xbox-game-pass-brasil-sete-jogos-dezembro",
+      "titulo": "Xbox Game Pass Brasil recebe sete jogos e remove 13 títulos até 15 de dezembro",
+      "resumo": "A Microsoft confirmou a entrada de sete jogos no Xbox Game Pass Brasil até 15 de dezembro, incluindo três estreias como FreeStyle Football 2, e a saída de 13 títulos em duas datas. A notícia reforça os preços vigentes dos planos no Brasil: R$ 43,90 (Essential), R$ 59,90 (Premium) e R$ 76,90 (Ultimate).",
+      "tipo": "noticia",
+      "escopo": "nacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["Xbox Series", "PC"],
+      "tags": ["xbox-game-pass", "brasil", "catalogo"],
+      "dataFato": "2026-12-02",
+      "janelaEstendida": false,
+      "fonte": { "nome": "Mixvale", "url": "https://www.mixvale.com.br/2026/12/02/xbox-game-pass-recebe-sete-novos-jogos-no-brasil-ate-15-de-dezembro-com-tres-estreias-e-remove-13-titulos/", "dominio": "mixvale.com.br" },
+      "fontesSecundarias": [
+        { "nome": "Xbox Wire Brasil", "url": "https://news.xbox.com/pt-br/2026/12/01/xbox-game-pass-dezembro-2026/", "dominio": "news.xbox.com" }
+      ],
+      "nota": 5.5,
+      "justificativa": "Atualização de catálogo útil para assinantes, mas é notícia recorrente de baixo ineditismo.",
+      "pesquisador": "radar-lancamentos-nacionais"
+    },
+    {
+      "slug": "pain-gaming-coloca-tatu-banco",
+      "titulo": "paiN Gaming coloca Tatu no banco de reservas de CS2",
+      "resumo": "A paiN Gaming colocou o jogador Tatu no banco de reservas do seu time de CS2, segundo noticiado pela HLTV. A movimentação ocorre em meio à temporada de Majors e pode indicar ajuste de line-up da organização brasileira.",
+      "tipo": "noticia",
+      "escopo": "nacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PC"],
+      "tags": ["cs2", "pain-gaming", "esports", "line-up"],
+      "dataFato": "2026-12-02",
+      "janelaEstendida": false,
+      "fonte": { "nome": "HLTV", "url": "https://www.hltv.org/news/archive/2026/december", "dominio": "hltv.org" },
+      "fontesSecundarias": [],
+      "nota": 5.2,
+      "justificativa": "Movimentação de roster de interesse para fãs de CS2 brasileiro, mas sem detalhes sobre motivo ou substituto, o que limita o impacto.",
+      "pesquisador": "radar-esports"
+    },
+    {
+      "slug": "krafton-grid-investimento-data-center-ia",
+      "titulo": "Krafton anuncia investimento de 250 bilhões de wones em nova unidade de data center de IA",
+      "resumo": "A Krafton anunciou a criação da 'Krafton Grid', nova subsidiária que receberá investimento de 250 bilhões de wones (cerca de US$ 170 milhões) para construir e operar um data center de inteligência artificial próprio. A medida é vista como movimento para reduzir dependência de provedores de nuvem externos.",
+      "tipo": "noticia",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": [],
+      "tags": ["krafton", "inteligencia-artificial", "infraestrutura"],
+      "dataFato": "2026-12-01",
+      "janelaEstendida": true,
+      "fonte": { "nome": "Inven Global", "url": "https://www.invenglobal.com/articles/29313/krafton-to-invest-250-billion-won-in-new-ai-data-center-unit-krafton-grid", "dominio": "invenglobal.com" },
+      "fontesSecundarias": [],
+      "nota": 5.0,
+      "justificativa": "Movimento corporativo de bastidor, com impacto indireto para o público gamer e fonte única verificada.",
+      "pesquisador": "radar-empresas-internacionais"
+    },
+    {
+      "slug": "ea-motive-teaser-trailer-marvels-iron-man",
+      "titulo": "EA Motive confirma trailer de revelação de Marvel's Iron Man para 3 de dezembro",
+      "resumo": "A EA Motive publicou um teaser nas redes sociais confirmando que o primeiro trailer de revelação de Marvel's Iron Man seria exibido no dia seguinte, 3 de dezembro, às 8h PT. O jogo é um título de ação em terceira pessoa para PS5, Xbox Series e PC, anunciado originalmente em 2022.",
+      "tipo": "noticia",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PS5", "Xbox Series", "PC"],
+      "tags": ["ea-motive", "marvel", "trailer"],
+      "dataFato": "2026-12-02",
+      "janelaEstendida": false,
+      "fonte": { "nome": "Shacknews", "url": "https://www.shacknews.com/article/151529/marvels-iron-man-trailer-teaser-ea-motive", "dominio": "shacknews.com" },
+      "fontesSecundarias": [
+        { "nome": "WccfTech", "url": "https://wccftech.com/marvels-iron-man-teaser-full-reveal-december-3-motive/", "dominio": "wccftech.com" },
+        { "nome": "Insider Gaming", "url": "https://insider-gaming.com/marvels-iron-man-reveal-trailer-coming-wednesday", "dominio": "insider-gaming.com" }
+      ],
+      "nota": 5.8,
+      "justificativa": "É apenas o anúncio de um teaser para o trailer completo do dia seguinte, fato preliminar de menor peso que o próprio reveal.",
+      "pesquisador": "radar-lancamentos-internacionais"
+    },
+    {
+      "slug": "diablo-iv-season-16-tyraels-gambit",
+      "titulo": "Diablo IV inicia Season 16 'Tyrael's Gambit' com patch 3.3.0",
+      "resumo": "A Blizzard lançou a Season 16 de Diablo IV, 'Season of Tyrael's Gambit', junto com o patch 3.3.0, que traz os Uber Tristram Lair Bosses, ajustes de balanceamento para as oito classes jogáveis e mudanças em Helltides e no Horadric Cube.",
+      "tipo": "lancamento",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PC", "PS5", "Xbox Series"],
+      "tags": ["diablo-iv", "blizzard", "temporada"],
+      "dataFato": "2026-12-01",
+      "janelaEstendida": false,
+      "fonte": { "nome": "Asumetech", "url": "https://asumetech.com/2026/12/02/diablo-iv-patch-3-3-0-season-16-notes/", "dominio": "asumetech.com" },
+      "fontesSecundarias": [
+        { "nome": "D4 Guides", "url": "https://d4guides.gg/en/news/diablo-4-season-of-tyrael-s-gambit-season-16-starts-december-1", "dominio": "d4guides.gg" },
+        { "nome": "G FUEL", "url": "https://gfuel.com/blogs/news/diablo-4-season-16-launch-guide", "dominio": "gfuel.com" }
+      ],
+      "nota": 5.6,
+      "justificativa": "Atualização de conteúdo recorrente, relevante para a base de jogadores ativos mas sem ineditismo fora do ciclo normal do jogo.",
+      "pesquisador": "radar-lancamentos-internacionais"
+    }
+  ],
+  "descartados": [
+    { "titulo": "Nuuvem e Cygames anunciam Copa dos Mestres de Shadowverse: Worlds Beyond na América Latina", "motivo": "Relevância limitada a um nicho pequeno do público competitivo; fica fora por baixo impacto frente aos demais candidatos nacionais válidos." },
+    { "titulo": "Rayman Legends Retold chega em 3 de dezembro com dublagem completa em português brasileiro", "motivo": "Fato principal (lançamento) ocorre em 3/12, fora da janela do dia 2/12; cobertura é majoritariamente preview, não o lançamento em si." },
+    { "titulo": "DLC 'Side Effects Guaranteed' de The Outer Worlds 2 é lançado", "motivo": "Baixo impacto frente à concorrência do dia; conteúdo pago de nicho sem repercussão ampla fora da base de jogadores do título." },
+    { "titulo": "The Outer Worlds 2 chega ao Xbox Game Pass Premium", "motivo": "Fato de catálogo de assinatura com baixo ineditismo, concorrendo com itens de maior impacto no mesmo dia." },
+    { "titulo": "Lançamento de 'Hela: Of Mice & Magic' para múltiplas plataformas", "motivo": "Lançamento de baixa repercussão, sem cobertura de veículos de peso editorial relevante na janela." },
+    { "titulo": "ESL revela calendário provisório do circuito de CS2 para 2029", "motivo": "Anúncio de baixo impacto imediato, tratando de calendário de três anos no futuro sujeito a mudanças." },
+    { "titulo": "karrigan nega aposentadoria durante PGL Major Singapore 2026", "motivo": "Declaração pontual sem desdobramento factual relevante; fica fora por baixo impacto frente aos demais itens de esports do dia." }
+  ]
+}
