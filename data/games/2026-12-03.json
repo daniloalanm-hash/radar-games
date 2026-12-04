@@ -1,0 +1,343 @@
+{
+  "categoria": "games",
+  "data": "2026-12-03",
+  "geradoEm": "2026-12-03T21:30:00-03:00",
+  "janela": { "inicio": "2026-12-02T21:00:00-03:00", "fim": "2026-12-03T21:00:00-03:00" },
+  "observacao": null,
+  "itens": [
+    {
+      "posicao": 1,
+      "slug": "activision-adquire-methodical-games-para-novo-halo",
+      "titulo": "Activision adquire Methodical Games para desenvolver o próximo Halo",
+      "resumo": "A Activision anunciou a aquisição da Methodical Games, estúdio independente de Raleigh fundado por veteranos de Epic Games, Respawn, Infinity Ward e outros grandes nomes do setor, para liderar o desenvolvimento do próximo jogo de Halo, sob a liderança de Frank Gigliotti. A Halo Studios (ex-343 Industries), que vinha de demissões, permanece como estúdio de suporte, e o presidente da Activision, Rob Kostich, disse que a meta é montar uma equipe \"construída propositalmente para moldar o futuro de Halo\". O valor da transação não foi divulgado.",
+      "tipo": "noticia",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["Xbox Series", "PC"],
+      "tags": ["halo", "aquisicao", "xbox", "activision"],
+      "dataFato": "2026-12-03",
+      "janelaEstendida": false,
+      "fonte": { "nome": "Game Developer", "url": "https://www.gamedeveloper.com/business/activision-acquires-methodical-games-to-develop-next-halo-title", "dominio": "gamedeveloper.com" },
+      "fontesSecundarias": [
+        { "nome": "Pure Xbox", "url": "https://www.purexbox.com/news/2026/12/xbox-officially-acquires-new-studio-to-develop-the-next-halo-game", "dominio": "purexbox.com" },
+        { "nome": "Windows Central", "url": "https://www.windowscentral.com/gaming/halo/xbox-and-activision-acquire-methodical-games-to-lead-halo-respawn-and-infinity-ward-alumni-in-tow", "dominio": "windowscentral.com" },
+        { "nome": "Push Square", "url": "https://www.pushsquare.com/news/2026/12/new-halo-developer-announced-as-methodical-games-under-activision", "dominio": "pushsquare.com" },
+        { "nome": "PC Gamer", "url": "https://www.pcgamer.com/games/halo/activisions-halo-will-be-made-by-newly-acquired-methodical-games-led-by-call-of-duty-and-epic-vets/", "dominio": "pcgamer.com" },
+        { "nome": "GameRant", "url": "https://gamerant.com/activision-reveals-new-halo-studio/", "dominio": "gamerant.com" }
+      ],
+      "nota": 9.0,
+      "justificativa": "Movimento estratégico de alto impacto para uma das maiores franquias da Xbox, confirmado por múltiplas fontes de peso editorial elevado (PC Gamer, Game Developer) e com ineditismo claro sobre o futuro da série.",
+      "pesquisador": "radar-empresas-internacionais"
+    },
+    {
+      "posicao": 2,
+      "slug": "skydance-planeja-demitir-8-mil-funcionarios-warner-bros",
+      "titulo": "Skydance planeja demitir até 8 mil funcionários da Warner Bros após fusão de US$ 111 bi",
+      "resumo": "Reportagens indicam que a Skydance Corp., de David Ellison, planeja cortar até 8.000 empregos — cerca de 50% do quadro ativo da Warner Bros. nos EUA e Canadá — após a fusão de US$ 111 bilhões concluída em outubro de 2026. A Skydance contestou publicamente o número. Entre os projetos de games potencialmente afetados estão TMNT: The Last Ronin, Star Trek: Shadow Frontier, Marvel 1943: Rise of Hydra e um jogo Star Wars não identificado da Paramount Games Studio.",
+      "tipo": "noticia",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": [],
+      "tags": ["warner-bros", "skydance", "demissoes", "fusao"],
+      "dataFato": "2026-12-03",
+      "janelaEstendida": false,
+      "fonte": { "nome": "Insider Gaming", "url": "https://insider-gaming.com/skydance-8000-layoffs/", "dominio": "insider-gaming.com" },
+      "fontesSecundarias": [
+        { "nome": "TheGamer", "url": "https://www.thegamer.com/skydance-warner-bros-merger-mass-layoffs/", "dominio": "thegamer.com" },
+        { "nome": "Yahoo Finance", "url": "https://finance.yahoo.com/markets/stocks/articles/staggering-number-layoffs-skydance-warner-192615622.html", "dominio": "finance.yahoo.com" }
+      ],
+      "nota": 8.5,
+      "justificativa": "Alto impacto para a indústria, com projetos de games de peso (Marvel, Star Wars, TMNT) na linha de frente dos possíveis cortes; mantém-se abaixo do primeiro por ainda haver contestação da empresa sobre o número exato.",
+      "pesquisador": "radar-empresas-internacionais"
+    },
+    {
+      "posicao": 3,
+      "slug": "arc-raiders-chega-de-surpresa-ao-xbox-game-pass",
+      "titulo": "ARC Raiders chega de surpresa ao Xbox Game Pass",
+      "resumo": "A Microsoft anunciou em 3 de dezembro que ARC Raiders, da Embark Studios, entrou de surpresa no Xbox Game Pass Ultimate, Premium e PC Game Pass, com suporte a Xbox Play Anywhere. O movimento antecede o modo PvE Ceasefire, previsto para 8 de dezembro, e a atualização Flickering Flames, ativa até 28 de dezembro.",
+      "tipo": "lancamento",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["Xbox Series", "PC"],
+      "tags": ["game-pass", "xbox", "shooter-extracao"],
+      "dataFato": "2026-12-03",
+      "janelaEstendida": false,
+      "fonte": { "nome": "Xbox Wire", "url": "https://news.xbox.com/en-us/2026/12/03/arc-raiders-game-pass/", "dominio": "news.xbox.com" },
+      "fontesSecundarias": [
+        { "nome": "TrueAchievements", "url": "https://www.trueachievements.com/news/arc-raiders-xbox-game-pass", "dominio": "trueachievements.com" },
+        { "nome": "Gaming Route", "url": "https://gamingroute.com/arc-raiders-xbox-game-pass/", "dominio": "gamingroute.com" }
+      ],
+      "nota": 8.3,
+      "justificativa": "Fonte primária (Xbox Wire) confirma um shadow drop de grande repercussão para um dos jogos mais comentados do ano, beneficiando diretamente a base de assinantes do Game Pass.",
+      "pesquisador": "radar-lancamentos-internacionais"
+    },
+    {
+      "posicao": 4,
+      "slug": "furia-vence-navi-pgl-major-singapore-2026",
+      "titulo": "FURIA vence NAVI e se aproxima dos playoffs do PGL Major Singapore 2026",
+      "resumo": "No dia 2 do Stage 3 do PGL Major Singapore 2026, a FURIA derrotou a Natus Vincere por 2-1 (11-13 em Ancient, 13-10 em Inferno, 13-2 em Mirage), ficando a uma vitória de garantir vaga nos playoffs. No mesmo dia, a Legacy, outra equipe brasileira, venceu a BetBoom por 2-1.",
+      "tipo": "esports",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PC"],
+      "tags": ["cs2", "furia", "pgl-major", "cblol-cs"],
+      "dataFato": "2026-12-03",
+      "janelaEstendida": false,
+      "fonte": { "nome": "HLTV", "url": "https://www.hltv.org/matches/2400770/furia-vs-natus-vincere-pgl-major-singapore-2026", "dominio": "hltv.org" },
+      "fontesSecundarias": [
+        { "nome": "Vavel Brasil", "url": "https://www.vavel.com/br/esports-br/2026/12/03/1282071-dia-2-do-stage-3-furia-vira-em-cima-da-navi-e-legacy-vence.html", "dominio": "vavel.com" },
+        { "nome": "Critical Hits", "url": "https://criticalhits.com.br/games/esports/furia-vence-navi-e-se-aproxima-dos-playoffs-do-pgl-singapore-major/", "dominio": "criticalhits.com.br" }
+      ],
+      "nota": 8.2,
+      "justificativa": "Resultado de alto impacto para o público brasileiro de CS2, com duas equipes nacionais vencendo no mesmo dia em um Major; HLTV é a fonte de maior peso editorial em esports.",
+      "pesquisador": "radar-esports"
+    },
+    {
+      "posicao": 5,
+      "slug": "riot-games-arena-sao-paulo-2-vct-cblol-2027",
+      "titulo": "Riot Games anuncia segunda arena de esports em São Paulo para VCT e CBLOL",
+      "resumo": "A Riot Games Brasil anunciou a Riot Games Arena São Paulo 2, nova estrutura na Barra Funda com capacidade para mais de 100 espectadores, que será inaugurada em 14 de janeiro de 2027 para sediar o VCT Americas Kickoff e, a partir de 23 de janeiro, partidas do CBLOL 2027. Os ingressos para o VCT começam a ser vendidos em 15 de dezembro de 2026, e a Arena São Paulo 1 original permanece em operação simultânea.",
+      "tipo": "esports",
+      "escopo": "nacional",
+      "confiabilidade": "confirmado",
+      "plataformas": [],
+      "tags": ["riot-games", "valorant", "lol", "arena", "esports-brasil"],
+      "dataFato": "2026-12-02",
+      "janelaEstendida": false,
+      "fonte": { "nome": "GamersEGames", "url": "https://www.gamersegames.com.br/2026/12/02/riot-games-arena-sao-paulo-2-e-anunciada-com-plateia-para-2027/", "dominio": "gamersegames.com.br" },
+      "fontesSecundarias": [
+        { "nome": "Critical Hits", "url": "https://criticalhits.com.br/games/esports/riot-games-abre-segunda-arena-de-esports-em-sao-paulo-em-2027/", "dominio": "criticalhits.com.br" },
+        { "nome": "Última Ficha", "url": "https://ultimaficha.com.br/2026/12/02/riot-games-arena-sao-paulo-sao-paulo-valorant/", "dominio": "ultimaficha.com.br" },
+        { "nome": "Pichau Arena", "url": "https://www.pichauarena.com.br/valorant/riot-games-anuncia-nova-arena/", "dominio": "pichauarena.com.br" },
+        { "nome": "Terra", "url": "https://www.terra.com.br/esportes/riot-games-lanca-nova-arena-para-as-disputas-do-vct-e-cblol,c08724f66f618633ebf88e0621a3ef20mawqexne.html", "dominio": "terra.com.br" },
+        { "nome": "Insider Gaming", "url": "https://insider-gaming.com/riot-games-opens-second-arena-in-brazil-for-vct-and-cblol/", "dominio": "insider-gaming.com" }
+      ],
+      "nota": 7.8,
+      "justificativa": "Investimento relevante da Riot no ecossistema brasileiro de esports, amplamente coberto por múltiplos veículos nacionais e internacionais, fortalecendo a cota de conteúdo nacional.",
+      "pesquisador": "radar-empresas-nacionais"
+    },
+    {
+      "posicao": 6,
+      "slug": "marvels-iron-man-primeiro-trailer-revelacao",
+      "titulo": "Marvel's Iron Man recebe primeiro trailer de revelação",
+      "resumo": "A EA Motive revelou em 3 de dezembro o primeiro trailer oficial de Marvel's Iron Man, jogo de ação em terceira pessoa com narrativa original sobre Tony Stark, confirmando personagens como Ultron, Vespa, Madame Masque, Blizzard e Dínamo Carmesim. O título foi confirmado para PS5, Xbox Series X|S e PC, com lançamento previsto para 2027, sem data definida.",
+      "tipo": "noticia",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PS5", "Xbox Series", "PC"],
+      "tags": ["marvel", "ea-motive", "iron-man", "trailer"],
+      "dataFato": "2026-12-03",
+      "janelaEstendida": false,
+      "fonte": { "nome": "Push Square", "url": "https://www.pushsquare.com/news/2026/12/marvels-iron-man-ps5-reveal-coming-tomorrow-new-trailer-teased", "dominio": "pushsquare.com" },
+      "fontesSecundarias": [
+        { "nome": "The Outerhaven", "url": "https://www.theouterhaven.net/marvels-iron-man-trailer-tomorrow-platforms-confirmed/", "dominio": "theouterhaven.net" },
+        { "nome": "NotebookCheck", "url": "https://www.notebookcheck.net/EA-s-Marvel-s-Iron-Man-finally-gets-an-official-trailer-on-December-3-after-leaking-in-August.1466010.0.html", "dominio": "notebookcheck.net" }
+      ],
+      "nota": 7.6,
+      "justificativa": "Grande expectativa do público em torno de um título Marvel de grande orçamento; o trailer é notícia relevante, mas o jogo ainda não tem data de lançamento definida.",
+      "pesquisador": "radar-lancamentos-internacionais"
+    },
+    {
+      "posicao": 7,
+      "slug": "embratur-abragames-premio-brasil-ta-pra-game-4a-edicao",
+      "titulo": "Embratur e Abragames lançam 4ª edição do Prêmio Brasil Tá Pra Game com R$ 190 mil",
+      "resumo": "Embratur e Abragames anunciaram a quarta edição do Prêmio Brasil Tá Pra Game, com R$ 190 mil em premiações para jogos brasileiros que valorizem a cultura do país. Pela primeira vez o concurso conta com o Ministério da Cultura como parceiro estratégico; inscrições gratuitas abrem em 7 de dezembro de 2026 e se encerram em 29 de janeiro de 2027, com resultado final em agosto de 2027.",
+      "tipo": "noticia",
+      "escopo": "nacional",
+      "confiabilidade": "confirmado",
+      "plataformas": [],
+      "tags": ["premio", "embratur", "abragames", "jogos-brasileiros"],
+      "dataFato": "2026-12-02",
+      "janelaEstendida": false,
+      "fonte": { "nome": "GamersEGames", "url": "https://www.gamersegames.com.br/2026/12/03/premio-brasil-ta-pra-game-chega-a-4a-edicao-com-r-190-mil-em-premiacoes/", "dominio": "gamersegames.com.br" },
+      "fontesSecundarias": [
+        { "nome": "Suco de Manga", "url": "https://sucodemanga.com.br/premio-brasil-ta-pra-game-4-edicao-embratur-abragames-inscricoes/", "dominio": "sucodemanga.com.br" },
+        { "nome": "J-WAVE", "url": "https://www.jwave.com.br/2026/12/premio-brasil-ta-pra-game-embratur-e-abragames-anunciam-premiacao-de-r-190-mil-para-jogos-brasileiros/", "dominio": "jwave.com.br" },
+        { "nome": "Drops de Jogos", "url": "https://dropsdejogos.uai.com.br/noticias/indie/embratur-lanca-4a-edicao-do-premio-brasil-ta-pra-game-para-promover-o-pais-por-meio-dos-jogos-digitais/", "dominio": "dropsdejogos.uai.com.br" },
+        { "nome": "Folha Vitória", "url": "https://www.folhavitoria.com.br/games/embratur-lanca-4a-edicao-do-premio-brasil-ta-pra-game/", "dominio": "folhavitoria.com.br" }
+      ],
+      "nota": 7.2,
+      "justificativa": "Boa cobertura nacional e incentivo relevante à indústria brasileira de jogos, com adição inédita do Ministério da Cultura como parceiro; impacto moderado por ser uma premiação de médio porte.",
+      "pesquisador": "radar-empresas-nacionais"
+    },
+    {
+      "posicao": 8,
+      "slug": "dragon-quest-monsters-the-withered-world-lancamento-simultaneo",
+      "titulo": "Dragon Quest Monsters: The Withered World chega simultaneamente em várias plataformas",
+      "resumo": "A Square Enix lançou em 3 de dezembro, mundialmente e de forma simultânea, Dragon Quest Monsters: The Withered World para Nintendo Switch 2, Nintendo Switch, PS5 e Xbox Series X|S, com a versão Steam chegando em 4 de dezembro. Donos da Edição Deluxe tiveram acesso antecipado em 2 de dezembro.",
+      "tipo": "lancamento",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["Switch 2", "Switch", "PS5", "Xbox Series", "PC"],
+      "tags": ["square-enix", "dragon-quest", "rpg"],
+      "dataFato": "2026-12-03",
+      "janelaEstendida": false,
+      "fonte": { "nome": "Square Enix", "url": "https://www.square-enix.com/asia/newsportal/en/topics/dragonquest-monsters4/post02.html", "dominio": "square-enix.com" },
+      "fontesSecundarias": [
+        { "nome": "Game8", "url": "https://game8.co/articles/release-dates/dragon-quest-monsters-the-withered-world-release-date-and-time", "dominio": "game8.co" },
+        { "nome": "Steam", "url": "https://store.steampowered.com/app/3681610/DRAGON_QUEST_MONSTERS_The_Withered_World/", "dominio": "store.steampowered.com" }
+      ],
+      "nota": 7.0,
+      "justificativa": "Lançamento multiplataforma de franquia consolidada, com fonte primária da própria Square Enix, mas de apelo mais restrito a fãs de RPG de monstros.",
+      "pesquisador": "radar-lancamentos-internacionais"
+    },
+    {
+      "posicao": 9,
+      "slug": "pain-gaming-coloca-tatu-na-reserva-negocia-gtw",
+      "titulo": "paiN Gaming coloca Tatu na reserva e negocia gtw com RED Canids",
+      "resumo": "A paiN Gaming colocou Lucas 'Tatu' Santana na reserva do time de CS2 e está em negociações avançadas com a RED Canids pela contratação de Gustavo 'gtw' Porfirio, de 16 anos, considerado uma das maiores promessas do cenário brasileiro. O substituto de Tatu deveria ser anunciado antes do confronto contra a RED Canids Academy pela ESL Challenger Cup 4, que vale vaga na ESL Pro League Season 25.",
+      "tipo": "noticia",
+      "escopo": "nacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PC"],
+      "tags": ["cs2", "pain-gaming", "red-canids", "transferencia"],
+      "dataFato": "2026-12-03",
+      "janelaEstendida": false,
+      "fonte": { "nome": "Dust2 Brasil", "url": "https://www.dust2.com.br/noticias/80600/pain-coloca-tatu-na-reserva", "dominio": "dust2.com.br" },
+      "fontesSecundarias": [],
+      "nota": 6.8,
+      "justificativa": "Movimentação relevante no cenário nacional de CS2, com furo do Dust2 Brasil, fonte de referência em esports no país; impacto limitado ao público de CS2 competitivo.",
+      "pesquisador": "radar-esports"
+    },
+    {
+      "posicao": 10,
+      "slug": "arvore-lanca-fabula-rasa-dead-man-talking-meta-quest",
+      "titulo": "Estúdio brasileiro ARVORE lança Fabula Rasa: Dead Man Talking para Meta Quest",
+      "resumo": "A ARVORE, estúdio brasileiro premiado com Emmy e referência em XR, lançou em 3 de dezembro de 2026 o jogo Fabula Rasa: Dead Man Talking para Meta Quest 3 e 3S. O título é gratuito, com diálogos gerados por IA em tempo real com nove personagens, e já havia vencido o XR Experience Audience Award no SXSW Film & TV Festival 2026.",
+      "tipo": "lancamento",
+      "escopo": "nacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["Mobile"],
+      "tags": ["arvore", "realidade-virtual", "meta-quest", "jogo-brasileiro"],
+      "dataFato": "2026-12-03",
+      "janelaEstendida": false,
+      "fonte": { "nome": "GamersEGames", "url": "https://www.gamersegames.com.br/2026/12/03/fabula-rasa-dead-man-talking-e-lancado-para-meta-quest-3-e-3s/", "dominio": "gamersegames.com.br" },
+      "fontesSecundarias": [],
+      "nota": 6.5,
+      "justificativa": "Lançamento de estúdio brasileiro premiado e com tecnologia de ponta em XR, reforçando a cota nacional, mas com alcance de público mais restrito à base de Meta Quest.",
+      "pesquisador": "radar-empresas-nacionais"
+    }
+  ],
+  "tambemNoRadar": [
+    {
+      "slug": "thief-the-dark-project-remastered-lancado",
+      "titulo": "Thief: The Dark Project Remastered é lançado",
+      "resumo": "Nightdive Studios, Atari e Eidos Interactive lançaram em 3 de dezembro o remaster de Thief: The Dark Project, com motor KEX, conteúdo do antigo Thief Gold e a nova campanha The Tarnished Mirror. O jogo está disponível em edições Standard (US$29,99) e Deluxe (US$34,99) em Steam, Epic Games Store e GOG.",
+      "tipo": "lancamento",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PC"],
+      "tags": ["remaster", "nightdive", "stealth"],
+      "dataFato": "2026-12-03",
+      "janelaEstendida": false,
+      "fonte": { "nome": "GamingOnLinux", "url": "https://www.gamingonlinux.com/2026/11/thief-the-dark-project-remastered-launches-december-3-with-pre-orders-up/", "dominio": "gamingonlinux.com" },
+      "fontesSecundarias": [
+        { "nome": "Shacknews", "url": "https://www.shacknews.com/article/151238/thief-the-dark-project-remastered-gets-december-release-date", "dominio": "shacknews.com" },
+        { "nome": "Steam", "url": "https://store.steampowered.com/app/4200960/Thief_The_Dark_Project_Remastered/", "dominio": "store.steampowered.com" }
+      ],
+      "nota": 6.3,
+      "justificativa": "Remaster de um clássico cult, relevante para fãs de longa data, mas de apelo mais nichado que os destaques do TOP 10.",
+      "pesquisador": "radar-lancamentos-internacionais"
+    },
+    {
+      "slug": "esports-foundation-amplia-programa-parceria-clubes-2027",
+      "titulo": "Esports Foundation amplia Programa de Parceria de Clubes para até 100 organizações em 2027",
+      "resumo": "A Esports Foundation anunciou a expansão de seu Programa de Parceria de Clubes para até 100 organizações em 2027 (ante 40 em 2026), com repasses de até US$ 100 mil por clube e até US$ 1 milhão para até 32 parceiros oficiais, somando mais de US$ 150 milhões no ecossistema junto ao EWC Club Championship. As inscrições ficam abertas até 31 de dezembro de 2026, com resultado em fevereiro de 2027.",
+      "tipo": "noticia",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": [],
+      "tags": ["esports-foundation", "financiamento", "clubes"],
+      "dataFato": "2026-12-03",
+      "janelaEstendida": false,
+      "fonte": { "nome": "Terra", "url": "https://www.terra.com.br/esportes/esports-foundation-amplia-programa-de-parceria-de-clubes-para-ate-100-organizacoes-em-2027,03149590cde44364253c7d2422fa16bbks7i1bs4.html", "dominio": "terra.com.br" },
+      "fontesSecundarias": [
+        { "nome": "Máquina do Esporte", "url": "https://maquinadoesporte.com.br/e-sports/esports-foundation-amplia-programa-de-clubes-com-repasses-de-ate-us-1-milhao-em-2027/", "dominio": "maquinadoesporte.com.br" },
+        { "nome": "Esporte News Mundo", "url": "https://esportenewsmundo.com.br/esports-foundation-amplia-programa-de-parceria-de-clubes-para-ate-100-organizacoes-em-2027/", "dominio": "esportenewsmundo.com.br" }
+      ],
+      "nota": 6.2,
+      "justificativa": "Notícia institucional relevante para o ecossistema de esports global, mas de impacto indireto para o público final de jogadores e fãs.",
+      "pesquisador": "radar-esports"
+    },
+    {
+      "slug": "fluxo-w7m-team-solid-vct-americas-kickoff-brazil-2027",
+      "titulo": "Fluxo W7M enfrenta Team Solid pelo VCT Americas Kickoff: Brazil 2027",
+      "resumo": "Em 3 de dezembro, Fluxo W7M e Team Solid se enfrentaram em um confronto eliminatório de melhor de três na chave baixa dos playoffs do VCT Americas Kickoff: Brazil 2027; NEXT também enfrentou Mafiosos no mesmo dia. O campeão da fase brasileira garante vaga no VCT Americas em São Paulo, e o vice disputa a Last Chance Qualifier em 17-18 de dezembro.",
+      "tipo": "esports",
+      "escopo": "nacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PC"],
+      "tags": ["valorant", "vct-americas", "fluxo", "team-solid"],
+      "dataFato": "2026-12-03",
+      "janelaEstendida": false,
+      "fonte": { "nome": "Liquipedia", "url": "https://liquipedia.net/valorant/VCT/2027/Americas/Kickoff/Brazil/Qualifier_1", "dominio": "liquipedia.net" },
+      "fontesSecundarias": [
+        { "nome": "Pichau Arena", "url": "https://www.pichauarena.com.br/noticias/fluxo-team-solid-vct-americas/", "dominio": "pichauarena.com.br" }
+      ],
+      "nota": 6.0,
+      "justificativa": "Partida relevante para o cenário nacional de Valorant, mas de alcance mais restrito à fase de qualificação regional, sem repercussão tão ampla quanto outros destaques nacionais do dia.",
+      "pesquisador": "radar-esports"
+    },
+    {
+      "slug": "warhammer-40000-dawn-of-war-iv-lancado",
+      "titulo": "Warhammer 40,000: Dawn of War IV é lançado após atraso",
+      "resumo": "A Deep Silver lançou em 3 de dezembro o jogo de estratégia em tempo real Warhammer 40,000: Dawn of War IV para PC via Steam, após ter sido adiado de sua data original de 17 de setembro de 2026. O título traz quatro facções, mais de 70 missões e modos multiplayer, co-op, Last Stand e Skirmish.",
+      "tipo": "lancamento",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PC"],
+      "tags": ["warhammer", "rts", "deep-silver"],
+      "dataFato": "2026-12-03",
+      "janelaEstendida": false,
+      "fonte": { "nome": "GameWatcher", "url": "https://www.gamewatcher.com/warhammer-40-000-dawn-of-war-4-release-date-gameplay-platforms-and-more", "dominio": "gamewatcher.com" },
+      "fontesSecundarias": [
+        { "nome": "Deep Silver", "url": "https://www.deepsilver.com/games/dawn-of-war-iv", "dominio": "deepsilver.com" }
+      ],
+      "nota": 5.8,
+      "justificativa": "Lançamento esperado por fãs de RTS e da franquia Warhammer, mas de apelo mais nichado em relação aos outros destaques do dia.",
+      "pesquisador": "radar-lancamentos-internacionais"
+    },
+    {
+      "slug": "asus-proart-p16-gr1x-rtx-spark-brasil",
+      "titulo": "ASUS lança no Brasil ProArt P16 e mini PC GR1X com chip NVIDIA RTX Spark",
+      "resumo": "A ASUS lançou no Brasil o notebook ProArt P16 (R$ 39.999) e anunciou o mini PC ProArt GR1X (R$ 49.999, chegando na segunda quinzena de dezembro), ambos equipados com o superchip NVIDIA RTX Spark para IA local, com desempenho gráfico comparável a uma RTX 5070. Os equipamentos também suportam cargas de trabalho criativas e de modelagem 3D.",
+      "tipo": "lancamento",
+      "escopo": "nacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PC"],
+      "tags": ["asus", "hardware", "nvidia", "rtx-spark"],
+      "dataFato": "2026-12-02",
+      "janelaEstendida": false,
+      "fonte": { "nome": "Canaltech", "url": "https://canaltech.com.br/notebook/asus-anuncia-proart-p16-e-mini-pc-gr1x-no-brasil-com-chiplet-nvidia-rtx-spark-veja-precos/", "dominio": "canaltech.com.br" },
+      "fontesSecundarias": [
+        { "nome": "GamersEGames", "url": "https://www.gamersegames.com.br/2026/12/02/asus-proart-p16-e-asus-proart-gr1x-chegam-ao-brasil-com-nvidia-rtx-spark/", "dominio": "gamersegames.com.br" },
+        { "nome": "AntiHype", "url": "https://antihype.com.br/c/hardware/rtx-spark-brasil-asus-proart-p16-gr1x-preco/", "dominio": "antihype.com.br" }
+      ],
+      "nota": 5.0,
+      "justificativa": "Lançamento de hardware voltado a produtividade e IA, com apelo gamer indireto; preço elevado limita o interesse do público geral.",
+      "pesquisador": "radar-lancamentos-nacionais"
+    },
+    {
+      "slug": "dreamleague-season-30-navi-parivision-vencem-grupos",
+      "titulo": "DreamLeague Season 30: Natus Vincere e PARIVISION vencem na fase de grupos",
+      "resumo": "Na rodada 2 da fase de grupos da DreamLeague Season 30 de Dota 2, a Natus Vincere derrotou a 1w Team por 2-1 e a PARIVISION venceu a RISE por 2-0, ambos em 3 de dezembro. O torneio, único Tier 1 restante de Dota 2 no calendário de 2026, segue até 13 de dezembro com 24 equipes de todas as regiões.",
+      "tipo": "esports",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PC"],
+      "tags": ["dota2", "dreamleague", "navi", "parivision"],
+      "dataFato": "2026-12-03",
+      "janelaEstendida": false,
+      "fonte": { "nome": "Strafe", "url": "https://www.strafe.com/match/parivision-vs-rise-group-stage-dreamleague-season-30-2026-b45a6c/", "dominio": "strafe.com" },
+      "fontesSecundarias": [
+        { "nome": "Liquipedia", "url": "https://liquipedia.net/dota2/DreamLeague/30/Group_Stage_Round_1-3", "dominio": "liquipedia.net" }
+      ],
+      "nota": 4.8,
+      "justificativa": "Resultados de fase de grupos de torneio relevante para Dota 2, mas sem brasileiros envolvidos e com menor repercussão que os demais itens de esports do dia.",
+      "pesquisador": "radar-esports"
+    }
+  ],
+  "descartados": [
+    { "titulo": "Estúdio de PUBG, PlayerUnknown Productions, confirma falência", "motivo": "fato ocorrido em 18 de agosto de 2026 (registro de falência na Holanda), apenas noticiado/relembrado em dezembro; fora da janela de 24-48h da edição." }
+  ]
+}
