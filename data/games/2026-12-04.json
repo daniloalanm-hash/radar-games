@@ -1,0 +1,349 @@
+{
+  "categoria": "games",
+  "data": "2026-12-04",
+  "geradoEm": "2026-12-04T21:30:00-03:00",
+  "janela": { "inicio": "2026-12-03T21:00:00-03:00", "fim": "2026-12-04T21:00:00-03:00" },
+  "observacao": null,
+  "itens": [
+    {
+      "posicao": 1,
+      "slug": "activision-adquire-methodical-games-para-liderar-novo-halo",
+      "titulo": "Activision adquire a Methodical Games para liderar o próximo Halo",
+      "resumo": "A Activision/Xbox anunciou a aquisição da Methodical Games, estúdio da Carolina do Norte fundado por veteranos de Epic Games, Respawn e Infinity Ward, para liderar o desenvolvimento do próximo título de Halo. O estúdio, chefiado por Frank Gigliotti, passa a operar como unidade dedicada da Activision, enquanto a Halo Studios continua dando suporte aos jogos atuais da franquia. Nenhum valor da transação foi revelado.",
+      "tipo": "noticia",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": [],
+      "tags": ["xbox", "activision", "halo", "aquisicao", "estudio"],
+      "dataFato": "2026-12-03",
+      "janelaEstendida": false,
+      "fonte": { "nome": "Game Developer", "url": "https://www.gamedeveloper.com/business/activision-acquires-methodical-games-to-develop-next-halo-title", "dominio": "gamedeveloper.com" },
+      "fontesSecundarias": [
+        { "nome": "Pure Xbox", "url": "https://www.purexbox.com/news/2026/12/xbox-officially-acquires-new-studio-to-develop-the-next-halo-game", "dominio": "purexbox.com" },
+        { "nome": "Push Square", "url": "https://www.pushsquare.com/news/2026/12/new-halo-developer-announced-as-methodical-games-under-activision", "dominio": "pushsquare.com" }
+      ],
+      "nota": 9.0,
+      "justificativa": "Movimento estratégico de alto impacto para uma das franquias mais importantes do mercado, confirmado oficialmente e com ampla cobertura.",
+      "pesquisador": "radar-empresas-internacionais"
+    },
+    {
+      "posicao": 2,
+      "slug": "cloud9-encerra-divisao-de-valorant",
+      "titulo": "Cloud9 encerra divisão competitiva de Valorant",
+      "resumo": "O CEO Jack Etienne anunciou o fim da divisão de Valorant da Cloud9 após a organização não conseguir vaga parceira na VCT para o ciclo 2027-2028, um dia depois de ser eliminada do qualificador norte-americano do VCT Americas Kickoff 2027. O elenco completo (FireBallOps, GLYPH, alym, Derrek, nightz, Immi, Veer e TcK) foi dispensado, sete semanas após a organização dizer que permaneceria no jogo.",
+      "tipo": "esports",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PC"],
+      "tags": ["valorant", "esports", "organizacao", "vct"],
+      "dataFato": "2026-12-04",
+      "janelaEstendida": false,
+      "fonte": { "nome": "Strafe Esports", "url": "https://www.strafe.com/news/read/cloud9-exit-competitive-valorant-citing-financial-challenges/", "dominio": "strafe.com" },
+      "fontesSecundarias": [
+        { "nome": "Dot Esports", "url": "https://dotesports.com/valorant/news/cloud9-valorant-disbands", "dominio": "dotesports.com" },
+        { "nome": "Sheep Esports", "url": "https://www.sheepesports.com/en/articles/cloud9-exit-valorant-as-jack-etienne-says-running-a-non-partnered-team-just-isn-t-financially/en", "dominio": "sheepesports.com" }
+      ],
+      "nota": 8.3,
+      "justificativa": "Saída de uma organização tradicional expõe a crise financeira do circuito não-parceiro da VCT; forte repercussão na cena competitiva.",
+      "pesquisador": "radar-esports"
+    },
+    {
+      "posicao": 3,
+      "slug": "cs2-equipes-pgl-major-singapore-carta-valve-receita",
+      "titulo": "CS2: 13 equipes do PGL Major Singapore cobram Valve por mudança na divisão de receita",
+      "resumo": "Treze equipes do PGL Major Singapore 2026, incluindo NIP, HEROIC, FlyQuest, Imperial, M80 e Eternal Fire, enviaram carta aberta à Valve classificando o modelo de divisão de receita de figurinhas do Major como 'insustentável'. Organizações relataram faturamento entre US$ 30 mil (Stage 1) e US$ 70 mil (Stage 3), com um time afirmando ganhar apenas US$ 100 por dia.",
+      "tipo": "noticia",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PC"],
+      "tags": ["cs2", "valve", "esports", "major", "financeiro"],
+      "dataFato": "2026-12-04",
+      "janelaEstendida": false,
+      "fonte": { "nome": "TalkEsport", "url": "https://www.talkesport.com/news/cs2/cs2-singapore-major-teams-letter-valve-major-revenue-stickers/", "dominio": "talkesport.com" },
+      "fontesSecundarias": [
+        { "nome": "Esport.vision", "url": "https://esport.vision/cs2/news/13-major-teams-letter-valve-sticker-revenue-cs2", "dominio": "esport.vision" },
+        { "nome": "Relog.gg", "url": "https://relog.gg/counter-strike-2/vesti/13-Major-teams-send-open-letter-to-Valve-over-revenue-sharing-system/1776?lang=2", "dominio": "relog.gg" }
+      ],
+      "nota": 8.0,
+      "justificativa": "Movimento coletivo raro de times de ponta questionando a Valve pode reconfigurar a economia do maior evento de CS2.",
+      "pesquisador": "radar-esports"
+    },
+    {
+      "posicao": 4,
+      "slug": "loud-anuncia-elenco-2027-valorant",
+      "titulo": "LOUD anuncia elenco reconstruído para Valorant em 2027",
+      "resumo": "A LOUD, atual campeã mundial de Valorant, revelou seu elenco para 2027 com tkzin, DaviH, cortezia (ex-Sentinels), artzin e basic (ambos ex-FURIA). O anúncio ocorre após a saída de erde e lukxo, confirmada em 26 de novembro, reconstruindo o time que venceu o Champions Shanghai em outubro.",
+      "tipo": "esports",
+      "escopo": "nacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PC"],
+      "tags": ["valorant", "loud", "esports", "roster"],
+      "dataFato": "2026-12-04",
+      "janelaEstendida": false,
+      "fonte": { "nome": "Inven Global", "url": "https://www.invenglobal.com/articles/29610/reigning-valorant-world-champions-loud-unveil-rebuilt-2027-roster", "dominio": "invenglobal.com" },
+      "fontesSecundarias": [
+        { "nome": "Strafe Esports BR", "url": "https://www.strafe.com/br/news/read/loud-oficializa-saida-de-erde-campeao-mundial-e-mvp-do-valorant-champions-2026/", "dominio": "strafe.com" },
+        { "nome": "Vzone", "url": "https://vzone.gg/noticia/loud-super-time-valorant-2027/", "dominio": "vzone.gg" }
+      ],
+      "nota": 8.1,
+      "justificativa": "Movimento de peso da organização brasileira mais vitoriosa de Valorant, com reforços de times rivais; forte apelo para o público nacional.",
+      "pesquisador": "radar-esports"
+    },
+    {
+      "posicao": 5,
+      "slug": "double-dash-fecha-acordo-com-team17-para-shadows-of-chroma-tower",
+      "titulo": "Estúdio brasileiro Double Dash fecha parceria global com a Team17",
+      "resumo": "O estúdio carioca Double Dash anunciou parceria global de publicação com a britânica Team17 (Overcooked!, Worms, DREDGE) para o jogo de extração e fantasia Shadows of Chroma Tower. O anúncio foi feito no PC Gaming Show com novo trailer; um playtest gratuito está disponível no Steam até 14 de dezembro, com lançamento em Early Access previsto para 2027.",
+      "tipo": "noticia",
+      "escopo": "nacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PC", "Steam", "Xbox Series"],
+      "tags": ["estudio-brasileiro", "publisher", "team17", "indie"],
+      "dataFato": "2026-12-03",
+      "janelaEstendida": false,
+      "fonte": { "nome": "Gaming Era", "url": "https://gamingera.biz/brasileiro-double-dash-publicacao-team17-shadows-of-chroma-tower/", "dominio": "gamingera.biz" },
+      "fontesSecundarias": [
+        { "nome": "Gamers Games", "url": "https://www.gamersegames.com.br/2026/12/04/pc-gaming-show-team17-publicara-shadows-of-chroma-tower-playtest-aberto-ja-esta-disponivel/", "dominio": "gamersegames.com.br" },
+        { "nome": "Game Reporter", "url": "https://www.gamereporter.com.br/shadows-of-chroma-tower-team17-playtest/", "dominio": "gamereporter.com.br" }
+      ],
+      "nota": 7.8,
+      "justificativa": "Parceria internacional relevante para um estúdio brasileiro, com publisher de peso e playtest já disponível; boa representatividade da cena nacional.",
+      "pesquisador": "radar-empresas-nacionais"
+    },
+    {
+      "posicao": 6,
+      "slug": "playerunknown-productions-declarada-falida",
+      "titulo": "Estúdio do criador de PUBG, PlayerUnknown Productions, é revelado como falido",
+      "resumo": "Reportagem publicada em 4 de dezembro revelou que a PlayerUnknown Productions, estúdio de Brendan Greene sediado em Amsterdã, foi declarada falida pela justiça holandesa em agosto de 2026, mas o fato só se tornou público agora. O projeto 'metaverso' Artemis estava cerca de 30% completo; o fechamento é atribuído à baixa receita do free-to-play Prologue: Go Wayback e à falta de novos investidores.",
+      "tipo": "noticia",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PC"],
+      "tags": ["estudio", "falencia", "pubg", "indie"],
+      "dataFato": "2026-12-04",
+      "janelaEstendida": false,
+      "fonte": { "nome": "Game Developer", "url": "https://www.gamedeveloper.com/business/playerunknown-productions-from-pubg-creator-brendan-greene-files-for-bankruptcy", "dominio": "gamedeveloper.com" },
+      "fontesSecundarias": [
+        { "nome": "PC Gamer", "url": "https://www.pcgamer.com/games/survival-crafting/pubg-creators-studio-quietly-filed-for-bankruptcy-and-ceased-operations-in-august/", "dominio": "pcgamer.com" },
+        { "nome": "WCCFTech", "url": "https://wccftech.com/pubg-creator-brendan-greene-playerunknown-productions-bankruptcy/", "dominio": "wccftech.com" }
+      ],
+      "nota": 7.3,
+      "justificativa": "Fato revelado publicamente dentro da janela, com impacto simbólico sobre o legado do criador de PUBG, apesar de o fechamento em si ser antigo.",
+      "pesquisador": "radar-empresas-internacionais"
+    },
+    {
+      "posicao": 7,
+      "slug": "arvore-lanca-fabula-rasa-dead-man-talking-no-meta-quest",
+      "titulo": "ARVORE lança Fabula Rasa: Dead Man Talking no Meta Quest com diálogos por IA",
+      "resumo": "A ARVORE, estúdio brasileiro de XR vencedor do Emmy, lançou 'Fabula Rasa: Dead Man Talking' para Meta Quest 3 e 3S, com diálogos em tempo real mediados por IA e narrativa gerada por improviso em uma praça medieval com nove personagens. O download é gratuito, mas cada sessão exige uma chave de acesso; o título já havia vencido o XR Experience Audience Award no SXSW 2026 e o Best of Tech no Miami Filmgate Interactive.",
+      "tipo": "lancamento",
+      "escopo": "nacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["Meta Quest 3", "Meta Quest 3S"],
+      "tags": ["realidade-virtual", "ia", "estudio-brasileiro", "indie"],
+      "dataFato": "2026-12-03",
+      "janelaEstendida": false,
+      "fonte": { "nome": "Epic Geek", "url": "https://epicgeek.com.br/arvore-fabula-rasa-dead-man-talking-meta-quest-ia/", "dominio": "epicgeek.com.br" },
+      "fontesSecundarias": [
+        { "nome": "Arkade", "url": "https://arkade.com.br/fabula-rasa-dead-man-talking-chega-gratis-no-meta-quest-3-e-3s-com-ia-e-improvisacao/", "dominio": "arkade.com.br" },
+        { "nome": "Drops de Jogos", "url": "https://dropsdejogos.uai.com.br/noticias/indie/arvore-lanca-premiada-experiencia-de-realidade-virtual-fabula-rasa-dead-man-talking-no-meta-quest-3-e-3s/", "dominio": "dropsdejogos.uai.com.br" },
+        { "nome": "Xataka Brasil", "url": "https://www.xataka.com.br/diversos/fabula-rasa-jogo-brasileiro-vr-com-ia-chega-ao-meta-quest", "dominio": "xataka.com.br" }
+      ],
+      "nota": 7.6,
+      "justificativa": "Lançamento de estúdio brasileiro premiado internacionalmente, com proposta tecnológica inovadora (diálogos por IA); reforça a cota nacional com boa qualidade de fonte.",
+      "pesquisador": "radar-empresas-nacionais"
+    },
+    {
+      "posicao": 8,
+      "slug": "isurus-sai-do-cblol-2026",
+      "titulo": "Isurus anuncia saída do CBLOL 2026",
+      "resumo": "A Riot Games confirmou que a Isurus não disputará o CBLOL 2026, citando questões internas de negócio e desvantagens estruturais como organização convidada, incluindo dificuldades de planejamento de longo prazo e manutenção de equipe de academy. A vaga será preenchida por uma organização do ecossistema Tier 2 da América do Sul, a ser anunciada em breve.",
+      "tipo": "esports",
+      "escopo": "nacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PC"],
+      "tags": ["cblol", "lol", "esports", "organizacao"],
+      "dataFato": "2026-12-04",
+      "janelaEstendida": false,
+      "fonte": { "nome": "Mais Esports", "url": "https://maisesports.com.br/cblol-2026-riot-anuncia-saida-da-isurus-substituto-sera-escolhido-no-tier-2", "dominio": "maisesports.com.br" },
+      "fontesSecundarias": [
+        { "nome": "Itatiaia", "url": "https://www.itatiaia.com.br/esportes/esports/isurus-nao-disputara-o-cblol-2026-entenda-motivos-e-veja-possiveis-substitutos/", "dominio": "itatiaia.com.br" },
+        { "nome": "Pichau Arena", "url": "https://www.pichauarena.com.br/lol/lol-cblol-isurus-2026/", "dominio": "pichauarena.com.br" }
+      ],
+      "nota": 7.2,
+      "justificativa": "Mudança relevante na grade de equipes do principal campeonato brasileiro de League of Legends, com impacto direto na cena competitiva nacional.",
+      "pesquisador": "radar-esports"
+    },
+    {
+      "posicao": 9,
+      "slug": "monster-hunter-wilds-chega-ao-switch-2",
+      "titulo": "Monster Hunter Wilds é lançado no Nintendo Switch 2",
+      "resumo": "Monster Hunter Wilds chegou oficialmente ao Nintendo Switch 2 em 4 de dezembro de 2026, trazendo todo o conteúdo de atualizações já lançado em outras plataformas, incluindo o monstro Lagiacrus e a colaboração com Final Fantasy XIV. A versão padrão custa US$ 39,99 e a Gold Edition, US$ 79,99, com suporte a crossplay total.",
+      "tipo": "lancamento",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["Switch 2"],
+      "tags": ["monster-hunter", "capcom", "nintendo", "lancamento"],
+      "dataFato": "2026-12-04",
+      "janelaEstendida": false,
+      "fonte": { "nome": "Gematsu", "url": "https://www.gematsu.com/2026/09/monster-hunter-wilds-for-switch-2-launches-december-4", "dominio": "gematsu.com" },
+      "fontesSecundarias": [
+        { "nome": "Virtwave", "url": "https://www.virtwave.com/blog/monster-hunter-wilds-switch-2-release-date-price-size", "dominio": "virtwave.com" },
+        { "nome": "Stupid Dope", "url": "https://stupiddope.com/2026/12/monster-hunter-wilds-reaches-switch-2-on-december-4-headlining-nintendos-december-lineup/", "dominio": "stupiddope.com" }
+      ],
+      "nota": 7.5,
+      "justificativa": "Chegada de um dos maiores sucessos da Capcom ao Switch 2 amplia a base de jogadores do título, com relevância direta para o público do console.",
+      "pesquisador": "radar-lancamentos-internacionais"
+    },
+    {
+      "posicao": 10,
+      "slug": "marvels-wolverine-atualizacao-permadeath",
+      "titulo": "Marvel's Wolverine recebe atualização gratuita com modo permadeath",
+      "resumo": "A Insomniac Games lançou em 4 de dezembro uma atualização gratuita para Marvel's Wolverine no PS5, adicionando o modo desafio 'The Death of Wolverine' (permadeath, que reinicia a história a cada morte), quatro novos Nightmare Trials, uma skin inspirada em X-Men '97 e novas técnicas de combate.",
+      "tipo": "noticia",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PS5"],
+      "tags": ["marvel", "insomniac", "playstation", "atualizacao"],
+      "dataFato": "2026-12-04",
+      "janelaEstendida": false,
+      "fonte": { "nome": "PlayStation Blog", "url": "https://blog.playstation.com/2026/12/04/marvels-wolverine-december-update-out-today-brings-expanded-combat-options-permadeath-mode-and-more/", "dominio": "blog.playstation.com" },
+      "fontesSecundarias": [
+        { "nome": "Gamereactor", "url": "https://www.gamereactor.eu/marvels-wolverine-december-update-permadeath-suit/", "dominio": "gamereactor.eu" },
+        { "nome": "NotebookCheck", "url": "https://www.notebookcheck.net/Marvel-s-Wolverine-gets-a-big-new-update-that-adds-a-new-suit-Nightmare-Trials-Permadeath-Mode-and-more.1468358.0.html", "dominio": "notebookcheck.net" }
+      ],
+      "nota": 7.0,
+      "justificativa": "Atualização gratuita relevante para um dos grandes exclusivos de PS5, anunciada via fonte primária oficial da PlayStation.",
+      "pesquisador": "radar-lancamentos-internacionais"
+    }
+  ],
+  "tambemNoRadar": [
+    {
+      "slug": "cs2-furia-vence-1win-pgl-major-singapore",
+      "titulo": "CS2: FURIA vence a 1win e avança aos playoffs do PGL Major Singapore",
+      "resumo": "No Stage 3 do PGL Major Singapore 2026, a FURIA venceu a 1win por 2-0 (Cache 13-1, Dust2 13-6), fechando a fase suíça com saldo 3-0 e garantindo vaga direta nos playoffs junto com a FUT. Astralis e 100 Thieves foram eliminados no mesmo dia.",
+      "tipo": "esports",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PC"],
+      "tags": ["cs2", "furia", "esports", "major"],
+      "dataFato": "2026-12-04",
+      "janelaEstendida": false,
+      "fonte": { "nome": "Hotspawn", "url": "https://www.hotspawn.com/counter-strike/news/pgl-major-singapore-2026-stage-3-day-3-results", "dominio": "hotspawn.com" },
+      "fontesSecundarias": [
+        { "nome": "TalkEsport", "url": "https://www.talkesport.com/news/cs2/pgl-singapore-major-2026-stage-3-results/", "dominio": "talkesport.com" },
+        { "nome": "Liquipedia", "url": "https://liquipedia.net/counterstrike/PGL/2026/Singapore/Stage_3", "dominio": "liquipedia.net" }
+      ],
+      "nota": 6.8,
+      "justificativa": "Bom resultado da FURIA no Major, mas fica atrás de notícias com maior impacto estrutural para o dia.",
+      "pesquisador": "radar-esports"
+    },
+    {
+      "slug": "sindicato-qa-activision-ratifica-contrato-coletivo",
+      "titulo": "QA testers da Activision ratificam primeiro contrato coletivo",
+      "resumo": "O Communications Workers of America (CWA) anunciou que mais de 260 testadores de QA da Activision ratificaram o primeiro contrato coletivo de três anos após mais de dois anos de negociação. O acordo garante aumentos salariais, limites ao crunch obrigatório e salvaguardas sobre uso de IA no trabalho.",
+      "tipo": "noticia",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": [],
+      "tags": ["activision", "sindicato", "trabalho", "qa"],
+      "dataFato": "2026-12-03",
+      "janelaEstendida": false,
+      "fonte": { "nome": "Checkpoint Gaming", "url": "https://checkpointgaming.net/news/2026/12/activision-qa-testers-ratify-first-union-contract/", "dominio": "checkpointgaming.net" },
+      "fontesSecundarias": [
+        { "nome": "Particle News", "url": "https://particle.news/story/activision-qa-testers-ratify-three-year-union-contract", "dominio": "particle.news" },
+        { "nome": "Wisevoter", "url": "https://wisevoter.com/world/us/2026/12/03/activision-union-ratify-call-of-duty-qa-contract", "dominio": "wisevoter.com" }
+      ],
+      "nota": 6.5,
+      "justificativa": "Marco importante nas relações trabalhistas da indústria, mas de impacto mais restrito ao público gamer em geral.",
+      "pesquisador": "radar-empresas-internacionais"
+    },
+    {
+      "slug": "embratur-lanca-4a-edicao-brasil-ta-pra-game",
+      "titulo": "Embratur e Abragames lançam 4ª edição do prêmio Brasil Tá Pra Game",
+      "resumo": "A Embratur e a Abragames lançaram a quarta edição do prêmio Brasil Tá Pra Game, com inscrições gratuitas entre 7 de dezembro de 2026 e 29 de janeiro de 2027 para jogos brasileiros com referências culturais e turísticas do país. A novidade é a parceria com o Ministério da Cultura, prevendo incluir os jogos premiados na futura plataforma pública Game Brasil.",
+      "tipo": "noticia",
+      "escopo": "nacional",
+      "confiabilidade": "confirmado",
+      "plataformas": [],
+      "tags": ["premio", "governo", "cultura", "estudio-brasileiro"],
+      "dataFato": "2026-12-03",
+      "janelaEstendida": false,
+      "fonte": { "nome": "Drops de Jogos", "url": "https://dropsdejogos.uai.com.br/noticias/indie/embratur-lanca-4a-edicao-do-premio-brasil-ta-pra-game-para-promover-o-pais-por-meio-dos-jogos-digitais/", "dominio": "dropsdejogos.uai.com.br" },
+      "fontesSecundarias": [
+        { "nome": "Brasil Turis", "url": "https://brasilturis.com.br/2026/12/04/embratur-e-abragames-lancam-quarta-edicao-do-brasil-ta-pra-game/", "dominio": "brasilturis.com.br" },
+        { "nome": "Suco de Manga", "url": "https://sucodemanga.com.br/premio-brasil-ta-pra-game-4-edicao-embratur-abragames-inscricoes/", "dominio": "sucodemanga.com.br" }
+      ],
+      "nota": 6.0,
+      "justificativa": "Iniciativa institucional relevante para o setor nacional, mas com apelo mais restrito ao público gamer em geral comparado aos itens do TOP 10.",
+      "pesquisador": "radar-empresas-nacionais"
+    },
+    {
+      "slug": "talos-principle-3-data-lancamento-xbox",
+      "titulo": "The Talos Principle 3 ganha data e chega ao Xbox Series",
+      "resumo": "A Devolver Digital e a Croteam anunciaram que The Talos Principle 3, encerramento da trilogia de puzzles, será lançado em 11 de março de 2027 para PC, PS5 e, pela primeira vez confirmado, Xbox Series X/S.",
+      "tipo": "noticia",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PC", "PS5", "Xbox Series"],
+      "tags": ["devolver-digital", "croteam", "puzzle", "lancamento"],
+      "dataFato": "2026-12-03",
+      "janelaEstendida": false,
+      "fonte": { "nome": "DSOGaming", "url": "https://www.dsogaming.com/news/the-talos-principle-3-is-coming-to-pc-on-march-11/", "dominio": "dsogaming.com" },
+      "fontesSecundarias": [
+        { "nome": "GameWatcher", "url": "https://www.gamewatcher.com/the-talos-principle-3-sets-march-2027-release-date-and-adds-xbox", "dominio": "gamewatcher.com" },
+        { "nome": "VGChartz", "url": "https://www.vgchartz.com/article/469818/the-talos-principle-3-launches-march-11-2027-for-ps5-xbox-series-and-pc/", "dominio": "vgchartz.com" }
+      ],
+      "nota": 5.8,
+      "justificativa": "Anúncio de data futura relevante para fãs de puzzle, mas impacto imediato menor que os destaques do dia.",
+      "pesquisador": "radar-lancamentos-internacionais"
+    },
+    {
+      "slug": "logitech-g-linha-pro-chega-ao-brasil",
+      "titulo": "Logitech G lança seis periféricos da linha PRO no Brasil",
+      "resumo": "A Logitech G anunciou a chegada ao Brasil de seis novos periféricos da linha PRO, incluindo mouse PRO X3 SUPERSTRIKE, teclado PRO X2 RAPID e headset PRO X3 LIGHTSPEED, com preços entre R$ 499,90 e R$ 1.699,90. As edições especiais SUPERLIGHT serão vendidas exclusivamente pela Amazon e Logitech Store.",
+      "tipo": "lancamento",
+      "escopo": "nacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PC"],
+      "tags": ["hardware", "perifericos", "logitech"],
+      "dataFato": "2026-12-04",
+      "janelaEstendida": false,
+      "fonte": { "nome": "Olhar Digital", "url": "https://olhardigital.com.br/2026/12/04/games-e-consoles/logitech-g-linha-pro-novos-perifericos-brasil", "dominio": "olhardigital.com.br" },
+      "fontesSecundarias": [
+        { "nome": "Última Ficha", "url": "https://ultimaficha.com.br/2026/12/03/logitech-g-linha-pro-brasil/", "dominio": "ultimaficha.com.br" },
+        { "nome": "Gamer Point", "url": "https://www.gamerpoint.com.br/noticias/logitech-g-anuncia-novos-perifericos-para-o-brasil-com-yeti-2-teclado-rapid-trigger-e-linha-pro/", "dominio": "gamerpoint.com.br" }
+      ],
+      "nota": 5.5,
+      "justificativa": "Lançamento de hardware relevante para o mercado nacional, mas de apelo mais restrito a entusiastas de periféricos.",
+      "pesquisador": "radar-lancamentos-nacionais"
+    },
+    {
+      "slug": "palworld-atualizacao-1-1-side-by-side",
+      "titulo": "Palworld anuncia data da atualização 1.1 'Side by Side'",
+      "resumo": "A Pocketpair confirmou que a atualização 1.1 de Palworld, 'Side by Side', chega em 15 de dezembro de 2026, permitindo recrutar os chefes de torre como aliados. É a primeira grande atualização desde o lançamento oficial do jogo.",
+      "tipo": "noticia",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PC", "Steam"],
+      "tags": ["palworld", "pocketpair", "atualizacao"],
+      "dataFato": "2026-12-04",
+      "janelaEstendida": false,
+      "fonte": { "nome": "Game*Spark", "url": "https://en.gamespark.jp/article/2026/12/04/2978.html", "dominio": "gamespark.jp" },
+      "fontesSecundarias": [
+        { "nome": "TheGamer", "url": "https://www.thegamer.com/palworld-1-1-side-by-side-update-details/", "dominio": "thegamer.com" },
+        { "nome": "TBreak", "url": "https://tbreak.com/palworld-1-1-side-by-side-release-date/", "dominio": "tbreak.com" }
+      ],
+      "nota": 5.3,
+      "justificativa": "Anúncio de atualização relevante para a base de jogadores de Palworld, mas sem grande repercussão fora da comunidade do jogo.",
+      "pesquisador": "radar-lancamentos-internacionais"
+    }
+  ],
+  "descartados": [
+    { "titulo": "Krafton investe 527 bilhões de wons em IA e cria subsidiária de data center", "motivo": "fato de baixo interesse direto para o público gamer e nota baixa atribuída pelo próprio pesquisador; não compete com os destaques do dia" },
+    { "titulo": "Turca Machina Games levanta US$ 5,25 milhões em rodada seed para jogos puzzle mobile", "motivo": "rodada de investimento de estúdio pouco conhecido, sem repercussão relevante para o público geral" },
+    { "titulo": "Second Stone é anunciado também para Xbox Series, PS5 e Switch 2", "motivo": "anúncio de porte menor sem data de lançamento definida, impacto limitado" },
+    { "titulo": "Prison Architect 2 ganha trailer no Xbox com janela de lançamento na primavera de 2027", "motivo": "trailer sem novidades substanciais e sem fontes secundárias que confirmem repercussão" },
+    { "titulo": "Pesquisa da Abragames mostra indústria brasileira de games com 1,68 mil operações e R$ 495 milhões em faturamento", "motivo": "fato original de 27/11/2026, fora da janela mesmo considerando a janela estendida de 48h" }
+  ]
+}
