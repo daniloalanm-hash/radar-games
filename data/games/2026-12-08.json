@@ -1,0 +1,306 @@
+{
+  "categoria": "games",
+  "data": "2026-12-08",
+  "geradoEm": "2026-12-08T21:30:00-03:00",
+  "janela": { "inicio": "2026-12-07T21:00:00-03:00", "fim": "2026-12-08T21:00:00-03:00" },
+  "observacao": null,
+  "itens": [
+    {
+      "posicao": 1,
+      "slug": "bonfire-studios-fecha-11-dias-apos-lancamento-de-arkheron",
+      "titulo": "Bonfire Studios fecha apenas 11 dias após lançamento de Arkheron em Early Access",
+      "resumo": "A Bonfire Studios, fundada pelo ex-executivo da Blizzard Rob Pardo, anunciou o fechamento em 8 de dezembro de 2026, apenas 11 dias após lançar seu primeiro jogo, o battle royale Arkheron, em Early Access (27 de novembro). O estúdio havia levantado US$ 80 milhões e trabalhado seis anos no projeto, mas não atingiu a base de jogadores necessária; os servidores serão desligados em 31 de dezembro, com reembolso a todos os compradores.",
+      "tipo": "noticia",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PS5", "Xbox Series", "PC"],
+      "tags": ["fechamento-de-estudio", "battle-royale", "early-access"],
+      "dataFato": "2026-12-08",
+      "janelaEstendida": false,
+      "fonte": { "nome": "Game Informer", "url": "https://gameinformer.com/2026/12/08/11-days-after-the-early-access-launch-of-its-first-game-arkheron-bonfire-studios-is", "dominio": "gameinformer.com" },
+      "fontesSecundarias": [
+        { "nome": "PC Gamer", "url": "https://www.pcgamer.com/games/action/ex-blizzard-ccos-studio-shuts-down-after-its-first-games-early-access-were-clearly-much-better-at-making-games-than-we-are-at-marketing-them/", "dominio": "pcgamer.com" },
+        { "nome": "GameSpot", "url": "https://www.gamespot.com/articles/former-blizzard-executives-new-game-arkheron-is-shutting-down-after-just-35-days/", "dominio": "gamespot.com" }
+      ],
+      "nota": 8.8,
+      "justificativa": "Caso raro e extremo de fechamento de estúdio quase imediatamente após lançamento, com grande repercussão e múltiplas fontes de peso confirmando os mesmos fatos e datas.",
+      "pesquisador": "radar-empresas-internacionais"
+    },
+    {
+      "posicao": 2,
+      "slug": "pgl-major-singapore-2026-chaveamento-playoffs-furia-spirit-vitality",
+      "titulo": "PGL Major Singapore 2026: FURIA, Spirit e Vitality caem do mesmo lado da chave nos playoffs",
+      "resumo": "Com o fim da Stage 3 do PGL Major Singapore 2026, oito equipes avançaram aos playoffs: FURIA, FUT, G2, Vitality, The One, Ninjas in Pyjamas, Natus Vincere e Team Spirit. O chaveamento colocou as três favoritas pré-torneio — FURIA, Spirit e Vitality — do mesmo lado da chave, com FURIA enfrentando Spirit nas quartas de final em 11 de dezembro.",
+      "tipo": "esports",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PC"],
+      "tags": ["cs2", "major", "furia", "playoffs"],
+      "dataFato": "2026-12-08",
+      "janelaEstendida": false,
+      "fonte": { "nome": "HLTV", "url": "https://www.hltv.org/news/46196/pgl-major-singapore-playoff-bracket-set", "dominio": "hltv.org" },
+      "fontesSecundarias": [
+        { "nome": "Liquipedia", "url": "https://liquipedia.net/counterstrike/PGL/2026/Singapore", "dominio": "liquipedia.net" }
+      ],
+      "nota": 8.3,
+      "justificativa": "Grande evento de CS2 com forte presença brasileira (FURIA) e desfecho de chaveamento de alto impacto para o público competitivo. Fonte de referência do cenário (HLTV).",
+      "pesquisador": "radar-esports"
+    },
+    {
+      "posicao": 3,
+      "slug": "camouflaj-se-torna-independente-apos-separar-da-meta",
+      "titulo": "Camouflaj se torna estúdio independente após se separar da Meta",
+      "resumo": "A Camouflaj, estúdio por trás de Batman: Arkham Shadow e Marvel's Iron Man VR, anunciou em 8 de dezembro de 2026 que concluiu sua separação da Meta, que havia demitido boa parte da equipe em janeiro. O fundador Ryan Payton negociou a recuperação do nome e tecnologia do estúdio, que opera com mais de 30 funcionários desde abril e revelou como primeiro projeto independente a versão de Lumines Arise para Meta Quest 3.",
+      "tipo": "noticia",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": [],
+      "tags": ["estudio-independente", "vr", "meta"],
+      "dataFato": "2026-12-08",
+      "janelaEstendida": false,
+      "fonte": { "nome": "Instant Gaming News", "url": "https://news.instant-gaming.com/en/articles/23433-camouflaj-the-studio-known-for-batman-arkham-shadow-has-become-independent", "dominio": "news.instant-gaming.com" },
+      "fontesSecundarias": [
+        { "nome": "GamersHeroes", "url": "https://www.gamersheroes.com/gaming-news/camouflaj-returning-as-independent-studio/", "dominio": "gamersheroes.com" },
+        { "nome": "Variety", "url": "https://variety.com/2026/gaming/news/batman-arkham-shadow-camouflaj-lumines-arise-meta-game-1236969049/", "dominio": "variety.com" }
+      ],
+      "nota": 7.6,
+      "justificativa": "Movimento relevante no cenário de estúdios VR, com confirmação direta do fundador no mesmo dia e repercussão em veículos de peso como Variety.",
+      "pesquisador": "radar-empresas-internacionais"
+    },
+    {
+      "posicao": 4,
+      "slug": "lags-awards-2026-destaca-indies-brasileiros-e-dois-finalistas-a-goty",
+      "titulo": "LAGS Awards 2026 celebra indies brasileiros e leva dois jogos nacionais à disputa de Jogo do Ano",
+      "resumo": "O Latin American Games Showcase Awards 2026, realizado em parceria com o The Game Awards, anunciou seus vencedores em cerimônia no dia 8 de dezembro, às 21h. Dos 39 finalistas totais, 16 eram jogos brasileiros, somando 30 indicações em 16 das 18 categorias; 'A Investigação Póstuma' e 'Subversive Memories' disputaram Jogo do Ano, cada um com cinco indicações.",
+      "tipo": "esports",
+      "escopo": "nacional",
+      "confiabilidade": "confirmado",
+      "plataformas": [],
+      "tags": ["premiacao", "indie", "brasil"],
+      "dataFato": "2026-12-08",
+      "janelaEstendida": false,
+      "fonte": { "nome": "Drops de Jogos", "url": "https://dropsdejogos.uai.com.br/noticias/indie/16-jogos-indie-brasileiros-estao-entre-os-39-finalistas-do-latin-american-games-showcase-awards-2026/", "dominio": "dropsdejogos.uai.com.br" },
+      "fontesSecundarias": [
+        { "nome": "Gamer Social Club", "url": "https://gamersocialclub.ca/2026/12/08/all-the-announcements-from-the-latin-american-games-showcase-awards-2026/", "dominio": "gamersocialclub.ca" },
+        { "nome": "BNews", "url": "https://www.bnews.com.br/noticias/bnews-pop/jogo-brasileiro-inspirado-em-machado-de-assis-disputa-cinco-categorias-no-lags-awards.html", "dominio": "bnews.com.br" }
+      ],
+      "nota": 7.8,
+      "justificativa": "Forte presença de estúdios e jogos brasileiros em premiação regional de peso, reforçando a cota nacional com fato bem documentado e verificado no dia da cerimônia.",
+      "pesquisador": "radar-empresas-nacionais"
+    },
+    {
+      "posicao": 5,
+      "slug": "minecraft-26-4-deep-freeze-chega-com-cavernas-de-gelo",
+      "titulo": "Minecraft 26.4 \"Deep Freeze\" chega com cavernas de gelo e o inimigo Frostbite",
+      "resumo": "A Mojang lançou em 8 de dezembro de 2026 o update Minecraft 26.4 'Deep Freeze', quarto e último game drop do ano, trazendo cavernas de gelo, o novo inimigo 'Frostbite' (zumbi congelado que ataca à distância), dois conjuntos de blocos inéditos e melhorias no jukebox. A atualização chegou simultaneamente às edições Java (26.4) e Bedrock (26.70).",
+      "tipo": "lancamento",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PC"],
+      "tags": ["minecraft", "atualizacao", "mojang"],
+      "dataFato": "2026-12-08",
+      "janelaEstendida": false,
+      "fonte": { "nome": "Minecraft.pl", "url": "https://minecraft.pl/en/news/minecraft-26-4-deep-freeze-release-on-december-8", "dominio": "minecraft.pl" },
+      "fontesSecundarias": [
+        { "nome": "BisectHosting", "url": "https://www.bisecthosting.com/blog/minecraft-26-4-update-release-date-patch-notes-winter-game-drop-snapshots-ice-caves-frostbite-zombie", "dominio": "bisecthosting.com" },
+        { "nome": "ZAP-Hosting", "url": "https://zap-hosting.com/en/blog/minecraft-26-4-deep-freeze-update", "dominio": "zap-hosting.com" }
+      ],
+      "nota": 7.4,
+      "justificativa": "Lançamento de update de um dos jogos mais jogados do mundo, com alto impacto para a base de jogadores, embora sem grandes novidades estruturais.",
+      "pesquisador": "radar-lancamentos-internacionais"
+    },
+    {
+      "posicao": 6,
+      "slug": "ceo-da-legacy-ve-pouca-chance-de-acertar-com-insani-para-2027",
+      "titulo": "CEO da Legacy vê pouca chance de fechar com insani para a temporada 2027",
+      "resumo": "Ricardo 'dead' Sinigaglia, CEO da Legacy, afirmou em entrevista no PGL Major Singapore que a contratação de Felipe 'insani' Yuji (ex-MIBR) é pouco provável, citando concorrência da NAVI e o cronograma apertado da equipe (inscrição de roster até 3 de janeiro, treinos a partir do dia 4). A Legacy deve definir uma segunda opção de contratação em um ou dois dias, sem esperar a decisão de insani.",
+      "tipo": "noticia",
+      "escopo": "nacional",
+      "confiabilidade": "confirmado",
+      "plataformas": [],
+      "tags": ["cs2", "transferencia", "legacy"],
+      "dataFato": "2026-12-08",
+      "janelaEstendida": false,
+      "fonte": { "nome": "Dust2", "url": "https://www.dust2.com.br/noticias/80782/dead-admite-proposta-mas-ve-pouca-chance-de-insani-na-legacy", "dominio": "dust2.com.br" },
+      "fontesSecundarias": [
+        { "nome": "Draft5", "url": "https://draft5.gg/noticia/legacy-e-navi-disputam-contratacao-de-insani", "dominio": "draft5.gg" }
+      ],
+      "nota": 7.2,
+      "justificativa": "Movimento relevante do mercado de transferências de CS2 nacional, com declaração direta de dirigente e prazo concreto de decisão, reforçando a cota de notícias nacionais.",
+      "pesquisador": "radar-esports"
+    },
+    {
+      "posicao": 7,
+      "slug": "the-precinct-chega-ao-xbox-game-pass-com-atualizacao",
+      "titulo": "The Precinct chega ao Xbox Game Pass com nova atualização de gameplay",
+      "resumo": "O jogo policial 'The Precinct' entrou no Xbox Game Pass Ultimate, Premium e PC Game Pass em 8 de dezembro de 2026, disponível em nuvem, consoles, portáteis e PC. A mesma data trouxe atualização com rotas de GPS para chamadas de caminhão blindado, semáforos amarelos e nova configuração de mira automática; a chegada ao Switch 2 está prevista para 17 de dezembro.",
+      "tipo": "lancamento",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["Xbox Series", "PC"],
+      "tags": ["game-pass", "atualizacao"],
+      "dataFato": "2026-12-08",
+      "janelaEstendida": false,
+      "fonte": { "nome": "WorthPlaying", "url": "https://worthplaying.com/article/2026/12/8/news/151606-the-precinct-now-available-through-xbox-game-pass-gets-new-update-coming-to-nintendo-switch-2-next-week-trailer/", "dominio": "worthplaying.com" },
+      "fontesSecundarias": [
+        { "nome": "Game Rant", "url": "https://gamerant.com/xbox-game-pass-december-2026-games-retro-gta-like-the-precinct-grinch-2/", "dominio": "gamerant.com" },
+        { "nome": "Insider Gaming", "url": "https://insider-gaming.com/xbox-game-pass-december-2026-wave-1-games/", "dominio": "insider-gaming.com" }
+      ],
+      "nota": 6.8,
+      "justificativa": "Chegada relevante ao Game Pass combinada com atualização de conteúdo no mesmo dia, de interesse direto para assinantes do serviço.",
+      "pesquisador": "radar-lancamentos-internacionais"
+    },
+    {
+      "posicao": 8,
+      "slug": "leak-da-steamdb-reforca-existencia-de-back-4-blood-2",
+      "titulo": "Leak da SteamDB reforça existência de Back 4 Blood 2",
+      "resumo": "Uma listagem na SteamDB referente a um 'Back 4 Blood 2 Closed Beta Test' recebeu nome oficial e key art em 7 de dezembro de 2026, após aparecer sem identificação desde 17 de novembro. A arte mostra quatro sobreviventes descendo de helicóptero contra uma horda de Ridden, incluindo o retorno do inimigo 'Tallboy'; nem a Turtle Rock Studios nem o The Game Awards confirmaram o jogo oficialmente.",
+      "tipo": "vazamento",
+      "escopo": "internacional",
+      "confiabilidade": "rumor",
+      "plataformas": ["PC"],
+      "tags": ["leak", "turtle-rock", "beta"],
+      "dataFato": "2026-12-07",
+      "janelaEstendida": false,
+      "fonte": { "nome": "PC Gamer", "url": "https://www.pcgamer.com/games/fps/back-4-blood-2-leaked-by-steamdb-beta-test-listing/", "dominio": "pcgamer.com" },
+      "fontesSecundarias": [
+        { "nome": "VideoCardz", "url": "https://videocardz.com/newz/back-4-blood-2-closed-beta-test-appears-on-steamdb-ahead-of-the-game-awards", "dominio": "videocardz.com" },
+        { "nome": "Bloody Disgusting", "url": "https://bloody-disgusting.com/video-games/3977777/closed-beta-test-for-back-4-blood-2-listed-on-steamdb/", "dominio": "bloody-disgusting.com" }
+      ],
+      "nota": 6.9,
+      "justificativa": "Rumor de sequência muito aguardada ganha força com evidência concreta (key art e nome oficial), mas ainda sem confirmação da desenvolvedora, por isso fica fora do topo.",
+      "pesquisador": "radar-lancamentos-internacionais"
+    },
+    {
+      "posicao": 9,
+      "slug": "bot-vinnik-chess-masters-academy-lanca-na-steam-com-dublagem-pt-br",
+      "titulo": "BOT.VINNIK Chess Masters Academy, da brasileira Deep Green Games, lança na Steam com dublagem em PT-BR",
+      "resumo": "O estúdio carioca Deep Green Games lançou 'BOT.VINNIK Chess Masters Academy' na Steam em 8 de dezembro de 2026, jogo de xadrez com estética retrofuturista e tutor virtual soviético. A página da Steam confirma suporte completo em português do Brasil, incluindo áudio dublado, interface e legendas.",
+      "tipo": "lancamento",
+      "escopo": "nacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PC"],
+      "tags": ["lancamento", "brasil", "xadrez"],
+      "dataFato": "2026-12-08",
+      "janelaEstendida": false,
+      "fonte": { "nome": "Steam", "url": "https://store.steampowered.com/app/3820000/BOTVINNIK_Chess_Masters_Academy/", "dominio": "store.steampowered.com" },
+      "fontesSecundarias": [
+        { "nome": "Drops de Jogos", "url": "https://dropsdejogos.uai.com.br/noticias/indie/novo-jogo-brasileiro-da-deep-green-games-ganha-demo-na-steam/", "dominio": "dropsdejogos.uai.com.br" }
+      ],
+      "nota": 6.5,
+      "justificativa": "Lançamento nacional com localização completa em português, reforçando a cota de notícias do Brasil com fato verificável diretamente na própria página do jogo.",
+      "pesquisador": "radar-lancamentos-nacionais"
+    },
+    {
+      "posicao": 10,
+      "slug": "pc-gaming-show-most-wanted-2026-revela-jogos-aguardados",
+      "titulo": "PC Gaming Show: Most Wanted 2026 revela e exibe novos jogos",
+      "resumo": "O evento 'PC Gaming Show: Most Wanted' foi realizado em 8 de dezembro de 2026, destacando os 20 jogos mais aguardados votados por um conselho de mais de 120 jornalistas e criadores de conteúdo, com trailers de revelação e gameplay para títulos como Lost Boys of Mottistone, Highland Gods, Ready or Not: The Fifth Gate e Darkshaper: Caesar.",
+      "tipo": "noticia",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PC"],
+      "tags": ["evento", "showcase", "pc-gaming-show"],
+      "dataFato": "2026-12-08",
+      "janelaEstendida": false,
+      "fonte": { "nome": "PC Gamer", "url": "https://www.pcgamer.com/gaming-industry/events-conferences/everything-announced-at-the-pc-gaming-show-most-wanted-2026/", "dominio": "pcgamer.com" },
+      "fontesSecundarias": [
+        { "nome": "Gaming Trend", "url": "https://gamingtrend.com/news/roundup-everything-shown-at-the-pc-gaming-show-most-wanted-2026/", "dominio": "gamingtrend.com" },
+        { "nome": "3DMGame", "url": "https://en.3dmgame.com/news/12567", "dominio": "en.3dmgame.com" }
+      ],
+      "nota": 6.3,
+      "justificativa": "Evento de showcase com volume relevante de anúncios para o público PC gamer, mas sem um destaque isolado de grande impacto que justifique posição mais alta.",
+      "pesquisador": "radar-lancamentos-internacionais"
+    }
+  ],
+  "tambemNoRadar": [
+    {
+      "slug": "vct-2027-riot-anuncia-formato-e-ingressos-para-masters-seoul",
+      "titulo": "VCT 2027: Riot anuncia formato completo e início de vendas de ingressos para Masters Seoul",
+      "resumo": "A Riot Games revelou a estrutura completa do VCT 2027, incluindo o novo sistema aberto multi-tier da EMEA (Kickoff em Berlim em 14 de janeiro) e confirmou que os três melhores times de cada Kickoff regional avançam ao Masters Seoul (20 de fevereiro a 7 de março de 2027). Os ingressos começaram a ser vendidos em 8 de dezembro de 2026 via Tixr.",
+      "tipo": "noticia",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PC"],
+      "tags": ["valorant", "vct", "riot-games"],
+      "dataFato": "2026-12-08",
+      "janelaEstendida": false,
+      "fonte": { "nome": "Unplayed", "url": "https://unplayed.gg/blog/valorant-vct-2027-schedule", "dominio": "unplayed.gg" },
+      "fontesSecundarias": [
+        { "nome": "Fanboy Destroy", "url": "https://fanboydestroy.com/esports/riot-games-sets-vct-emea-2027-format-warsaw-istanbul-finals/", "dominio": "fanboydestroy.com" },
+        { "nome": "Unplayed", "url": "https://unplayed.gg/blog/valorant-masters-seoul", "dominio": "unplayed.gg" }
+      ],
+      "nota": 6.1,
+      "justificativa": "Notícia de calendário e logística de evento futuro, relevante para a cena de Valorant mas de menor urgência imediata que os itens do TOP 10.",
+      "pesquisador": "radar-esports"
+    },
+    {
+      "slug": "guns-of-eschaton-lancado-para-pc-ps5-e-xbox-series",
+      "titulo": "Guns of Eschaton é lançado para PC, PS5 e Xbox Series",
+      "resumo": "O FPS soulslike de temática Western ocultista 'Guns of Eschaton', da Eschatology Entertainment e 4Divinity, lançou oficialmente em 8 de dezembro de 2026 para PC, PS5 e Xbox Series X|S. O jogo combina armas do século XIX com elementos sobrenaturais e tem direção de arte de Viktor Antonov (Half-Life 2, Dishonored).",
+      "tipo": "lancamento",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PC", "PS5", "Xbox Series"],
+      "tags": ["lancamento", "fps", "soulslike"],
+      "dataFato": "2026-12-08",
+      "janelaEstendida": false,
+      "fonte": { "nome": "Gematsu", "url": "https://www.gematsu.com/2026/10/guns-of-eschaton-launches-december-8", "dominio": "gematsu.com" },
+      "fontesSecundarias": [
+        { "nome": "Steam", "url": "https://store.steampowered.com/news/app/3734220/view/683020539207355693", "dominio": "store.steampowered.com" },
+        { "nome": "Happy Gamer", "url": "https://happygamer.com/guns-of-eschaton-release-date-december-8-launch-trailer-191867/", "dominio": "happygamer.com" }
+      ],
+      "nota": 6.0,
+      "justificativa": "Lançamento de nicho com bom pedigree de direção de arte, mas de apelo mais restrito que os destaques do TOP 10.",
+      "pesquisador": "radar-lancamentos-internacionais"
+    },
+    {
+      "slug": "furia-lanca-nova-camisa-para-2027-em-parceria-com-adidas",
+      "titulo": "FURIA lança nova camisa para 2027 em parceria com a Adidas",
+      "resumo": "A FURIA apresentou sua nova camisa para 2027, em parceria com a Adidas, com base preta e detalhes dourados. A versão de torcedor custa R$ 299 e a de jogador R$ 359; a organização também lançou uma coleção comemorativa em homenagem à carreira de Gabriel 'FalleN' Toledo.",
+      "tipo": "noticia",
+      "escopo": "nacional",
+      "confiabilidade": "confirmado",
+      "plataformas": [],
+      "tags": ["furia", "uniforme", "merchandising"],
+      "dataFato": "2026-12-08",
+      "janelaEstendida": false,
+      "fonte": { "nome": "Dust2", "url": "https://www.dust2.com.br/noticias/80781/furia-lanca-nova-camisa-para-2027", "dominio": "dust2.com.br" },
+      "fontesSecundarias": [],
+      "nota": 5.4,
+      "justificativa": "Notícia de interesse para fãs da organização, mas de baixo impacto competitivo frente aos demais itens nacionais do dia.",
+      "pesquisador": "radar-esports"
+    },
+    {
+      "slug": "ghosts-with-hats-lancado-na-steam-pela-pinatra-studios",
+      "titulo": "Pinatra Studios lança Ghosts With Hats no Steam",
+      "resumo": "O desenvolvedor brasileiro Francisco Naves Dias, sob o estúdio Pinatra Studios, lançou em 7 de dezembro de 2026 o jogo 'Ghosts With Hats' na Steam, um arcade de corrida com combate visto de cima estrelado por fantasmas, com 24 pistas e 6 personagens jogáveis. O título conta com interface e legendas em português brasileiro.",
+      "tipo": "lancamento",
+      "escopo": "nacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PC"],
+      "tags": ["lancamento", "brasil", "indie"],
+      "dataFato": "2026-12-07",
+      "janelaEstendida": false,
+      "fonte": { "nome": "Steam", "url": "https://store.steampowered.com/app/4040130", "dominio": "store.steampowered.com" },
+      "fontesSecundarias": [
+        { "nome": "LadiesGamers", "url": "https://ladiesgamers.com/ghosts-with-hats-review/", "dominio": "ladiesgamers.com" }
+      ],
+      "nota": 5.2,
+      "justificativa": "Lançamento indie nacional de nicho, com boa localização em português, mas escopo e repercussão limitados frente aos demais destaques.",
+      "pesquisador": "radar-empresas-nacionais"
+    }
+  ],
+  "descartados": [
+    { "titulo": "Take-Two intensifica ações de DMCA contra ports não oficiais de GTA 6 para PC no GitHub", "motivo": "Fato ocorrido entre 1 e 5 de dezembro de 2026 (notificação DMCA arquivada em 3/12, cobertura desde 2/12), fora da janela de 7-8 de dezembro, mesmo com fonte republicando o tema no dia 8." },
+    { "titulo": "Cognition, criadora da IA Devin, adquire estúdio mobile Talofa Games", "motivo": "Aquisição anunciada em 3 de dezembro de 2026, com cobertura desde 2/12; fato ocorreu antes da janela de 7-8 de dezembro." },
+    { "titulo": "Ragdoll Frog anuncia RPG de luta 'Unrivaled Under the Sun'", "motivo": "Anúncio publicado em 9 de dezembro de 2026, fora da janela de referência (7-8 de dezembro)." },
+    { "titulo": "Rockstar lança atualização de GTA VI corrigindo bugs de missão e autosave", "motivo": "Item redundante em relevância frente aos demais; mantido fora por sobreposição temática com o cenário de GTA no dia, sem fato isolado de maior impacto que justificasse posição no TOP 10 ou em tambémNoRadar com nota competitiva." },
+    { "titulo": "RPG de mesa 'Legend in the Mist' chega ao Brasil via parceria Jambô Editora e Retropunk", "motivo": "Fora do escopo de games digitais; impacto e atualidade considerados baixos frente aos demais candidatos nacionais do dia." },
+    { "titulo": "Logitech G expande linha PRO no mercado brasileiro", "motivo": "Fato de 4 de dezembro de 2026, fora da janela de 7-8 de dezembro, sem data de venda confirmada." },
+    { "titulo": "Free Fire Clash Masters Brasil 2026 Split 2 inicia fase de grupos", "motivo": "Resultado de fase de grupos com baixo impacto fora da base de fãs do torneio específico, superado por outros candidatos nacionais do dia." },
+    { "titulo": "Valve libera atualização silenciosa do CS2 durante pausa do Major", "motivo": "Mudança técnica pontual sem grande repercussão fora do nicho competitivo, superada por outros itens do cenário CS2 no mesmo dia." },
+    { "titulo": "DreamLeague Season 30: Team Yandex fecha fase de grupos com campanha perfeita", "motivo": "Resultado de fase de grupos de torneio de Dota 2 com impacto limitado frente aos demais destaques do dia." },
+    { "titulo": "Loop One: Done sai do acesso antecipado em VR", "motivo": "Lançamento de nicho em VR sem fonte secundária e baixo impacto frente aos demais candidatos do dia." }
+  ]
+}
