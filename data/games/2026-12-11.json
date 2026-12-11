@@ -1,0 +1,283 @@
+{
+  "categoria": "games",
+  "data": "2026-12-11",
+  "geradoEm": "2026-12-11T21:00:00-03:00",
+  "janela": {
+    "inicio": "2026-12-10T21:00:00-03:00",
+    "fim": "2026-12-11T21:00:00-03:00"
+  },
+  "observacao": null,
+  "itens": [
+    {
+      "posicao": 1,
+      "slug": "gta-vi-leva-jogo-do-ano-no-the-game-awards-2026",
+      "titulo": "GTA VI leva Jogo do Ano no The Game Awards 2026",
+      "resumo": "GTA VI venceu Jogo do Ano e foi o grande vencedor da noite, com prêmios como Direção, Narrativa, Trilha Sonora, Design de Áudio e Ação/Aventura. Big Walk levou Melhor Indie e Games for Impact, e Pokémon Pokopia venceu duas categorias. Nos esports, League of Legends foi Melhor Jogo, a Vitality Melhor Time (CS2) pelo segundo ano seguido e Yatoro Melhor Atleta.",
+      "tipo": "noticia",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": [],
+      "tags": ["the-game-awards", "gta-vi", "rockstar", "premiacao"],
+      "dataFato": "2026-12-11",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "Video Games Chronicle",
+        "url": "https://www.videogameschronicle.com/news/the-game-awards-2026-complete-list-of-winners-as-gta-6-wins-game-of-the-year-and-7-more-awards/",
+        "dominio": "videogameschronicle.com"
+      },
+      "fontesSecundarias": [
+        {
+          "nome": "Dust2 Brasil",
+          "url": "https://www.dust2.com.br/noticias/80882/vitality-e-premiada-no-the-game-awards-veja-os-vencedores",
+          "dominio": "dust2.com.br"
+        }
+      ],
+      "nota": 9.4,
+      "justificativa": "Maior evento de premiação do ano, com GTA VI como Jogo do Ano. Inclui o desdobramento dos esports (Vitality, Yatoro, LoL). A contagem de prêmios da Rockstar é inconsistente na própria fonte (texto diz 8, lista mostra 7), por isso o resumo não crava um número.",
+      "pesquisador": "radar-empresas-internacionais"
+    },
+    {
+      "posicao": 2,
+      "slug": "esl-confirma-rio-de-janeiro-como-sede-da-iem-2027",
+      "titulo": "ESL confirma Rio de Janeiro como sede da IEM 2027",
+      "resumo": "A ESL confirmou o Rio de Janeiro como sede da IEM em 2027, de 3 a 9 de maio. A fase final será de 7 a 9 de maio, com público, na Farmasi Arena. Serão 16 times disputando US$ 1 milhão em premiação, e a venda de ingressos começa em 14/12.",
+      "tipo": "esports",
+      "escopo": "nacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PC"],
+      "tags": ["cs2", "iem", "esl", "rio-de-janeiro"],
+      "dataFato": "2026-12-11",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "Dust2 Brasil",
+        "url": "https://www.dust2.com.br/noticias/80895/esl-confirma-rio-de-janeiro-como-sede-em-2027",
+        "dominio": "dust2.com.br"
+      },
+      "fontesSecundarias": [],
+      "nota": 9.0,
+      "justificativa": "Grande evento internacional de CS2 no Brasil, com datas, local, premiação e venda de ingressos definidos. Alto interesse para o público brasileiro.",
+      "pesquisador": "radar-esports"
+    },
+    {
+      "posicao": 3,
+      "slug": "1win-elimina-vitality-e-avanca-a-semifinal-do-pgl-singapore-major",
+      "titulo": "1win elimina Vitality e avança à semifinal do PGL Singapore Major",
+      "resumo": "Nas quartas de final do PGL Singapore Major de CS2, a 1win venceu a Vitality por 2x0, com 13-11 na Cache e 13-7 na Inferno. A 1win enfrenta na semifinal o vencedor de FURIA x Spirit.",
+      "tipo": "esports",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PC"],
+      "tags": ["cs2", "major", "pgl", "vitality", "1win"],
+      "dataFato": "2026-12-11",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "Dust2 Brasil",
+        "url": "https://www.dust2.com.br/noticias/80887/1win-elimina-vitality-e-avanca-a-semifinal-do-pgl-singapore-major",
+        "dominio": "dust2.com.br"
+      },
+      "fontesSecundarias": [],
+      "nota": 8.8,
+      "justificativa": "Eliminação da favorita em um Major de CS2, com a FURIA ainda na disputa. A fonte secundária sugerida foi removida por tratar da campanha da equipe e não do resultado da partida.",
+      "pesquisador": "radar-esports"
+    },
+    {
+      "posicao": 4,
+      "slug": "star-wars-kotor-remake-datado-para-2027-com-game-pass-no-lancamento",
+      "titulo": "Star Wars: Knights of the Old Republic Remake é datado para 2027 e chega ao Game Pass no lançamento",
+      "resumo": "O remake, feito pela Saber Interactive com a Lucasfilm Games, ganhou trailer no Game Awards e janela de 2027, sem data exata. Sai para Xbox Series X/S, Switch 2 e PS5, e entra no Game Pass no dia do lançamento. O projeto foi anunciado em 2021 como exclusivo temporário de PS5.",
+      "tipo": "lancamento",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PS5", "Xbox Series", "Switch 2"],
+      "tags": ["star-wars", "kotor", "remake", "game-pass", "saber-interactive"],
+      "dataFato": "2026-12-11",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "Video Games Chronicle",
+        "url": "https://www.videogameschronicle.com/news/star-wars-knights-of-the-old-republic-remake-trailer-confirms-2027-release-xbox-game-pass-on-day-one/",
+        "dominio": "videogameschronicle.com"
+      },
+      "fontesSecundarias": [],
+      "nota": 8.0,
+      "justificativa": "Remake muito aguardado, com janela de lançamento, multiplataforma e Game Pass no dia um. Dois pesquisadores trouxeram o mesmo fato, e as notas somadas reforçam a relevância.",
+      "pesquisador": "radar-empresas-internacionais"
+    },
+    {
+      "posicao": 5,
+      "slug": "fromsoftware-revela-armored-core-prisoners-vigil",
+      "titulo": "FromSoftware revela Armored Core: Prisoner's Vigil, seu primeiro multiplataforma desde Nightreign",
+      "resumo": "A FromSoftware anunciou Armored Core: Prisoner's Vigil no Game Awards, para PS5, Xbox Series X/S e PC em 2027, sem data definida. O estúdio desenvolve o jogo em paralelo a The Duskbloods, exclusivo de Switch 2 com lançamento em 18 de março de 2027.",
+      "tipo": "lancamento",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PS5", "Xbox Series", "PC"],
+      "tags": ["fromsoftware", "armored-core", "the-game-awards"],
+      "dataFato": "2026-12-11",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "Video Games Chronicle",
+        "url": "https://www.videogameschronicle.com/news/fromsoftware-reveals-its-next-game-armored-core-prisoners-vigil/",
+        "dominio": "videogameschronicle.com"
+      },
+      "fontesSecundarias": [],
+      "nota": 7.8,
+      "justificativa": "Novo jogo de um estúdio muito popular. A matéria de The Duskbloods saiu das fontes secundárias porque trata de outro fato e virou item próprio.",
+      "pesquisador": "radar-empresas-internacionais"
+    },
+    {
+      "posicao": 6,
+      "slug": "house-house-pede-boicote-ao-game-pass-no-palco-do-game-awards",
+      "titulo": "House House pede boicote ao Game Pass no palco do Game Awards",
+      "resumo": "Ao receber o prêmio Games for Impact por Big Walk, o cofundador Jake Strasser pediu que os jogadores cancelem o Game Pass e boicotem jogos do Xbox, citando o movimento BDS. O estúdio diz que só levará o jogo ao Xbox quando a Microsoft deixar de ser alvo do boicote. A Microsoft disse à IGN que concluiu a investigação sobre o suposto uso de suas tecnologias pelo Ministério da Defesa de Israel e publicou um relatório final em junho.",
+      "tipo": "noticia",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": [],
+      "tags": ["house-house", "big-walk", "xbox", "game-pass", "the-game-awards"],
+      "dataFato": "2026-12-11",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "Video Games Chronicle",
+        "url": "https://www.videogameschronicle.com/news/big-walk-developer-says-cancel-your-game-pass-subscription-boycott-xbox-games-at-the-game-awards/",
+        "dominio": "videogameschronicle.com"
+      },
+      "fontesSecundarias": [],
+      "nota": 7.2,
+      "justificativa": "Polêmica de imagem para a Microsoft/Xbox vinda do palco da premiação, com resposta oficial da empresa.",
+      "pesquisador": "radar-empresas-internacionais"
+    },
+    {
+      "posicao": 7,
+      "slug": "injustice-3-confirmado-para-abril-de-2027",
+      "titulo": "Injustice 3 é confirmado com lançamento em 27 de abril de 2027",
+      "resumo": "Injustice 3 foi oficialmente confirmado, com lançamento marcado para 27 de abril de 2027, segundo o trailer. O jogo é desenvolvido pela NetherRealm Studio e pela Skydance Games.",
+      "tipo": "lancamento",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": [],
+      "tags": ["injustice-3", "netherrealm", "skydance", "luta"],
+      "dataFato": "2026-12-11",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "Video Games Chronicle",
+        "url": "https://www.videogameschronicle.com/news/injustice-3-has-been-officially-confirmed-with-an-april-2027-release-date/",
+        "dominio": "videogameschronicle.com"
+      },
+      "fontesSecundarias": [],
+      "nota": 7.2,
+      "justificativa": "Sequência de franquia conhecida, com data fechada. As plataformas não constam na matéria verificada.",
+      "pesquisador": "radar-lancamentos-internacionais"
+    },
+    {
+      "posicao": 8,
+      "slug": "the-duskbloods-ganha-switch-2-edicao-limitada-e-collectors-edition",
+      "titulo": "The Duskbloods ganha Switch 2 de edição limitada, Collector's Edition e amiibo; jogo sai em 18 de março de 2027",
+      "resumo": "A Nintendo vai lançar um Switch 2 de edição limitada de The Duskbloods por US$ 519,99, com Joy-Cons vermelho-sangue, e uma Collector's Edition por US$ 189,99. Há também um amiibo de Pteromus, previsto para 2027 sem data. O jogo, exclusivo de Switch 2, sai em 18 de março de 2027.",
+      "tipo": "lancamento",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["Switch 2"],
+      "tags": ["the-duskbloods", "fromsoftware", "switch-2", "edicao-colecionador"],
+      "dataFato": "2026-12-11",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "Video Games Chronicle",
+        "url": "https://www.videogameschronicle.com/news/the-duskbloods-is-getting-a-limited-edition-nintendo-switch-2-console-collectors-edition-and-amiibo/",
+        "dominio": "videogameschronicle.com"
+      },
+      "fontesSecundarias": [],
+      "nota": 7.0,
+      "justificativa": "Data confirmada e hardware especial para um exclusivo da FromSoftware. A fonte secundária sugerida foi removida por ser a lista geral de vencedores, que não trata do fato.",
+      "pesquisador": "radar-lancamentos-internacionais"
+    },
+    {
+      "posicao": 9,
+      "slug": "activision-confirma-desenvolvedor-do-remake-de-the-simpsons-hit-and-run",
+      "titulo": "Remake de The Simpsons: Hit & Run é confirmado pela Activision",
+      "resumo": "A Activision confirmou o desenvolvedor do remake de The Simpsons: Hit & Run e divulgou imagens comparando o antes e o depois. Não há data de lançamento divulgada.",
+      "tipo": "lancamento",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": [],
+      "tags": ["the-simpsons", "hit-and-run", "activision", "remake"],
+      "dataFato": "2026-12-11",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "Video Games Chronicle",
+        "url": "https://www.videogameschronicle.com/news/activision-confirms-the-simpsons-hit-run-remake-developer-and-shares-before-and-after-screenshots/",
+        "dominio": "videogameschronicle.com"
+      },
+      "fontesSecundarias": [],
+      "nota": 6.0,
+      "justificativa": "Remake de um clássico querido, mas sem data e com poucos detalhes verificados.",
+      "pesquisador": "radar-lancamentos-internacionais"
+    },
+    {
+      "posicao": 10,
+      "slug": "luminosity-gaming-convidada-para-a-draculan-season-8",
+      "titulo": "Luminosity Gaming é convidada para a DraculaN Season 8",
+      "resumo": "A Luminosity Gaming (LG), capitaneada pelo brasileiro lux, é uma das 18 equipes confirmadas na DraculaN Season 8. A LAN será em Bucareste, na Romênia, de 15 a 20 de dezembro, com premiação total de US$ 39 mil.",
+      "tipo": "esports",
+      "escopo": "nacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PC"],
+      "tags": ["cs2", "draculan", "luminosity", "brasil"],
+      "dataFato": "2026-12-11",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "Dust2 Brasil",
+        "url": "https://www.dust2.com.br/noticias/80869/lg-e-convidada-para-draculan-season-8",
+        "dominio": "dust2.com.br"
+      },
+      "fontesSecundarias": [],
+      "nota": 4.5,
+      "justificativa": "Torneio de menor porte, mas é o segundo candidato nacional válido do dia, então entra pela cota Brasil.",
+      "pesquisador": "radar-esports"
+    }
+  ],
+  "tambemNoRadar": [
+    {
+      "slug": "novo-jogo-de-phoenix-wright-esta-em-desenvolvimento-confirma-a-capcom",
+      "titulo": "Novo jogo de Phoenix Wright (Ace Attorney) está em desenvolvimento, confirma a Capcom",
+      "resumo": "A Capcom confirmou que um novo jogo da série Phoenix Wright está em desenvolvimento. Não há data de lançamento nem plataformas divulgadas.",
+      "tipo": "noticia",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": [],
+      "tags": ["capcom", "phoenix-wright", "ace-attorney"],
+      "dataFato": "2026-12-11",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "Video Games Chronicle",
+        "url": "https://www.videogameschronicle.com/news/a-new-phoenix-wright-game-is-in-development-capcom-has-confirmed/",
+        "dominio": "videogameschronicle.com"
+      },
+      "fontesSecundarias": [],
+      "nota": 5.0,
+      "justificativa": "Anúncio de franquia querida, mas sem data nem detalhes. A fonte secundária sugerida foi removida por ser a lista geral de vencedores.",
+      "pesquisador": "radar-lancamentos-internacionais"
+    },
+    {
+      "slug": "campeao-mundial-de-xadrez-sindarov-joga-pela-vitality-e-e-fa-de-cs",
+      "titulo": "Campeão mundial de xadrez Javokhir Sindarov joga pela Vitality e é fã de CS",
+      "resumo": "Javokhir Sindarov, recém-campeão mundial de xadrez, representa a Vitality e se declarou fã de Counter-Strike. Ele disse que queria comprar uma AWP Dragon Lore e uma AK-47 Wild Lotus, e o ropz brincou no X que a AWP estava chegando.",
+      "tipo": "noticia",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PC"],
+      "tags": ["cs2", "vitality", "xadrez", "curiosidade"],
+      "dataFato": "2026-12-11",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "Dust2 Brasil",
+        "url": "https://www.dust2.com.br/noticias/80890/campeao-mundial-de-xadrez-joga-na-vitality-e-e-fa-de-cs",
+        "dominio": "dust2.com.br"
+      },
+      "fontesSecundarias": [],
+      "nota": 4.0,
+      "justificativa": "Curiosidade de crossover com pouco peso competitivo.",
+      "pesquisador": "radar-esports"
+    }
+  ],
+  "descartados": []
+}
