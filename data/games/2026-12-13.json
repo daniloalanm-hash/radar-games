@@ -1,0 +1,118 @@
+{
+  "categoria": "games",
+  "data": "2026-12-13",
+  "geradoEm": "2026-12-13T21:30:00-03:00",
+  "janela": {
+    "inicio": "2026-12-12T21:00:00-03:00",
+    "fim": "2026-12-13T21:00:00-03:00"
+  },
+  "observacao": "Edição com 3 destaques: o dia foi fraco em notícias com fonte confirmada.",
+  "itens": [
+    {
+      "posicao": 1,
+      "slug": "furia-campea-pgl-major-singapura-2026-cs2",
+      "titulo": "FURIA vence a NAVI por 3 a 1 e é campeã do PGL Major Singapura 2026 de CS2",
+      "resumo": "A FURIA venceu a Natus Vincere por 3 a 1 na grande final do PGL Major Singapura e conquistou seu primeiro Major de CS2. Ganhou Dust2 (13-5), Ancient e Cache (13-4), e a NAVI levou Inferno (13-8). molodoy foi eleito MVP do torneio. A decisão chegou a 2.324.958 espectadores simultâneos no pico, segundo estimativas iniciais da Esports Charts, e ficou como a 3ª maior audiência da história do CS.",
+      "tipo": "esports",
+      "escopo": "nacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PC"],
+      "tags": ["cs2", "furia", "major", "navi", "pgl"],
+      "dataFato": "2026-12-13",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "HLTV",
+        "url": "https://www.hltv.org/news/46243/furia-crowned-pgl-major-singapore-champions-with-3-1-victory-over-navi",
+        "dominio": "hltv.org"
+      },
+      "fontesSecundarias": [
+        {
+          "nome": "Omelete",
+          "url": "https://www.omelete.com.br/games/furia-derrota-navi-vence-mundial-cs2-brasil-primeira-vez-10-anos",
+          "dominio": "omelete.com.br"
+        },
+        {
+          "nome": "HLTV (MVP)",
+          "url": "https://www.hltv.org/news/46244/molodoy-claims-pgl-major-singapore-mvp-medal",
+          "dominio": "hltv.org"
+        },
+        {
+          "nome": "HLTV (audiência)",
+          "url": "https://www.hltv.org/news/46251/furia-navi-final-takes-singapore-major-to-third-in-cs-viewership-history",
+          "dominio": "hltv.org"
+        },
+        {
+          "nome": "Insider Gaming",
+          "url": "https://insider-gaming.com/navi-furia-pgl-singapore-major-grand-final/",
+          "dominio": "insider-gaming.com"
+        }
+      ],
+      "nota": 9.8,
+      "justificativa": "Título de Major de uma organização brasileira, com altíssimo interesse nacional e fonte primária de peso 9. Notícias de audiência e MVP foram incorporadas por serem desdobramentos da mesma final.",
+      "pesquisador": "radar-esports"
+    },
+    {
+      "posicao": 2,
+      "slug": "pgl-e-blast-divulgam-calendarios-2029-2030",
+      "titulo": "PGL e BLAST divulgam calendários de 2029 e 2030 sem choques entre si",
+      "resumo": "As duas organizadoras publicaram 26 eventos nos dois anos (12 em 2029 e 14 em 2030). Não há sobreposição entre PGL e BLAST, mas há choques com eventos da ESL em 2029.",
+      "tipo": "esports",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PC"],
+      "tags": ["cs2", "pgl", "blast", "calendario"],
+      "dataFato": "2026-12-13",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "HLTV",
+        "url": "https://www.hltv.org/news/46242/pgl-and-blast-set-for-no-clashes-as-2029-and-2030-event-calendars-revealed",
+        "dominio": "hltv.org"
+      },
+      "fontesSecundarias": [],
+      "nota": 6.0,
+      "justificativa": "Calendário de longo prazo relevante para o circuito, mas de impacto menos imediato para o público geral.",
+      "pesquisador": "radar-esports"
+    },
+    {
+      "posicao": 3,
+      "slug": "raalz-9ine-aposentadoria-fim-da-temporada",
+      "titulo": "raalz, IGL da 9INE, vai se aposentar ao fim da temporada",
+      "resumo": "O dinamarquês Rasmus \"raalz\" Steensborg anunciou a aposentadoria após mais de 15 anos de carreira. Sua última competição será a DraculaN Season 8, em Bucareste. A 9INE tem só três jogadores ativos, pois kraghen e rim3 foram para o banco, e levará Zyphon e Beccie como stand-ins.",
+      "tipo": "esports",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PC"],
+      "tags": ["cs2", "9ine", "raalz", "aposentadoria"],
+      "dataFato": "2026-12-13",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "HLTV",
+        "url": "https://www.hltv.org/news/46249/raalz-to-retire-at-end-of-season",
+        "dominio": "hltv.org"
+      },
+      "fontesSecundarias": [],
+      "nota": 5.0,
+      "justificativa": "Aposentadoria de um veterano, com impacto restrito ao cenário de CS.",
+      "pesquisador": "radar-esports"
+    }
+  ],
+  "tambemNoRadar": [],
+  "descartados": [
+    {
+      "titulo": "Xbox Game Pass confirma seis jogos para janeiro de 2027",
+      "motivo": "fora da janela: a matéria do PureXbox foi publicada no sábado 12/12 às 14h30, antes do início da janela (12/12 21h), e a lista é parcial"
+    },
+    {
+      "titulo": "The Duskbloods ganha Switch 2 edição limitada, Collector's Edition e amiibo",
+      "motivo": "fora da janela: anúncio datado de 11/12 (Nintendo Wire), sem confirmação de que o fato caiba em 12-13/12"
+    },
+    {
+      "titulo": "Final do Major de Singapura é a 3ª maior audiência da história do CS",
+      "motivo": "duplicata da mesma história (final FURIA x NAVI); incorporado ao resumo e às fontes do item #1"
+    },
+    {
+      "titulo": "FURIA vence a NAVI e conquista o PGL Major Singapura 2026 de CS2 (Omelete)",
+      "motivo": "duplicata do mesmo fato; HLTV (peso 9) ficou como fonte principal e o Omelete virou fonte secundária. Dados não verificados do relato (prêmio de US$ 500 mil, 'primeiro título mundial em dez anos') não foram usados"
+    }
+  ]
+}
