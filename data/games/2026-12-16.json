@@ -1,0 +1,307 @@
+{
+  "categoria": "games",
+  "data": "2026-12-16",
+  "geradoEm": "2026-12-16T21:05:00-03:00",
+  "janela": {
+    "inicio": "2026-12-15T21:00:00-03:00",
+    "fim": "2026-12-16T21:00:00-03:00"
+  },
+  "observacao": "Dia fraco em lançamentos confirmados: a maioria dos destaques vem de negócios e do cenário de CS2.",
+  "itens": [
+    {
+      "posicao": 1,
+      "slug": "savvy-games-group-e-ea-se-fundem-na-savvy-entertainment",
+      "titulo": "Savvy Games Group e EA se fundem na Savvy Entertainment, com Andrew Wilson como CEO",
+      "resumo": "O fundo saudita PIF anunciou a fusão da Savvy Games Group com a Electronic Arts. A nova empresa se chama Savvy Entertainment, e a EA continua como marca dentro dela. Andrew Wilson, atual CEO da EA, será o CEO do grupo. A formação ainda depende de aprovação regulatória.",
+      "tipo": "noticia",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": [],
+      "tags": ["EA", "Savvy Games Group", "PIF", "fusao"],
+      "dataFato": "2026-12-16",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "Game Developer",
+        "url": "https://www.gamedeveloper.com/business/saudi-arabia-s-public-investment-fund-officially-merges-savvy-games-group-with-electronic-arts",
+        "dominio": "gamedeveloper.com"
+      },
+      "fontesSecundarias": [],
+      "nota": 9.2,
+      "justificativa": "Maior movimento corporativo do dia, com impacto direto sobre a EA e o mercado. Fonte verificada, e a aprovação regulatória ainda está pendente.",
+      "pesquisador": "radar-empresas-internacionais"
+    },
+    {
+      "posicao": 2,
+      "slug": "nintendo-endurece-regras-da-eshop-contra-jogos-slop-e-clones",
+      "titulo": "Nintendo endurece regras da eShop contra jogos \"slop\" e clones",
+      "resumo": "Segundo o VGC, novas diretrizes no portal de desenvolvedores da Nintendo valem a partir de 6 de janeiro de 2027 para Switch e Switch 2. Elas proíbem jogos com ativos repetidos, clones sem aprovação do detentor da IP e listagens enganosas. As punições vão da perda de destaque na loja à remoção do jogo ou à suspensão da conta do estúdio. O documento foi compartilhado por Simon Carless, da GameDiscoverCo, e a Nintendo não confirmou oficialmente.",
+      "tipo": "noticia",
+      "escopo": "internacional",
+      "confiabilidade": "rumor",
+      "plataformas": ["Switch", "Switch 2"],
+      "tags": ["Nintendo", "eShop", "diretrizes", "desenvolvedores"],
+      "dataFato": "2026-12-16",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "VGC",
+        "url": "https://www.videogameschronicle.com/news/nintendo-is-reportedly-toughening-its-switch-eshop-guidelines-to-prevent-slop-and-clone-games/",
+        "dominio": "videogameschronicle.com"
+      },
+      "fontesSecundarias": [],
+      "nota": 7.0,
+      "justificativa": "Afeta toda a base de desenvolvedores da eShop. Fica em segundo por causa do impacto, mas sem confirmação oficial da Nintendo.",
+      "pesquisador": "radar-empresas-internacionais"
+    },
+    {
+      "posicao": 3,
+      "slug": "hltv-b1t-w0nderful-e-makazze-renovaram-com-a-navi-insani-e-alvo",
+      "titulo": "Fontes da HLTV: b1t, w0nderful e makazze renovaram com a NAVI; insani (MIBR) é apontado como alvo",
+      "resumo": "A HLTV, citando fontes, diz que b1t, w0nderful e makazze assinaram contratos de longo prazo com a NAVI há vários meses. O futuro de Aleksib e iM em 2027 é incerto, e a matéria indica que pelo menos uma mudança deve ocorrer no elenco. O brasileiro insani (MIBR) aparece como possível reforço, mas isso é só especulação.",
+      "tipo": "rumor",
+      "escopo": "internacional",
+      "confiabilidade": "rumor",
+      "plataformas": ["PC"],
+      "tags": ["CS2", "NAVI", "MIBR", "insani", "mercado"],
+      "dataFato": "2026-12-15",
+      "janelaEstendida": true,
+      "fonte": {
+        "nome": "HLTV",
+        "url": "https://www.hltv.org/news/46261/sources-b1t-w0nderful-and-makazze-commit-future-to-navi",
+        "dominio": "hltv.org"
+      },
+      "fontesSecundarias": [],
+      "nota": 6.5,
+      "justificativa": "A NAVI é um time de topo e há um brasileiro citado. A parte dos contratos vem de fontes da HLTV, mas a menção a insani é especulação.",
+      "pesquisador": "radar-esports"
+    },
+    {
+      "posicao": 4,
+      "slug": "lucaozy-anuncia-free-agency-apos-saida-da-fluxo",
+      "titulo": "Lucaozy anuncia free agency após saída da Fluxo",
+      "resumo": "O brasileiro Lucas \"Lucaozy\" Neves, de 25 anos, anunciou que não tem mais vínculo com a Fluxo e que está \"very eager to compete again\". Ele estava no banco desde junho. A HLTV informa que ele não volta à Fluxo, que suspendeu as operações de CS2 em novembro enquanto avalia o futuro da divisão.",
+      "tipo": "esports",
+      "escopo": "nacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PC"],
+      "tags": ["CS2", "Fluxo", "Lucaozy", "free agency"],
+      "dataFato": "2026-12-16",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "HLTV",
+        "url": "https://www.hltv.org/news/46269/lucaozy-announces-free-agency",
+        "dominio": "hltv.org"
+      },
+      "fontesSecundarias": [],
+      "nota": 6.4,
+      "justificativa": "Único item nacional válido do dia. Jogador brasileiro de CS2 no mercado, com relevância para o público local.",
+      "pesquisador": "radar-esports"
+    },
+    {
+      "posicao": 5,
+      "slug": "nway-fecha-apos-15-anos-e-power-rangers-battle-for-the-grid-sai-de-catalogo",
+      "titulo": "nWay fecha após 15 anos, e Power Rangers: Battle for the Grid sai de catálogo",
+      "resumo": "O CEO Steve Kuroki anunciou o fechamento do estúdio nWay no LinkedIn. Os servidores online de Battle for the Grid e Legacy Wars encerram em 31 de dezembro de 2026. Quem já comprou o jogo mantém o acesso aos modos offline e pode baixá-lo de novo.",
+      "tipo": "noticia",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PS5", "Xbox Series", "Switch", "PC"],
+      "tags": ["nWay", "fechamento", "Power Rangers", "servidores"],
+      "dataFato": "2026-12-15",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "VGC",
+        "url": "https://www.videogameschronicle.com/news/as-power-rangers-battle-for-the-grid-prepares-to-be-delisted-its-studio-is-closing-down/",
+        "dominio": "videogameschronicle.com"
+      },
+      "fontesSecundarias": [],
+      "nota": 6.0,
+      "justificativa": "Fechamento de estúdio com data concreta de encerramento dos servidores. O impacto de mercado é limitado.",
+      "pesquisador": "radar-empresas-internacionais"
+    },
+    {
+      "posicao": 6,
+      "slug": "ubisoft-contrata-roger-collum-para-liderar-a-creative-house-4",
+      "titulo": "Ubisoft contrata Roger Collum, da Creative Assembly, para liderar a Creative House 4",
+      "resumo": "Roger Collum, VP da Creative Assembly e ex-líder de Total War, será gerente geral da Creative House 4 da Ubisoft. Ele começa em janeiro. A divisão reúne Mainz, Milão e Montpellier e as franquias Anno, Beyond Good &amp; Evil, Might &amp; Magic, Prince of Persia e Rayman.",
+      "tipo": "noticia",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": [],
+      "tags": ["Ubisoft", "Creative Assembly", "lideranca", "reestruturacao"],
+      "dataFato": "2026-12-15",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "VGC",
+        "url": "https://www.videogameschronicle.com/news/ubisoft-hires-total-war-boss-for-beyond-good-evil-rayman-and-prince-of-persia-division/",
+        "dominio": "videogameschronicle.com"
+      },
+      "fontesSecundarias": [],
+      "nota": 6.0,
+      "justificativa": "Mudança de liderança dentro da reestruturação da Ubisoft, ligada a franquias conhecidas.",
+      "pesquisador": "radar-empresas-internacionais"
+    },
+    {
+      "posicao": 7,
+      "slug": "007-first-light-ultrapassa-5-milhoes-de-copias-vendidas",
+      "titulo": "007 First Light ultrapassa 5 milhões de cópias vendidas, diz a IO Interactive",
+      "resumo": "A IO Interactive informou que 007 First Light vendeu mais de 5 milhões de cópias. O jogo foi indicado a Jogo do Ano no The Game Awards. No evento, a IOI anunciou DLCs futuros, incluindo uma missão 00 com Doja Cat.",
+      "tipo": "noticia",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": [],
+      "tags": ["IO Interactive", "007 First Light", "vendas", "DLC"],
+      "dataFato": "2026-12-15",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "Game Developer",
+        "url": "https://www.gamedeveloper.com/business/007-first-light-reaches-over-5-million-copies-sold",
+        "dominio": "gamedeveloper.com"
+      },
+      "fontesSecundarias": [],
+      "nota": 5.5,
+      "justificativa": "Marco de vendas relevante para a IOI, sem movimento corporativo maior por trás.",
+      "pesquisador": "radar-empresas-internacionais"
+    },
+    {
+      "posicao": 8,
+      "slug": "1win-e-based-esports-realizam-seis-eventos-private-club-de-us-100-mil-em-2027",
+      "titulo": "1win e BASED Esports vão realizar seis eventos Private Club de US$ 100 mil em 2027",
+      "resumo": "O circuito terá seis LANs de CS2 em Belgrado, Sérvia, cada uma com premiação de US$ 100.000. As datas vão de 2 a 5 de março (Temporada 3) até 4 a 7 de outubro (Temporada 8). As Temporadas 1 e 2 foram vencidas por NIP e The MongolZ. Parte da comunidade criticou o patrocínio de uma casa de apostas a torneios que valem pontos de ranking.",
+      "tipo": "esports",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PC"],
+      "tags": ["CS2", "1win", "BASED Esports", "calendario 2027"],
+      "dataFato": "2026-12-15",
+      "janelaEstendida": true,
+      "fonte": {
+        "nome": "HLTV",
+        "url": "https://www.hltv.org/news/46260/1win-and-based-esports-to-run-six-100000-private-club-events-in-2027",
+        "dominio": "hltv.org"
+      },
+      "fontesSecundarias": [],
+      "nota": 5.0,
+      "justificativa": "Muda o calendário de 2027 do segundo escalão do CS2. A hora exata da publicação não foi confirmada.",
+      "pesquisador": "radar-esports"
+    },
+    {
+      "posicao": 9,
+      "slug": "sinners-coloca-kisserek-no-banco-e-esta-aberta-a-negociar",
+      "titulo": "SINNERS coloca kisserek no banco e está aberta a negociar o jogador",
+      "resumo": "A SINNERS anunciou que kisserek não fará parte do elenco ativo em 2027 e está livre para buscar outras opções. A organização já trabalha em um substituto, mas não sabe se conseguirá manter a equipe em meio à incerteza no CS de tier 2. Ela está aberta a conversas com organizações, investidores e parceiros.",
+      "tipo": "esports",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PC"],
+      "tags": ["CS2", "SINNERS", "kisserek", "tier 2"],
+      "dataFato": "2026-12-16",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "HLTV",
+        "url": "https://www.hltv.org/news/46262/sinners-bench-kisserek-open-to-discussing-options-for-team",
+        "dominio": "hltv.org"
+      },
+      "fontesSecundarias": [],
+      "nota": 4.5,
+      "justificativa": "Movimentação de elenco de menor peso, mas confirmada na fonte e com contexto do momento do tier 2.",
+      "pesquisador": "radar-esports"
+    },
+    {
+      "posicao": 10,
+      "slug": "halo-campaign-evolved-recebe-o-firefight-winter-update",
+      "titulo": "Halo: Campaign Evolved recebe o Firefight Winter Update",
+      "resumo": "O roundup de lançamentos e atualizações do WorthPlaying para 16/12 lista o \"Firefight Winter Update\" de Halo: Campaign Evolved. O conteúdo da atualização não foi detalhado na fonte, e a página avisa que a lista está incompleta.",
+      "tipo": "noticia",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PC", "PS5", "Xbox Series"],
+      "tags": ["Halo", "atualizacao", "Firefight"],
+      "dataFato": "2026-12-16",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "WorthPlaying",
+        "url": "https://worthplaying.com/article/2026/12/16/news/151673-wednesday-december-16-2026-shipping-announcements/",
+        "dominio": "worthplaying.com"
+      },
+      "fontesSecundarias": [],
+      "nota": 4.0,
+      "justificativa": "Update sazonal de um jogo grande. Fica no fim do TOP 10 por falta de detalhes e por ter só uma fonte agregadora.",
+      "pesquisador": "radar-lancamentos-internacionais"
+    }
+  ],
+  "tambemNoRadar": [
+    {
+      "slug": "trackmania-recebe-o-update-2027-em-pc-e-consoles",
+      "titulo": "Trackmania recebe o \"Update 2027\" em PC e consoles",
+      "resumo": "O WorthPlaying registra o \"Update 2027\" de Trackmania em 16/12. Ele sai para PC, PS4, PS5, Xbox One e Xbox Series. O conteúdo da atualização não foi detalhado na fonte consultada.",
+      "tipo": "noticia",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PC", "PS4", "PS5", "Xbox One", "Xbox Series"],
+      "tags": ["Trackmania", "atualizacao"],
+      "dataFato": "2026-12-16",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "WorthPlaying",
+        "url": "https://worthplaying.com/article/2026/12/16/news/151673-wednesday-december-16-2026-shipping-announcements/",
+        "dominio": "worthplaying.com"
+      },
+      "fontesSecundarias": [],
+      "nota": 3.0,
+      "justificativa": "Update multiplataforma, mas sem detalhes do que muda.",
+      "pesquisador": "radar-lancamentos-internacionais"
+    },
+    {
+      "slug": "steel-aces-entra-em-early-access-com-eventos-de-inverno",
+      "titulo": "Steel Aces entra em Early Access com eventos de inverno",
+      "resumo": "O WorthPlaying lista o lançamento de Steel Aces em Early Access no PC em 16/12, junto com eventos de inverno. Não há detalhes adicionais na fonte.",
+      "tipo": "lancamento",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PC"],
+      "tags": ["Steel Aces", "early access"],
+      "dataFato": "2026-12-16",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "WorthPlaying",
+        "url": "https://worthplaying.com/article/2026/12/16/news/151673-wednesday-december-16-2026-shipping-announcements/",
+        "dominio": "worthplaying.com"
+      },
+      "fontesSecundarias": [],
+      "nota": 3.0,
+      "justificativa": "Título de nicho, confirmado só por agregador.",
+      "pesquisador": "radar-lancamentos-internacionais"
+    },
+    {
+      "slug": "fl0m-aumenta-a-premiacao-do-mythical-lan-2027-para-us-50-mil",
+      "titulo": "fl0m aumenta a premiação do Mythical LAN 2027 para US$ 50 mil",
+      "resumo": "Pelo título da HLTV, de 16/12/2026, o streamer fl0m elevou a premiação do Mythical LAN de 2027 para US$ 50.000. O corpo da matéria não pôde ser consultado, então não há outros detalhes.",
+      "tipo": "esports",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PC"],
+      "tags": ["CS2", "fl0m", "Mythical LAN"],
+      "dataFato": "2026-12-16",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "HLTV",
+        "url": "https://www.hltv.org/news/46271/fl0m-bumps-prize-pool-to-50000-for-2027-mythical-lan",
+        "dominio": "hltv.org"
+      },
+      "fontesSecundarias": [],
+      "nota": 3.0,
+      "justificativa": "Evento de nicho, verificado só pelo título.",
+      "pesquisador": "radar-esports"
+    }
+  ],
+  "descartados": [
+    {
+      "titulo": "Xbox adiciona títulos da Bandai Namco e da FromSoftware ao serviço disc-to-digital",
+      "motivo": "fora da janela: a matéria do VGC foi publicada em 15/12 às 12h27, antes do início da janela"
+    },
+    {
+      "titulo": "Rumor: Like a Dragon: Infinite Wealth e outros dois jogos podem sair do PS Plus Extra em janeiro de 2027",
+      "motivo": "fonte fraca (post de Reddit repercutido por site secundário), data de publicação não confirmada na janela e sem confirmação da Sony"
+    }
+  ]
+}
