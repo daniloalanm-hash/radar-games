@@ -1,0 +1,127 @@
+{
+  "categoria": "games",
+  "data": "2026-12-18",
+  "geradoEm": "2026-12-18T21:00:00-03:00",
+  "janela": { "inicio": "2026-12-17T21:00:00-03:00", "fim": "2026-12-18T21:00:00-03:00" },
+  "observacao": "Edição enxuta: o dia teve poucos destaques com fonte confirmada.",
+  "itens": [
+    {
+      "posicao": 1,
+      "slug": "sony-diz-que-nao-precisa-acelerar-transicao-para-o-ps6",
+      "titulo": "Sony diz que não precisa acelerar o PS6 nem a transição de geração",
+      "resumo": "O CEO da Sony, Hiroki Totoki, disse em entrevista em vídeo ao analista Yasuo Nakane, da Mizuho, que a empresa não precisa \"empurrar agressivamente\" a transição de geração. Segundo ele, o PS5 vai bem, com 100 milhões de unidades vendidas. O VGC associa a fala à escassez de memória, que eleva os custos dos componentes.",
+      "tipo": "noticia",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PS5"],
+      "tags": ["sony", "ps6", "ps5", "memoria"],
+      "dataFato": "2026-12-18",
+      "janelaEstendida": false,
+      "fonte": { "nome": "Game Developer", "url": "https://www.gamedeveloper.com/business/sony-ceo-says-the-company-is-not-rushing-to-next-generation", "dominio": "gamedeveloper.com" },
+      "fontesSecundarias": [
+        { "nome": "VGC", "url": "https://www.videogameschronicle.com/news/sony-president-and-ceo-says-theres-no-need-to-aggressively-push-ps6-yet-as-memory-shortages-continue-to-raise-costs/", "dominio": "videogameschronicle.com" }
+      ],
+      "nota": 8.3,
+      "justificativa": "Fala do CEO da Sony sobre o calendário da próxima geração, com impacto em toda a indústria. Data confirmada na fonte secundária.",
+      "pesquisador": "radar-empresas-internacionais"
+    },
+    {
+      "posicao": 2,
+      "slug": "io-interactive-anuncia-sequencia-de-007-first-light",
+      "titulo": "IO Interactive anuncia sequência de 007 First Light com a Amazon MGM",
+      "resumo": "A IO Interactive e a Amazon MGM Studios confirmaram que 007 First Light 2 está em desenvolvimento. O primeiro jogo, lançado em 27 de maio, passou de 5 milhões de cópias e é o mais vendido do estúdio.",
+      "tipo": "noticia",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": [],
+      "tags": ["io-interactive", "007", "amazon-mgm", "sequencia"],
+      "dataFato": "2026-12-18",
+      "janelaEstendida": false,
+      "fonte": { "nome": "Game Developer", "url": "https://www.gamedeveloper.com/business/007-first-light-sequel-announced-in-conjunction-with-amazon-mgm", "dominio": "gamedeveloper.com" },
+      "fontesSecundarias": [
+        { "nome": "VGC", "url": "https://www.videogameschronicle.com/news/007-first-light-is-officially-getting-a-sequel/", "dominio": "videogameschronicle.com" }
+      ],
+      "nota": 7.6,
+      "justificativa": "Confirma uma sequência de franquia licenciada de peso, com data verificada na fonte secundária.",
+      "pesquisador": "radar-empresas-internacionais"
+    },
+    {
+      "posicao": 3,
+      "slug": "pierre-hintze-chefe-da-halo-studios-deixa-a-microsoft",
+      "titulo": "Pierre Hintze, chefe da Halo Studios, deixa a Microsoft",
+      "resumo": "A Variety noticiou em 17/12 a saída de Pierre Hintze da Halo Studios, e o Game Developer confirmou a informação de forma independente em 18/12. Damon Conn e Angela Hession assumem a liderança. Ex-funcionários e a Windows Central citam acusações de assédio e bullying contra Hintze, e não se sabe se elas tiveram relação com a saída.",
+      "tipo": "noticia",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["Xbox Series", "PC"],
+      "tags": ["microsoft", "halo-studios", "lideranca"],
+      "dataFato": "2026-12-17",
+      "janelaEstendida": false,
+      "fonte": { "nome": "Game Developer", "url": "https://www.gamedeveloper.com/console/report-head-of-halo-studios-pierre-hintze-is-departing-the-company", "dominio": "gamedeveloper.com" },
+      "fontesSecundarias": [],
+      "nota": 7.2,
+      "justificativa": "Mudança de liderança numa franquia central do Xbox. Os motivos da saída não estão confirmados.",
+      "pesquisador": "radar-empresas-internacionais"
+    },
+    {
+      "posicao": 4,
+      "slug": "gamemaker-reestrutura-e-demite-funcionarios",
+      "titulo": "GameMaker reestrutura e demite número não divulgado de funcionários",
+      "resumo": "Russell Kay, chefe do GameMaker e CTO da YoYo Games, anunciou em post de blog demissões e uma mudança no modelo de negócios do motor. Ele não informou o número de demitidos nem os detalhes do novo modelo. A empresa seguirá com um núcleo menor de equipe e trabalhará com a comunidade.",
+      "tipo": "noticia",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PC"],
+      "tags": ["gamemaker", "yoyo-games", "demissoes", "indie"],
+      "dataFato": "2026-12-17",
+      "janelaEstendida": false,
+      "fonte": { "nome": "Game Developer", "url": "https://www.gamedeveloper.com/business/gamemaker-restructures-lays-off-undisclosed-number-of-staff", "dominio": "gamedeveloper.com" },
+      "fontesSecundarias": [],
+      "nota": 5.5,
+      "justificativa": "Motor muito usado no ecossistema indie, mas sem números ou detalhes do novo modelo.",
+      "pesquisador": "radar-empresas-internacionais"
+    },
+    {
+      "posicao": 5,
+      "slug": "rand-miller-se-aposenta-e-hannah-gamiel-assume-a-cyan-worlds",
+      "titulo": "Myst: Rand Miller se aposenta e Hannah Gamiel assume como CEO da Cyan Worlds",
+      "resumo": "Rand Miller, cofundador da Cyan Worlds e criador de Myst, deixa a liderança do estúdio depois de quase 40 anos. Hannah Gamiel, atual co-chefe do estúdio, passa a ser CEO e continua cuidando da operação diária.",
+      "tipo": "noticia",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": [],
+      "tags": ["cyan-worlds", "myst", "lideranca"],
+      "dataFato": "2026-12-17",
+      "janelaEstendida": false,
+      "fonte": { "nome": "Game Developer", "url": "https://www.gamedeveloper.com/business/myst-creator-rand-miller-retires-cyan-worlds-taps-new-ceo", "dominio": "gamedeveloper.com" },
+      "fontesSecundarias": [],
+      "nota": 5.0,
+      "justificativa": "Troca de liderança num estúdio histórico, com alcance limitado. Detalhes conferidos na matéria.",
+      "pesquisador": "radar-empresas-internacionais"
+    }
+  ],
+  "tambemNoRadar": [
+    {
+      "slug": "nintendo-endurece-regras-da-eshop-contra-jogos-slop-e-clones",
+      "titulo": "Nintendo endurece regras da eShop contra jogos \"slop\" e clones",
+      "resumo": "O VGC informa que a Nintendo atualizou as diretrizes para desenvolvedores do Switch e do Switch 2, segundo documento divulgado por Simon Carless, da GameDiscoverCo. As regras valem a partir de 06/01/2027 e proíbem clones, reaproveitamento excessivo de assets e listagens enganosas. A Nintendo não anunciou a mudança oficialmente.",
+      "tipo": "noticia",
+      "escopo": "internacional",
+      "confiabilidade": "rumor",
+      "plataformas": ["Switch", "Switch 2"],
+      "tags": ["nintendo", "eshop", "indie", "diretrizes"],
+      "dataFato": "2026-12-16",
+      "janelaEstendida": true,
+      "fonte": { "nome": "VGC", "url": "https://www.videogameschronicle.com/news/nintendo-is-reportedly-toughening-its-switch-eshop-guidelines-to-prevent-slop-and-clone-games/", "dominio": "videogameschronicle.com" },
+      "fontesSecundarias": [],
+      "nota": 5.8,
+      "justificativa": "Impacta indies e a curadoria da eShop, mas o fato é de 16/12, fora da janela, e não tem confirmação oficial.",
+      "pesquisador": "radar-empresas-internacionais"
+    }
+  ],
+  "descartados": [
+    { "titulo": "Ravenswatch chega ao Nintendo Switch 2", "motivo": "fonte única de calendário (DLCompare), sem confirmação do estúdio ou da Nintendo; port de baixa relevância" },
+    { "titulo": "Dice Gambit chega ao PS5 e PS4", "motivo": "fonte única de calendário (DLCompare), sem confirmação oficial; lançamento de baixa relevância" },
+    { "titulo": "Game Pass confirma os primeiros jogos de janeiro de 2027", "motivo": "fato de 12/12/2026, fora da janela" }
+  ]
+}
