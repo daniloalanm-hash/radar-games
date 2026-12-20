@@ -1,0 +1,316 @@
+{
+  "categoria": "games",
+  "data": "2026-12-19",
+  "geradoEm": "2026-12-19T21:30:00-03:00",
+  "janela": {
+    "inicio": "2026-12-18T21:00:00-03:00",
+    "fim": "2026-12-19T21:00:00-03:00"
+  },
+  "observacao": "Edição com 9 destaques: o dia foi fraco em notícias com fonte confirmada.",
+  "itens": [
+    {
+      "posicao": 1,
+      "slug": "xbox-amplia-parceria-skydance-halo-warcraft",
+      "titulo": "Xbox amplia parceria com a Skydance para filme de Halo e série de Warcraft",
+      "resumo": "O Xbox expandiu a parceria com a Skydance para desenvolver um filme live-action de Halo e uma série de TV de Warcraft. A série terá produção executiva de Jonathan Nolan, Lisa Joy e Athena Wickham (Kilter Films). A parceria já inclui A Minecraft Movie Squared (23/07/2027) e um filme de Call of Duty: Modern Warfare pela Paramount (30/06/2028).",
+      "tipo": "noticia",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": [],
+      "tags": ["xbox", "skydance", "halo", "warcraft", "audiovisual"],
+      "dataFato": "2026-12-18",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/xbox-expands-partnership-with-skydance-to-develop-halo-film-warcraft-tv-series",
+        "dominio": "gematsu.com"
+      },
+      "fontesSecundarias": [],
+      "nota": 7.8,
+      "justificativa": "Único item confirmado e dentro da janela com grande impacto de franquias (Halo, Warcraft, Call of Duty).",
+      "pesquisador": "radar-empresas-internacionais"
+    },
+    {
+      "posicao": 2,
+      "slug": "navi-negocia-twistzz-faze",
+      "titulo": "NAVI negocia a contratação de Twistzz, da FaZe",
+      "resumo": "A HLTV, citando várias fontes, diz que a NAVI negocia com a FaZe a contratação de Russel \"Twistzz\" Van Dulken, que poderia assumir como IGL. A NAVI também teria interesse em Felipe \"insani\" Yuji, da MIBR. O futuro de aleksib e iM em 2027 é incerto, e a matéria usa linguagem condicional.",
+      "tipo": "rumor",
+      "escopo": "internacional",
+      "confiabilidade": "rumor",
+      "plataformas": ["PC"],
+      "tags": ["cs2", "navi", "faze", "transferencia"],
+      "dataFato": "2026-12-18",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "HLTV",
+        "url": "https://www.hltv.org/news/46283/sources-navi-in-talks-over-twistzz-transfer",
+        "dominio": "hltv.org"
+      },
+      "fontesSecundarias": [],
+      "nota": 7.5,
+      "justificativa": "Possível grande movimentação do mercado de CS2, mas ainda é negociação não confirmada; o horário da matéria (22h27, sem fuso) é compatível com a janela.",
+      "pesquisador": "radar-esports"
+    },
+    {
+      "posicao": 3,
+      "slug": "mibr-mira-nikodeon-mouz-nxt",
+      "titulo": "MIBR mira Nikodeon, da MOUZ NXT, para substituir insani",
+      "resumo": "A HLTV, citando reportagem do Dust2 Brasil, diz que a MIBR negocia com a MOUZ a contratação do dinamarquês Nikolai \"Nikodeon\" Sørensen, de 18 anos, da MOUZ NXT. Ele seria o principal alvo para a vaga de insani, que está de saída e foi associado à NAVI. Se fechar, a estreia seria no PGL Bucharest, que começa em 17 de janeiro.",
+      "tipo": "rumor",
+      "escopo": "nacional",
+      "confiabilidade": "rumor",
+      "plataformas": ["PC"],
+      "tags": ["cs2", "mibr", "mouz", "transferencia"],
+      "dataFato": "2026-12-19",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "HLTV",
+        "url": "https://www.hltv.org/news/46286/media-mibr-target-nikodeon",
+        "dominio": "hltv.org"
+      },
+      "fontesSecundarias": [],
+      "nota": 7.3,
+      "justificativa": "Mexe com um time brasileiro de peso e entra pela cota Brasil; publicado em 19/12, às 18h37. Segue como rumor.",
+      "pesquisador": "radar-esports"
+    },
+    {
+      "posicao": 4,
+      "slug": "sequencia-007-first-light-confirmada",
+      "titulo": "IO Interactive e Amazon MGM confirmam a sequência de 007 First Light",
+      "resumo": "A IO Interactive e a Amazon MGM Studios confirmaram que a sequência de 007 First Light está em desenvolvimento. O primeiro jogo saiu em 27/05 e vendeu mais de 5 milhões de cópias. Segundo o VGC, a Amazon vinha reduzindo seus jogos AAA, o que tornava a continuação incerta.",
+      "tipo": "noticia",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PS5", "Xbox Series", "PC"],
+      "tags": ["io-interactive", "amazon", "007", "sequencia"],
+      "dataFato": "2026-12-18",
+      "janelaEstendida": true,
+      "fonte": {
+        "nome": "IO Interactive",
+        "url": "https://ioi.dk/?panel=/007firstlightgame/news/2026/007-first-light-sequel-announced",
+        "dominio": "ioi.dk"
+      },
+      "fontesSecundarias": [
+        {
+          "nome": "VGC",
+          "url": "https://www.videogameschronicle.com/news/007-first-light-is-officially-getting-a-sequel/",
+          "dominio": "videogameschronicle.com"
+        }
+      ],
+      "nota": 6.8,
+      "justificativa": "Confirmação oficial de continuação de um sucesso de vendas; pode ter saído um pouco antes do início da janela.",
+      "pesquisador": "radar-empresas-internacionais"
+    },
+    {
+      "posicao": 5,
+      "slug": "nintendo-direct-zelda-filme-22-dezembro",
+      "titulo": "Nintendo marca Direct do filme de Zelda para 22/12",
+      "resumo": "A Nintendo fará um Direct dedicado ao filme live-action de The Legend of Zelda em 22 de dezembro de 2026, às 11h no horário de Brasília (9h ET). A apresentação trará um primeiro olhar do filme e, segundo Gematsu e VGC, não terá novidades de jogos. O filme estreia em 30 de abril de 2027, com Benjamin Evan Ainsworth como Link e Bo Bragason como Zelda, sob direção de Wes Ball.",
+      "tipo": "noticia",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": [],
+      "tags": ["nintendo", "zelda", "nintendo-direct", "filme"],
+      "dataFato": "2026-12-18",
+      "janelaEstendida": true,
+      "fonte": {
+        "nome": "Nintendo Life",
+        "url": "https://www.nintendolife.com/news/2026/12/the-legend-of-zelda-movie-gets-a-nintendo-direct-next-week-22nd-december",
+        "dominio": "nintendolife.com"
+      },
+      "fontesSecundarias": [
+        {
+          "nome": "Gematsu",
+          "url": "https://www.gematsu.com/2026/12/the-legend-of-zelda-movie-direct-set-for-december-22",
+          "dominio": "gematsu.com"
+        },
+        {
+          "nome": "VGC",
+          "url": "https://www.videogameschronicle.com/news/a-nintendo-direct-focused-on-the-legend-of-zelda-movie-will-be-broadcast-next-week/",
+          "dominio": "videogameschronicle.com"
+        }
+      ],
+      "nota": 6.7,
+      "justificativa": "Evento datado e de forte interesse, mas sem novidades de jogos; anúncio saiu antes da janela. Duplicata entre dois pesquisadores unificada, com o horário de Brasília corrigido para 11h.",
+      "pesquisador": "radar-lancamentos-internacionais"
+    },
+    {
+      "posicao": 6,
+      "slug": "until-dawn-2-gone-gold-28-janeiro",
+      "titulo": "Until Dawn 2 está finalizado e sai em 28/01/2027 no PS5",
+      "resumo": "A Firesprite informou em 17/12 que Until Dawn 2 está finalizado (\"gone gold\"). O jogo sai em 28 de janeiro de 2027 e já tem pré-venda física e digital. Roda a 30 fps no PS5 e no PS5 Pro, sem modos gráficos, e o download é de 66 GB.",
+      "tipo": "lancamento",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PS5"],
+      "tags": ["playstation", "until-dawn-2", "firesprite", "gone-gold"],
+      "dataFato": "2026-12-17",
+      "janelaEstendida": true,
+      "fonte": {
+        "nome": "Push Square",
+        "url": "https://www.pushsquare.com/news/2026/12/until-dawn-2-has-gone-gold-meaning-its-ready-for-prime-time-on-ps5-next-month",
+        "dominio": "pushsquare.com"
+      },
+      "fontesSecundarias": [
+        {
+          "nome": "Push Square",
+          "url": "https://www.pushsquare.com/news/2026/12/until-dawn-2-is-a-30fps-only-game-on-base-ps5-and-ps5-pro",
+          "dominio": "pushsquare.com"
+        }
+      ],
+      "nota": 6.5,
+      "justificativa": "Marco de produção de exclusivo PlayStation de peso, mas o fato principal é de 17/12, anterior à janela.",
+      "pesquisador": "radar-lancamentos-internacionais"
+    },
+    {
+      "posicao": 7,
+      "slug": "vampire-party-lancamento-surpresa-steam",
+      "titulo": "Vampire Party chega ao Steam, de graça até domingo",
+      "resumo": "A Poncle, estúdio de Vampire Survivors, lançou de surpresa o Vampire Party, um party game para até 4 jogadores. Segundo o PC Gamer, o jogo fica de graça até domingo. O resumo do Gaming Route aponta o lançamento no Steam e 18 personagens com armas especiais.",
+      "tipo": "lancamento",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PC"],
+      "tags": ["poncle", "vampire-survivors", "steam", "party-game"],
+      "dataFato": "2026-12-19",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/vampire-survivors-dev-surprise-launches-a-party-game-where-you-throw-rocks-as-each-other-and-its-free-until-sunday/",
+        "dominio": "pcgamer.com"
+      },
+      "fontesSecundarias": [
+        {
+          "nome": "Gaming Route",
+          "url": "https://gamingroute.com/gaming-news-today-december-19-2026/",
+          "dominio": "gamingroute.com"
+        }
+      ],
+      "nota": 6.2,
+      "justificativa": "Lançamento surpresa de estúdio conhecido, gratuito no fim de semana; escopo menor.",
+      "pesquisador": "radar-lancamentos-internacionais"
+    },
+    {
+      "posicao": 8,
+      "slug": "raft-the-deep-primeira-expansao",
+      "titulo": "Raft ganha a primeira expansão, The Deep, para o início de 2027",
+      "resumo": "A Redbeet Interactive anunciou Raft: The Deep, a primeira expansão do jogo de sobrevivência. Ela leva os jogadores ao fundo do oceano e a instalações subaquáticas, e deve sair no início de 2027. A fonte não confirma plataformas nem data exata.",
+      "tipo": "noticia",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": [],
+      "tags": ["raft", "dlc", "sobrevivencia", "redbeet"],
+      "dataFato": "2026-12-19",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/survival-crafting/four-years-since-it-left-early-access-popular-survival-sim-raft-is-getting-its-first-expansion/",
+        "dominio": "pcgamer.com"
+      },
+      "fontesSecundarias": [
+        {
+          "nome": "Gaming Route",
+          "url": "https://gamingroute.com/gaming-news-today-december-19-2026/",
+          "dominio": "gamingroute.com"
+        }
+      ],
+      "nota": 6.0,
+      "justificativa": "Primeira DLC de um survival popular, quatro anos após o lançamento 1.0; sem data nem plataformas definidas.",
+      "pesquisador": "radar-lancamentos-internacionais"
+    },
+    {
+      "posicao": 9,
+      "slug": "persona-4-revival-requisitos-pc-data",
+      "titulo": "Persona 4 Revival tem requisitos de PC revelados e data de 18/02/2027",
+      "resumo": "A página do jogo no Steam mostra os requisitos de PC. Para 60 fps em 1080p, são necessários um Core i7-12700K ou Ryzen 7 7700X e uma RTX 3070 Ti ou RX 6750 XT. O PC Gamer cita a data de 18 de fevereiro de 2027 a partir dessa página.",
+      "tipo": "noticia",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PC"],
+      "tags": ["persona-4-revival", "atlus", "steam", "requisitos"],
+      "dataFato": "2026-12-19",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "Gaming Route",
+        "url": "https://gamingroute.com/persona-4-revival-pc-requirements/",
+        "dominio": "gamingroute.com"
+      },
+      "fontesSecundarias": [],
+      "nota": 5.8,
+      "justificativa": "Interessa ao público de PC e RPG, mas a fonte é um agregador, e não o artigo original do PC Gamer.",
+      "pesquisador": "radar-lancamentos-internacionais"
+    }
+  ],
+  "tambemNoRadar": [
+    {
+      "slug": "og-cs-pede-falencia",
+      "titulo": "Empresa legal da OG CS pede falência",
+      "resumo": "A HLTV informa que a OG CS ApS, que operava o time de CS da OG, pediu falência em 2 de dezembro, segundo documentos judiciais divulgados em 18/12. Ex-jogadores, jogadores atuais e membros da comissão técnica têm valores a receber. A OG deve continuar em outras modalidades, como Dota 2.",
+      "tipo": "noticia",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PC"],
+      "tags": ["cs2", "og", "falencia"],
+      "dataFato": "2026-12-18",
+      "janelaEstendida": true,
+      "fonte": {
+        "nome": "HLTV",
+        "url": "https://www.hltv.org/news/46276/og-cs-legal-entity-files-for-bankruptcy",
+        "dominio": "hltv.org"
+      },
+      "fontesSecundarias": [],
+      "nota": 5.5,
+      "justificativa": "Relevante para o CS, mas o horário da matéria não foi confirmado em relação à janela e o pedido de falência é de 2/12.",
+      "pesquisador": "radar-esports"
+    },
+    {
+      "slug": "falcom-trails-beyond-the-horizon-ii-remakes",
+      "titulo": "Falcom anuncia Trails beyond the Horizon II e remakes de Sky the 3rd e Zero",
+      "resumo": "A Falcom anunciou Trails beyond the Horizon II para PS5, Switch 2 e PC em 2027, com lançamento no Japão. Também foram anunciados remakes de Sky the 3rd e de Zero, sem plataformas nem datas. A informação vem de um resumo agregador, sem fonte primária.",
+      "tipo": "noticia",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PS5", "Switch 2", "PC"],
+      "tags": ["falcom", "trails", "remake", "jrpg"],
+      "dataFato": "2026-12-18",
+      "janelaEstendida": true,
+      "fonte": {
+        "nome": "Gaming Route",
+        "url": "https://gamingroute.com/trails-remakes-announced/",
+        "dominio": "gamingroute.com"
+      },
+      "fontesSecundarias": [],
+      "nota": 4.5,
+      "justificativa": "Só fonte agregadora, com datas e plataformas pouco definidas.",
+      "pesquisador": "radar-lancamentos-internacionais"
+    },
+    {
+      "slug": "pqube-publica-dynasty-of-the-sands",
+      "titulo": "PQube fecha parceria de publicação com a Rocket Flair para Dynasty of the Sands",
+      "resumo": "A PQube vai publicar Dynasty of the Sands, um city builder de sobrevivência no Egito antigo da Rocket Flair Studios. O lançamento está previsto para 2027 no Steam, e um novo trailer mostra o ciclo central de jogo.",
+      "tipo": "noticia",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PC"],
+      "tags": ["pqube", "rocket-flair", "indie", "city-builder"],
+      "dataFato": "2026-12-18",
+      "janelaEstendida": true,
+      "fonte": {
+        "nome": "Simulation Daily",
+        "url": "https://simulationdaily.com/news/today-in-gaming-news-december-18-2026/",
+        "dominio": "simulationdaily.com"
+      },
+      "fontesSecundarias": [],
+      "nota": 3.0,
+      "justificativa": "Acordo indie pequeno, com fonte agregadora e sem o anúncio original.",
+      "pesquisador": "radar-empresas-internacionais"
+    }
+  ],
+  "descartados": [
+    {
+      "titulo": "BLAST fará o Major de CS de 2028 em Las Vegas",
+      "motivo": "fora da janela: a matéria da HLTV foi publicada em 18/12 às 04:43, antes do início da janela"
+    }
+  ]
+}
