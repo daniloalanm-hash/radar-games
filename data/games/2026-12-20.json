@@ -1,0 +1,388 @@
+{
+  "categoria": "games",
+  "data": "2026-12-20",
+  "geradoEm": "2026-12-20T21:30:00-03:00",
+  "janela": {
+    "inicio": "2026-12-19T21:00:00-03:00",
+    "fim": "2026-12-20T21:00:00-03:00"
+  },
+  "observacao": "Dia fraco em notícias com fonte confirmada: alguns destaques são de 18 e 19/12 e foram mantidos pela relevância.",
+  "itens": [
+    {
+      "posicao": 1,
+      "slug": "nintendo-direct-filme-zelda-22-dezembro",
+      "titulo": "Nintendo anuncia Direct dedicada ao filme live-action de The Legend of Zelda",
+      "resumo": "Shigeru Miyamoto anunciou uma Direct sobre o filme de Zelda, marcada para terça, 22/12, às 6h PT (11h em Brasília). A Nintendo promete um primeiro olhar no mundo de Zelda em live-action e diz que não haverá informações sobre jogos. As fontes divergem sobre a data de estreia do filme.",
+      "tipo": "noticia",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": [],
+      "tags": ["nintendo", "zelda", "cinema", "direct"],
+      "dataFato": "2026-12-18",
+      "janelaEstendida": true,
+      "fonte": {
+        "nome": "VGC",
+        "url": "https://videogameschronicle.com/news/a-nintendo-direct-focused-on-the-legend-of-zelda-movie-will-be-broadcast-next-week",
+        "dominio": "videogameschronicle.com"
+      },
+      "fontesSecundarias": [
+        {
+          "nome": "Shacknews",
+          "url": "https://www.shacknews.com/article/151746/the-legend-of-zelda-movie-nintendo-direct-12-22",
+          "dominio": "shacknews.com"
+        },
+        {
+          "nome": "Zelda Universe",
+          "url": "https://zeldauniverse.net/2026/12/18/miyamoto-announces-new-zelda-movie-direct/",
+          "dominio": "zeldauniverse.net"
+        }
+      ],
+      "nota": 7.5,
+      "justificativa": "Alto interesse do público e evento próximo, mas o anúncio saiu em 18/12, fora da janela.",
+      "pesquisador": "radar-empresas-internacionais"
+    },
+    {
+      "posicao": 2,
+      "slug": "epic-remove-palworld-loja-reembolsa-compradores",
+      "titulo": "Epic Games remove Palworld da loja, reembolsa compradores e cancela a skin do Fortnite",
+      "resumo": "A Epic tirou Palworld da Epic Games Store logo após o lançamento na loja e cancelou a recompensa \"Depresso\" do Fortnite. A empresa disse ter errado, reembolsou as compras e deu uma cópia grátis a cada comprador, e diz que o jogo volta em breve. A Pocketpair não se pronunciou e a causa não foi explicada.",
+      "tipo": "noticia",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PC"],
+      "tags": ["epic-games", "palworld", "fortnite", "pocketpair"],
+      "dataFato": "2026-12-18",
+      "janelaEstendida": true,
+      "fonte": {
+        "nome": "Dexerto",
+        "url": "https://www.dexerto.com/fortnite/epic-refunds-palworld-players-after-fortnite-depresso-skin-is-canceled-3438083/",
+        "dominio": "dexerto.com"
+      },
+      "fontesSecundarias": [
+        {
+          "nome": "God is a Geek",
+          "url": "https://godisageek.com/2026/12/epic-refunds-palworld-buyers/",
+          "dominio": "godisageek.com"
+        },
+        {
+          "nome": "Oficina da Net",
+          "url": "https://www.oficinadanet.com.br/games/75014-epic-games-remove-palworld-loja-reembolso-jogo-gratis",
+          "dominio": "oficinadanet.com.br"
+        },
+        {
+          "nome": "Massively OP",
+          "url": "https://massivelyop.com/2026/12/18/epic-games-unceremoniously-removes-palworld-from-its-game-store-and-cancels-its-fortnite-pre-order-skin/",
+          "dominio": "massivelyop.com"
+        }
+      ],
+      "nota": 7.3,
+      "justificativa": "Impacto para Epic, Pocketpair e Fortnite, com várias fontes. O fato é de 18/12, fora da janela.",
+      "pesquisador": "radar-empresas-internacionais"
+    },
+    {
+      "posicao": 3,
+      "slug": "ceo-sony-sem-pressa-transicao-ps6",
+      "titulo": "CEO da Sony diz que não há necessidade de acelerar a transição para o PS6",
+      "resumo": "Hiroki Totoki disse que a Sony não precisa \"empurrar agressivamente\" a troca de geração, citando os 100 milhões de PS5 vendidos. Ele afirmou que as estimativas internas sobre o encarecimento de DRAM e NAND são parecidas com as de analistas e que a empresa já garantiu a memória que prevê precisar.",
+      "tipo": "noticia",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PS5", "PS6"],
+      "tags": ["sony", "ps6", "memoria", "hardware"],
+      "dataFato": "2026-12-18",
+      "janelaEstendida": true,
+      "fonte": {
+        "nome": "VGC",
+        "url": "https://videogameschronicle.com/news/sony-president-and-ceo-says-theres-no-need-to-aggressively-push-ps6-yet-as-memory-shortages-continue-to-raise-costs",
+        "dominio": "videogameschronicle.com"
+      },
+      "fontesSecundarias": [
+        {
+          "nome": "TechRadar",
+          "url": "https://www.techradar.com/gaming/it-doesnt-seem-likely-the-ps6-will-launch-in-2027-sony-ceo-says-the-ps5-is-doing-very-well-and-is-the-priority-but-we-have-to-watch-closely-what-prices-we-charge-customers-and-how-the-market-responds",
+          "dominio": "techradar.com"
+        }
+      ],
+      "nota": 7.2,
+      "justificativa": "Sinal estratégico sobre o ciclo de consoles e o custo da memória. Publicado em 18/12, fora da janela.",
+      "pesquisador": "radar-empresas-internacionais"
+    },
+    {
+      "posicao": 4,
+      "slug": "arrowhead-retrabalha-stratagems-hellpods-helldivers-2",
+      "titulo": "Arrowhead vai retrabalhar stratagems e hellpods em Helldivers 2 em fevereiro",
+      "resumo": "Segundo post da Arrowhead no Steam citado pelo PC Gamer, o \"stratagem bouncing\" e a direção dos hellpods serão retrabalhados. Super destroyers vão se reposicionar mais rápido e mirar melhor, e stratagems que falharem serão explicados e devolvidos no cooldown. A mudança está prevista para fevereiro, sem data definida.",
+      "tipo": "noticia",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PC", "PS5"],
+      "tags": ["helldivers-2", "arrowhead", "patch"],
+      "dataFato": "2026-12-20",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/third-person-shooter/arrowhead-games-is-finally-addressing-helldivers-2s-most-annoying-pair-of-problems-these-systems-were-starting-to-crumble-under-their-own-weight/",
+        "dominio": "pcgamer.com"
+      },
+      "fontesSecundarias": [],
+      "nota": 6.8,
+      "justificativa": "Mudança de peso em um jogo muito popular e dentro da janela. A data exata é incerta.",
+      "pesquisador": "radar-lancamentos-internacionais"
+    },
+    {
+      "posicao": 5,
+      "slug": "bcgame-campea-zowie-extremesland-asia-open",
+      "titulo": "BC.Game vence a ZOWIE eXTREMESLAND Asia Open por 2 a 0 sobre a TYLOO",
+      "resumo": "A BC.Game venceu a TYLOO por 2 a 0 na final, com 13-8 no Inferno. O s1mple teve rating 1,53 no torneio e 2,09 na final. A TYLOO subiu 22 posições no VRS e chegou ao 48º lugar.",
+      "tipo": "esports",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PC"],
+      "tags": ["cs2", "esports", "bcgame", "s1mple"],
+      "dataFato": "2026-12-20",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "HLTV",
+        "url": "https://www.hltv.org/news/46290/bcgame-dominate-tyloo-to-win-zowie-extremesland-asia-open",
+        "dominio": "hltv.org"
+      },
+      "fontesSecundarias": [
+        {
+          "nome": "Dust2 Brasil",
+          "url": "https://www.dust2.com.br/noticias/81227/bcgame-e-campea-de-extremesland-asia-open",
+          "dominio": "dust2.com.br"
+        }
+      ],
+      "nota": 6.6,
+      "justificativa": "Resultado confirmado, do dia, com s1mple em destaque e efeito no ranking VRS.",
+      "pesquisador": "radar-esports"
+    },
+    {
+      "posicao": 6,
+      "slug": "mibr-negocia-nikodeon-insani-deixara-time",
+      "titulo": "MIBR negocia com Nikodeon (MOUZ NXT) e insani deixará o time",
+      "resumo": "O Dust2 Brasil informa que insani sai do MIBR ao fim do contrato e que o time negocia com a MOUZ a contratação de Nikodeon, de 18 anos. Os termos ainda estão em discussão. Se o acordo sair, a estreia seria na PGL Bucharest, de 17 a 24 de janeiro.",
+      "tipo": "esports",
+      "escopo": "nacional",
+      "confiabilidade": "rumor",
+      "plataformas": ["PC"],
+      "tags": ["cs2", "mibr", "transferencia", "brasil"],
+      "dataFato": "2026-12-19",
+      "janelaEstendida": true,
+      "fonte": {
+        "nome": "Dust2 Brasil",
+        "url": "https://www.dust2.com.br/noticias/81205/mibr-negocia-com-revelacao-da-mouz",
+        "dominio": "dust2.com.br"
+      },
+      "fontesSecundarias": [
+        {
+          "nome": "HLTV",
+          "url": "https://www.hltv.org/news/46286/media-mibr-target-nikodeon",
+          "dominio": "hltv.org"
+        }
+      ],
+      "nota": 6.4,
+      "justificativa": "Único item nacional válido, que entra pela cota Brasil. Ainda é rumor e foi publicado antes da janela.",
+      "pesquisador": "radar-esports"
+    },
+    {
+      "posicao": 7,
+      "slug": "9z-acerta-retorno-dav1deus-huasopeek-legacy",
+      "titulo": "9z acerta retorno de dav1deuS e HUASOPEEK deixa o time rumo à Legacy",
+      "resumo": "Segundo o Dust2 Brasil, citado pela HLTV, a 9z fechou com a Fluxo o retorno do chileno dav1deuS. Ele ocuparia a vaga de HUASOPEEK, que deve ir para a Legacy e estrear na PGL Bucharest 2027. A HLTV classifica o caso como rumor, sem anúncio oficial.",
+      "tipo": "esports",
+      "escopo": "internacional",
+      "confiabilidade": "rumor",
+      "plataformas": ["PC"],
+      "tags": ["cs2", "9z", "legacy", "transferencia"],
+      "dataFato": "2026-12-20",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "HLTV",
+        "url": "https://www.hltv.org/news/46288/media-dav1deus-to-return-to-9z",
+        "dominio": "hltv.org"
+      },
+      "fontesSecundarias": [
+        {
+          "nome": "Dust2 Brasil",
+          "url": "https://www.dust2.com.br/noticias/81173/9z-acerta-retorno-de-dav1deus",
+          "dominio": "dust2.com.br"
+        }
+      ],
+      "nota": 6.0,
+      "justificativa": "Transferência sul-americana de CS2 dentro da janela, mas ainda sem confirmação oficial.",
+      "pesquisador": "radar-esports"
+    },
+    {
+      "posicao": 8,
+      "slug": "fissure-playground-5-china-eventos-2029",
+      "titulo": "FISSURE anuncia Playground 5 na China e quatro eventos para 2029",
+      "resumo": "A FISSURE Playground 5 será na China, em outubro de 2027, com premiação total de US$ 1,25 milhão. Quinze das 16 vagas saem do ranking VRS de julho e a última sai de um qualificatório fechado. Para 2029, estão previstos quatro eventos, e dois coincidem com datas da BLAST.",
+      "tipo": "esports",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PC"],
+      "tags": ["cs2", "fissure", "calendario", "esports"],
+      "dataFato": "2026-12-20",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "HLTV",
+        "url": "https://www.hltv.org/news/46292/fissure-playground-5-to-take-place-in-china-four-2029-events-unveiled",
+        "dominio": "hltv.org"
+      },
+      "fontesSecundarias": [
+        {
+          "nome": "Dust2 Brasil",
+          "url": "https://www.dust2.com.br/noticias/81238/fissure-anuncia-evento-na-china-e-confirma-outros-para-2029",
+          "dominio": "dust2.com.br"
+        }
+      ],
+      "nota": 5.8,
+      "justificativa": "Mudança de calendário e premiação no cenário de CS2, com impacto moderado.",
+      "pesquisador": "radar-esports"
+    },
+    {
+      "posicao": 9,
+      "slug": "hltv-awards-2026-indicados-brasileiros",
+      "titulo": "HLTV Awards 2026: indicados e data da premiação, com brasileiros entre os nomeados",
+      "resumo": "A HLTV divulgou os indicados às categorias técnicas. Entre os brasileiros estão FalleN (IGL do ano), sidde (treinador do ano) e KSCERATO (closer e highlight do ano). Os finalistas saem em 02/01/2027 e os vencedores em 09/01/2027, em Belgrado.",
+      "tipo": "esports",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PC"],
+      "tags": ["cs2", "hltv-awards", "brasil", "premiacao"],
+      "dataFato": "2026-12-20",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "Dust2 Brasil",
+        "url": "https://www.dust2.com.br/noticias/81211/veja-jogadores-indicados-ao-hltv-awards-2026",
+        "dominio": "dust2.com.br"
+      },
+      "fontesSecundarias": [
+        {
+          "nome": "HLTV",
+          "url": "https://www.hltv.org/news/46285/hltv-awards-2026-panel-vote-nominees-revealed",
+          "dominio": "hltv.org"
+        }
+      ],
+      "nota": 5.4,
+      "justificativa": "Interesse do público brasileiro pelos indicados, mas é uma premiação recorrente e de impacto limitado.",
+      "pesquisador": "radar-esports"
+    },
+    {
+      "posicao": 10,
+      "slug": "ananta-microtransacoes-app-store",
+      "titulo": "Ananta: microtransações do free-to-play da NetEase aparecem na App Store",
+      "resumo": "A listagem de pré-lançamento na App Store mostra a moeda Cosmix em seis pacotes, de US$ 0,95 a US$ 99,99. Também aparecem o Monthly Perks a US$ 4,59 e passes de batalha de US$ 9,99 e US$ 18,99. Os preços podem mudar antes do lançamento.",
+      "tipo": "vazamento",
+      "escopo": "internacional",
+      "confiabilidade": "rumor",
+      "plataformas": ["PS5", "Mobile"],
+      "tags": ["ananta", "netease", "microtransacoes", "free-to-play"],
+      "dataFato": "2026-12-20",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "Push Square",
+        "url": "https://www.pushsquare.com/news/2026/12/free-ps5-open-world-anantas-microtransactions-revealed",
+        "dominio": "pushsquare.com"
+      },
+      "fontesSecundarias": [
+        {
+          "nome": "Gaming Route",
+          "url": "https://gamingroute.com/gaming-news-today-december-20-2026/",
+          "dominio": "gamingroute.com"
+        }
+      ],
+      "nota": 4.8,
+      "justificativa": "Jogo de grande visibilidade, mas os preços não são definitivos e o item é de baixo impacto.",
+      "pesquisador": "radar-lancamentos-internacionais"
+    }
+  ],
+  "tambemNoRadar": [
+    {
+      "slug": "gungrave-gore-blood-heat-data-25-marco-2027",
+      "titulo": "Gungrave G.O.R.E: Blood Heat ganha data para 25 de março de 2027",
+      "resumo": "A versão reconstruída de Gungrave G.O.R.E, chamada Blood Heat, chega em 25 de março de 2027 para PS5, Xbox Series e PC. A informação é atribuída ao Gematsu.",
+      "tipo": "lancamento",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PS5", "Xbox Series", "PC"],
+      "tags": ["gungrave", "data-de-lancamento"],
+      "dataFato": "2026-12-20",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "Gaming Route",
+        "url": "https://gamingroute.com/gungrave-gore-blood-heat-release-date/",
+        "dominio": "gamingroute.com"
+      },
+      "fontesSecundarias": [],
+      "nota": 4.8,
+      "justificativa": "Relançamento de nicho, com fonte agregadora.",
+      "pesquisador": "radar-lancamentos-internacionais"
+    },
+    {
+      "slug": "demo-fate-extra-record-ps5",
+      "titulo": "Demo de Fate/Extra Record chega à PS5, com lançamento em 28 de janeiro",
+      "resumo": "A demo já está na PlayStation Store e cobre a primeira semana da história, com as rotas de Saber, Archer e Caster. Os saves passam para o jogo completo, que sai em 28 de janeiro.",
+      "tipo": "lancamento",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PS5"],
+      "tags": ["fate", "demo"],
+      "dataFato": "2026-12-20",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "Gaming Route",
+        "url": "https://gamingroute.com/fate-extra-record-demo-ps5/",
+        "dominio": "gamingroute.com"
+      },
+      "fontesSecundarias": [],
+      "nota": 4.8,
+      "justificativa": "Público de nicho e fonte agregadora.",
+      "pesquisador": "radar-lancamentos-internacionais"
+    },
+    {
+      "slug": "toxic-crusaders-data-1-abril-2027",
+      "titulo": "Toxic Crusaders, da Retroware, ganha data de lançamento em 1º de abril de 2027",
+      "resumo": "O beat 'em up cooperativo sai em 1º de abril de 2027 por US$ 24,99, e há uma demo para PC. A informação é atribuída ao Gematsu.",
+      "tipo": "lancamento",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PC"],
+      "tags": ["toxic-crusaders", "retroware", "data-de-lancamento"],
+      "dataFato": "2026-12-20",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "Gaming Route",
+        "url": "https://gamingroute.com/toxic-crusaders-release-date/",
+        "dominio": "gamingroute.com"
+      },
+      "fontesSecundarias": [],
+      "nota": 3.0,
+      "justificativa": "Lançamento de nicho, com fonte agregadora.",
+      "pesquisador": "radar-lancamentos-internacionais"
+    },
+    {
+      "slug": "everholm-data-7-janeiro-2027-consoles",
+      "titulo": "Everholm chega em 7 de janeiro de 2027 ao PS5, Xbox Series e Switch",
+      "resumo": "Everholm, que já saiu no PC em 2024, ganha versões de console em 7 de janeiro de 2027.",
+      "tipo": "lancamento",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PS5", "Xbox Series", "Switch 2"],
+      "tags": ["everholm", "data-de-lancamento"],
+      "dataFato": "2026-12-20",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "Gaming Route",
+        "url": "https://gamingroute.com/everholm-release-date/",
+        "dominio": "gamingroute.com"
+      },
+      "fontesSecundarias": [],
+      "nota": 3.0,
+      "justificativa": "Porte de nicho para consoles, com fonte agregadora. A plataforma Switch foi indicada pelo pesquisador sem detalhar a versão.",
+      "pesquisador": "radar-lancamentos-internacionais"
+    }
+  ],
+  "descartados": []
+}
