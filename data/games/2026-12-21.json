@@ -1,0 +1,465 @@
+{
+  "categoria": "games",
+  "data": "2026-12-21",
+  "geradoEm": "2026-12-21T21:00:00-03:00",
+  "janela": {
+    "inicio": "2026-12-20T21:00:00-03:00",
+    "fim": "2026-12-21T21:00:00-03:00"
+  },
+  "observacao": null,
+  "itens": [
+    {
+      "posicao": 1,
+      "slug": "netease-anuncia-fim-de-destiny-rising-em-fevereiro-de-2027",
+      "titulo": "NetEase anuncia o fim de Destiny: Rising para fevereiro de 2027",
+      "resumo": "A NetEase vai desligar Destiny: Rising, jogo mobile lançado em agosto de 2025, em 21 de fevereiro de 2027, às 23h no horário do Pacífico. Compras e novos cadastros foram desativados e o jogo saiu das lojas de iOS e Android. A última temporada, Season of Afterglow, está prevista para 24 de dezembro, e Destiny 2 não é afetado.",
+      "tipo": "noticia",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["Mobile"],
+      "tags": ["netease", "destiny", "encerramento"],
+      "dataFato": "2026-12-21",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/third-person-shooter/the-destiny-2-mobile-game-that-was-nominated-at-the-game-awards-last-year-is-being-shut-down-next-year/",
+        "dominio": "pcgamer.com"
+      },
+      "fontesSecundarias": [
+        {
+          "nome": "Digital Trends",
+          "url": "https://www.digitaltrends.com/gaming/netease-pulls-the-plug-on-destiny-rising-players-will-get-one-last-season-before-the-servers-go-dark-in-early-2027/",
+          "dominio": "digitaltrends.com"
+        },
+        {
+          "nome": "Notebookcheck",
+          "url": "https://www.notebookcheck.net/Destiny-Rising-ends-service-in-February-2027-after-final-season.1485406.0.html",
+          "dominio": "notebookcheck.net"
+        },
+        {
+          "nome": "GosuGamers",
+          "url": "https://www.gosugamers.net/entertainment/news/79629-netease-announces-end-of-service-for-destiny-rising-in-february-2027",
+          "dominio": "gosugamers.net"
+        },
+        {
+          "nome": "Instant Gaming News",
+          "url": "https://news.instant-gaming.com/en/articles/23691-the-servers-of-the-mobile-game-destiny-rising-will-shut-down-on-february-21-2027",
+          "dominio": "news.instant-gaming.com"
+        }
+      ],
+      "nota": 8.5,
+      "justificativa": "Encerramento de um jogo de franquia grande menos de dois anos após o lançamento, trazido por dois pesquisadores.",
+      "pesquisador": "radar-empresas-internacionais"
+    },
+    {
+      "posicao": 2,
+      "slug": "ps-store-brasileira-abre-promocao-de-fim-de-ano",
+      "titulo": "PS Store abre Promoção de Fim de Ano com ofertas em reais no Brasil",
+      "resumo": "A PlayStation Store iniciou em 21 de dezembro a promoção de fim de ano, com 6.262 itens segundo o PSX Brasil. Na loja brasileira, Hogwarts Legacy (PS5) sai por R$ 29,99, It Takes Two por R$ 39,78 e Red Dead Redemption 2 por R$ 74,97. O PlayStation Blog informa validade até 20 de janeiro de 2027, mas muitas ofertas terminam em 9 de janeiro.",
+      "tipo": "noticia",
+      "escopo": "nacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PS5", "PS4"],
+      "tags": ["playstation", "ps-store", "promocao"],
+      "dataFato": "2026-12-21",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "PlayStation Blog",
+        "url": "https://blog.playstation.com/2026/12/21/playstation-stores-holiday-sale-promotion-starts-december-21/",
+        "dominio": "blog.playstation.com"
+      },
+      "fontesSecundarias": [
+        {
+          "nome": "PSX Brasil",
+          "url": "https://psxbrasil.com.br/ps-store-promocao-de-ferias-2026/",
+          "dominio": "psxbrasil.com.br"
+        },
+        {
+          "nome": "Antihype",
+          "url": "https://antihype.com.br/c/games/ps-store-promocao-fim-de-ano-2026-jogos-desconto/",
+          "dominio": "antihype.com.br"
+        }
+      ],
+      "nota": 8.2,
+      "justificativa": "Promoção grande, iniciada no dia, com impacto direto no bolso do público brasileiro.",
+      "pesquisador": "radar-lancamentos-nacionais"
+    },
+    {
+      "posicao": 3,
+      "slug": "gaules-anuncia-g3x-academy-e-volta-ao-counter-strike",
+      "titulo": "Gaules anuncia a G3X Academy e a volta da organização ao Counter-Strike",
+      "resumo": "Gaules anunciou em vídeo no YouTube o retorno da G3X como equipe academy, voltada à formação de novos jogadores. O projeto começa no CS, pode chegar a outras modalidades e pretende disputar campeonatos nacionais. Os primeiros nomes do elenco devem ser anunciados em janeiro.",
+      "tipo": "noticia",
+      "escopo": "nacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PC"],
+      "tags": ["esports", "counter-strike", "g3x", "gaules"],
+      "dataFato": "2026-12-21",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "Dust2 Brasil",
+        "url": "https://www.dust2.com.br/noticias/81260/gaules-anuncia-retorno-do-g3x-como-academy",
+        "dominio": "dust2.com.br"
+      },
+      "fontesSecundarias": [
+        {
+          "nome": "Draft5",
+          "url": "https://draft5.gg/noticia/gaules-anuncia-g3x-academy-e-volta-da-organizacao-ao-counter-strike-como-clube-formador",
+          "dominio": "draft5.gg"
+        }
+      ],
+      "nota": 8.0,
+      "justificativa": "Forte apelo ao público brasileiro, com anúncio do próprio Gaules confirmado por dois veículos.",
+      "pesquisador": "radar-esports"
+    },
+    {
+      "posicao": 4,
+      "slug": "justica-dos-eua-rejeita-acao-contra-sony-por-reembolso-de-tarifas",
+      "titulo": "Justiça dos EUA rejeita ação que cobrava da Sony o repasse de reembolsos de tarifas",
+      "resumo": "O juiz Charles Breyer, do Distrito Norte da Califórnia, rejeitou a ação de consumidores do PlayStation que pediam parte dos reembolsos de tarifas recebidos pela Sony, após os aumentos de preço. Os autores têm 45 dias para emendar e reapresentar a queixa.",
+      "tipo": "noticia",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PS5"],
+      "tags": ["sony", "justica", "tarifas", "precos"],
+      "dataFato": "2026-12-19",
+      "janelaEstendida": true,
+      "fonte": {
+        "nome": "Video Games Chronicle",
+        "url": "https://www.videogameschronicle.com/news/sony-doesnt-have-to-pay-back-playstation-customers-for-tariff-refunds-from-the-us-government-judge-rules/",
+        "dominio": "videogameschronicle.com"
+      },
+      "fontesSecundarias": [
+        {
+          "nome": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/sony-beats-lawsuit-seeking-tariff-refunds-on-playstation-price-increases/",
+          "dominio": "pcgamer.com"
+        },
+        {
+          "nome": "The Inference",
+          "url": "https://theinference.org/article/sony-keeps-its-508-million-tariff-refunds-as-judge-tosses-ps5-price-hike-lawsuit",
+          "dominio": "theinference.org"
+        }
+      ],
+      "nota": 7.4,
+      "justificativa": "Tema de forte interesse do consumidor. A decisão é datada de 19/12 (conforme The Inference), mas só repercutiu em 21/12; entra como janela estendida.",
+      "pesquisador": "radar-empresas-internacionais"
+    },
+    {
+      "posicao": 5,
+      "slug": "stalker-2-ganha-suporte-oficial-a-mods-no-ps5",
+      "titulo": "S.T.A.L.K.E.R. 2 ganha suporte oficial a mods no PS5",
+      "resumo": "A GSC Game World liberou em 21 de dezembro, com o patch 2.1.5, um navegador de mods no PS5 com 16 opções no lançamento. Usar mods desativa as conquistas, e o espaço reservado para eles passa a 20 GB.",
+      "tipo": "lancamento",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PS5", "PC", "Xbox Series"],
+      "tags": ["gsc-game-world", "stalker-2", "mods", "atualizacao"],
+      "dataFato": "2026-12-21",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "Gamereactor",
+        "url": "https://www.gamereactor.eu/stalker-2-ps5-mods-launch/",
+        "dominio": "gamereactor.eu"
+      },
+      "fontesSecundarias": [
+        {
+          "nome": "Instant Gaming News",
+          "url": "https://news.instant-gaming.com/en/articles/23701-the-ps5-version-of-s-t-a-l-k-e-r-2-heart-of-chornobyl-has-mod-support-now",
+          "dominio": "news.instant-gaming.com"
+        },
+        {
+          "nome": "Simulation Daily",
+          "url": "https://simulationdaily.com/news/stalker-2-heart-of-chornobyl-patch-2-1-5/",
+          "dominio": "simulationdaily.com"
+        }
+      ],
+      "nota": 7.0,
+      "justificativa": "Atualização do dia que amplia bastante um jogo de peso no console.",
+      "pesquisador": "radar-lancamentos-internacionais"
+    },
+    {
+      "posicao": 6,
+      "slug": "mortal-shell-ii-ultrapassa-1-milhao-de-unidades-vendidas",
+      "titulo": "Mortal Shell II ultrapassa 1 milhão de unidades vendidas",
+      "resumo": "A Playstack e a Cold Symmetry informaram que Mortal Shell II passou de 1 milhão de unidades vendidas. O RPG de ação no estilo soulslike foi lançado em 20 de agosto para PS5, Xbox Series e PC.",
+      "tipo": "noticia",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PS5", "Xbox Series", "PC"],
+      "tags": ["playstack", "cold-symmetry", "vendas"],
+      "dataFato": "2026-12-21",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/mortal-shell-ii-sales-top-one-million",
+        "dominio": "gematsu.com"
+      },
+      "fontesSecundarias": [],
+      "nota": 6.5,
+      "justificativa": "Marco comercial relevante para um estúdio independente, com alcance menor que o dos itens acima.",
+      "pesquisador": "radar-empresas-internacionais"
+    },
+    {
+      "posicao": 7,
+      "slug": "kim-swift-designer-de-portal-apresenta-larkspur-interactive",
+      "titulo": "Kim Swift, designer de Portal, apresenta o estúdio independente Larkspur Interactive",
+      "resumo": "Kim Swift, demitida pela Xbox em 2024, revelou o Larkspur Interactive, fundado em 2026 com Omar Rodriguez e Patrick Shettlesworth. O estúdio é distribuído, focado em jogos multiplayer, e pretende anunciar o primeiro título em 2027.",
+      "tipo": "noticia",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": [],
+      "tags": ["estudio", "indie", "kim-swift"],
+      "dataFato": "2026-12-21",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "PC Gamer",
+        "url": "https://www.pcgamer.com/gaming-industry/after-being-laid-off-by-xbox-in-2024-portal-designer-kim-swift-has-founded-a-new-studio/",
+        "dominio": "pcgamer.com"
+      },
+      "fontesSecundarias": [
+        {
+          "nome": "Larkspur Interactive",
+          "url": "https://larkspur-interactive.com/",
+          "dominio": "larkspur-interactive.com"
+        }
+      ],
+      "nota": 6.3,
+      "justificativa": "Nome conhecido da indústria, mas ainda sem jogo anunciado.",
+      "pesquisador": "radar-empresas-internacionais"
+    },
+    {
+      "posicao": 8,
+      "slug": "edward-gaming-renova-elenco-de-valorant",
+      "titulo": "EDward Gaming renova elenco de Valorant com Rossy, iamgrq e yosemite",
+      "resumo": "A EDG contratou Rossy, iamgrq e yosemite, que se juntam a stew e Jieni7 em um elenco multinacional. Os três substituem ZmjjKK, CHICHOO e nobody, que estavam no time desde 2021 e saíram mais cedo nesta offseason.",
+      "tipo": "esports",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PC"],
+      "tags": ["esports", "valorant", "edg", "transferencia"],
+      "dataFato": "2026-12-21",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "VLR.gg",
+        "url": "https://www.vlr.gg/804672/edward-gaming-ushers-in-new-era-with-rossy-iamgrq-yosemite",
+        "dominio": "vlr.gg"
+      },
+      "fontesSecundarias": [],
+      "nota": 6.0,
+      "justificativa": "Reformulação profunda de uma das principais equipes chinesas de Valorant.",
+      "pesquisador": "radar-esports"
+    },
+    {
+      "posicao": 9,
+      "slug": "9z-anuncia-saida-do-brasileiro-history",
+      "titulo": "9z anuncia a saída do brasileiro history",
+      "resumo": "A 9z anunciou a saída do brasileiro Allan \"history\" Lawrenz, que atuou como stand-in de AWP no Major de Singapura e agora está livre no mercado. A Dust2 Brasil apurou que HUASOPEEK deve ir para a Legacy e dav1deuS deve voltar à 9z, movimentos ainda não anunciados oficialmente.",
+      "tipo": "esports",
+      "escopo": "nacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PC"],
+      "tags": ["esports", "counter-strike", "9z", "transferencia"],
+      "dataFato": "2026-12-21",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "Dust2 Brasil",
+        "url": "https://www.dust2.com.br/noticias/81265/9z-anuncia-saida-de-history",
+        "dominio": "dust2.com.br"
+      },
+      "fontesSecundarias": [],
+      "nota": 5.8,
+      "justificativa": "Movimentação de um jogador brasileiro, com interesse direto para o público local.",
+      "pesquisador": "radar-esports"
+    },
+    {
+      "posicao": 10,
+      "slug": "dune-awakening-tera-companheiros-no-inicio-de-2027",
+      "titulo": "Dune: Awakening terá companheiros no início de 2027",
+      "resumo": "Dune: Awakening, da Funcom, vai ganhar um sistema de companheiros que podem ser recrutados e evoluídos. A chegada está prevista para o início de 2027, sem data exata.",
+      "tipo": "noticia",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PC", "PS5", "Xbox Series"],
+      "tags": ["funcom", "dune-awakening", "atualizacao"],
+      "dataFato": "2026-12-21",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/survival-crafting/oh-so-this-is-how-dune-awakening-will-lure-me-back-in-2027-its-adding-companions/",
+        "dominio": "pcgamer.com"
+      },
+      "fontesSecundarias": [],
+      "nota": 5.7,
+      "justificativa": "Novidade de jogabilidade relevante, ainda com poucos detalhes.",
+      "pesquisador": "radar-lancamentos-internacionais"
+    }
+  ],
+  "tambemNoRadar": [
+    {
+      "slug": "hooxi-deixa-a-astralis",
+      "titulo": "HooXi deixa a Astralis ao fim do contrato",
+      "resumo": "A Astralis anunciou a saída de Rasmus \"HooXi\" Nielsen, de 31 anos, após o fim do contrato. O jogador estava no banco desde outubro e não houve acordo de renovação.",
+      "tipo": "esports",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PC"],
+      "tags": ["esports", "counter-strike", "astralis"],
+      "dataFato": "2026-12-21",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "Dust2 Brasil",
+        "url": "https://www.dust2.com.br/noticias/81248/hooxi-deixa-a-astralis",
+        "dominio": "dust2.com.br"
+      },
+      "fontesSecundarias": [],
+      "nota": 5.6,
+      "justificativa": "Saída já esperada, pois o jogador estava no banco desde outubro.",
+      "pesquisador": "radar-esports"
+    },
+    {
+      "slug": "devolver-digital-assume-publicacao-de-god-save-birmingham",
+      "titulo": "Devolver Digital assume a publicação de God Save Birmingham",
+      "resumo": "O simulador de sobrevivência zumbi da Ocean Drive Studio, ambientado na Birmingham medieval, deixa a Kakao Games e passa a ser publicado pela Devolver Digital. O acesso antecipado no Steam está previsto para março de 2027.",
+      "tipo": "noticia",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PC"],
+      "tags": ["devolver-digital", "kakao-games", "publisher"],
+      "dataFato": "2026-12-21",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/god-save-birmingham-to-be-published-by-devolver-digital",
+        "dominio": "gematsu.com"
+      },
+      "fontesSecundarias": [
+        {
+          "nome": "Instant Gaming News",
+          "url": "https://news.instant-gaming.com/en/articles/23702-devolver-digital-will-publish-god-save-birmingham",
+          "dominio": "news.instant-gaming.com"
+        }
+      ],
+      "nota": 5.3,
+      "justificativa": "Troca de publicadora com impacto limitado.",
+      "pesquisador": "radar-empresas-internacionais"
+    },
+    {
+      "slug": "restory-chega-ao-ios-e-android",
+      "titulo": "ReStory chega ao iOS e ao Android",
+      "resumo": "A tinyBuild e a Mandragora lançaram em celulares o simulador de oficina de eletrônicos ambientado no Japão dos anos 2000. O jogo havia saído no Steam em 6 de agosto.",
+      "tipo": "lancamento",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["Mobile"],
+      "tags": ["tinybuild", "indie", "mobile"],
+      "dataFato": "2026-12-21",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/restory-now-available-for-ios-android",
+        "dominio": "gematsu.com"
+      },
+      "fontesSecundarias": [],
+      "nota": 4.2,
+      "justificativa": "Versão mobile de um indie, com alcance limitado.",
+      "pesquisador": "radar-lancamentos-internacionais"
+    },
+    {
+      "slug": "nuuvem-faz-live-de-natal-com-cupom-para-jogos-de-pc",
+      "titulo": "Nuuvem agenda live de Natal com cupom de 20% para jogos de PC",
+      "resumo": "A Nuuvem programou para 21 de dezembro, das 17h às 19h, uma live de Natal com cupom limitado de 20% para jogos de PC, inclusive pré-vendas. A ação faz parte da campanha de fim de ano, válida até 8 de janeiro de 2027.",
+      "tipo": "noticia",
+      "escopo": "nacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PC"],
+      "tags": ["nuuvem", "promocao"],
+      "dataFato": "2026-12-21",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "GameBlast",
+        "url": "https://www.gameblast.com.br/2026/12/nuuvem-inicia-campanha-de-fim-de-ano-com-mais-de-3-mil-jogos-e-ate-95-de-desconto.html",
+        "dominio": "gameblast.com.br"
+      },
+      "fontesSecundarias": [
+        {
+          "nome": "Drops de Jogos",
+          "url": "https://dropsdejogos.uai.com.br/noticias/industria/nuuvem-fecha-o-ano-com-mais-de-3-mil-jogos-com-ate-95-off-e-live-de-natal-com-cupom-especial/",
+          "dominio": "dropsdejogos.uai.com.br"
+        }
+      ],
+      "nota": 3.5,
+      "justificativa": "Ação promocional anunciada em 17/12, com live já encerrada no fechamento da edição.",
+      "pesquisador": "radar-empresas-nacionais"
+    },
+    {
+      "slug": "positivo-lanca-tablet-vision-tab-11-harry-potter",
+      "titulo": "Positivo lança tablet Vision Tab 11 em edição Harry Potter por R$ 1.799",
+      "resumo": "A Positivo lançou o Vision Tab 11 Harry Potter, com tela Full HD de 11 polegadas, 4 GB de RAM, 128 GB de armazenamento, 4G e caneta em formato de varinha. O preço sugerido é de R$ 1.799, com venda no site oficial a partir de 21 de dezembro.",
+      "tipo": "lancamento",
+      "escopo": "nacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["Mobile"],
+      "tags": ["positivo", "hardware", "harry-potter"],
+      "dataFato": "2026-12-21",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "Drops de Jogos",
+        "url": "https://dropsdejogos.uai.com.br/developer/negocios/positivo-lanca-tablet-inspirado-em-harry-potter-com-caneta-em-formato-de-varinha-magica-e-personalizacao-das-casas-de-hogwarts/",
+        "dominio": "dropsdejogos.uai.com.br"
+      },
+      "fontesSecundarias": [],
+      "nota": 3.2,
+      "justificativa": "Produto não voltado a games.",
+      "pesquisador": "radar-lancamentos-nacionais"
+    },
+    {
+      "slug": "faze-anuncia-novo-time-academy-para-2027",
+      "titulo": "FaZe anuncia novo elenco do time academy para 2027",
+      "resumo": "A FaZe Up Next contratou Burmylov, clockzi, VENO e V1go para 2027. Do elenco anterior, permanecem k0rdy e o treinador gade.",
+      "tipo": "esports",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PC"],
+      "tags": ["esports", "counter-strike", "faze"],
+      "dataFato": "2026-12-21",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "Dust2 Brasil",
+        "url": "https://www.dust2.com.br/noticias/81255/faze-anuncia-novo-time-academy",
+        "dominio": "dust2.com.br"
+      },
+      "fontesSecundarias": [],
+      "nota": 3.8,
+      "justificativa": "Movimentação de base, de interesse restrito.",
+      "pesquisador": "radar-esports"
+    },
+    {
+      "slug": "cast-n-chill-e-lancado-no-xbox-series",
+      "titulo": "Cast n Chill é lançado no Xbox Series X|S",
+      "resumo": "O jogo de pesca relaxante chegou ao Xbox em 21 de dezembro. O preço introdutório é de US$ 11,99 e sobe em 5 de janeiro.",
+      "tipo": "lancamento",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["Xbox Series"],
+      "tags": ["indie", "lancamento"],
+      "dataFato": "2026-12-21",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "Pure Xbox",
+        "url": "https://www.purexbox.com/news/2026/12/two-new-xbox-games-are-out-today-including-one-with-hugely-positive-reviews-december-21",
+        "dominio": "purexbox.com"
+      },
+      "fontesSecundarias": [],
+      "nota": 3.0,
+      "justificativa": "Lançamento pequeno.",
+      "pesquisador": "radar-lancamentos-internacionais"
+    }
+  ],
+  "descartados": [
+    {
+      "titulo": "HEROIC vence a B8 e é campeã da DraculaN Season 8",
+      "motivo": "Torneio menor e sem confirmação de que a final ocorreu dentro da janela (matéria publicada às 05:59 de 21/12)."
+    }
+  ]
+}
