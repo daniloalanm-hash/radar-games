@@ -1,0 +1,497 @@
+{
+  "categoria": "games",
+  "data": "2026-12-22",
+  "geradoEm": "2026-12-22T21:00:00-03:00",
+  "janela": {
+    "inicio": "2026-12-21T21:00:00-03:00",
+    "fim": "2026-12-22T21:00:00-03:00"
+  },
+  "observacao": null,
+  "itens": [
+    {
+      "posicao": 1,
+      "slug": "primeiro-trailer-do-filme-live-action-de-the-legend-of-zelda",
+      "titulo": "Nintendo mostra o primeiro trailer do filme live-action de The Legend of Zelda",
+      "resumo": "A Nintendo exibiu em um Direct o primeiro trailer do filme de The Legend of Zelda, que estreia nos cinemas em 30 de abril de 2027, com datas diferentes em alguns países. O elenco inclui Benjamin Evan Ainsworth (Link), Bo Bragason (Zelda), Uli Latukefu (Ganondorf) e Sam Neill (Rei Rhoam).",
+      "tipo": "noticia",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": [],
+      "tags": ["nintendo", "zelda", "filme", "trailer"],
+      "dataFato": "2026-12-22",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/the-legend-of-zelda-live-action-movie-debut-trailer",
+        "dominio": "gematsu.com"
+      },
+      "fontesSecundarias": [
+        {
+          "nome": "Video Games Chronicle",
+          "url": "https://www.videogameschronicle.com/news/nintendo-reveals-the-first-trailer-from-the-legend-of-zelda-movie/",
+          "dominio": "videogameschronicle.com"
+        },
+        {
+          "nome": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/the-legend-of-zelda-movie-first-trailer-is-here",
+          "dominio": "nintendolife.com"
+        }
+      ],
+      "nota": 9.3,
+      "justificativa": "Maior anúncio do dia, de uma das franquias mais populares dos games.",
+      "pesquisador": "radar-empresas-internacionais"
+    },
+    {
+      "posicao": 2,
+      "slug": "pane-deixa-a-xbox-network-instavel-por-varias-horas",
+      "titulo": "Pane deixa a Xbox Network instável por várias horas",
+      "resumo": "Em 22 de dezembro, muitos jogadores não conseguiram entrar na conta nem jogar online no Xbox. O CTO do Xbox, Scott Van Vliet, atribuiu o problema a servidores em nuvem que perderam a sincronia entre si e afirmou que os serviços foram totalmente restabelecidos.",
+      "tipo": "noticia",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["Xbox Series", "Xbox One", "PC", "Mobile"],
+      "tags": ["xbox", "microsoft", "servidores", "online"],
+      "dataFato": "2026-12-22",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "Pure Xbox",
+        "url": "https://www.purexbox.com/news/2026/12/xbox-cto-explains-what-caused-the-december-22nd-server-outage",
+        "dominio": "purexbox.com"
+      },
+      "fontesSecundarias": [
+        {
+          "nome": "Rolling Out",
+          "url": "https://rollingout.com/2026/12/22/xbox-live-outage-sign-in-december-22/",
+          "dominio": "rollingout.com"
+        },
+        {
+          "nome": "Men's Journal",
+          "url": "https://www.mensjournal.com/news/xbox-live-down-outage-sign-in-dec-22",
+          "dominio": "mensjournal.com"
+        }
+      ],
+      "nota": 9.0,
+      "justificativa": "Impacto direto em um grande número de jogadores às vésperas do Natal, com explicação oficial.",
+      "pesquisador": "radar-empresas-internacionais"
+    },
+    {
+      "posicao": 3,
+      "slug": "remake-de-kotor-nao-estara-no-game-pass-no-lancamento",
+      "titulo": "Remake de Star Wars: KOTOR não estará no Game Pass no lançamento, diz CEO da Saber",
+      "resumo": "O CEO da Saber, Matt Karch, afirmou que o remake certamente não será um título do Game Pass no primeiro dia, embora uma versão do trailer publicada pela Xbox antes do The Game Awards 2026 indicasse o contrário. O jogo está confirmado para PS5, Xbox Series X|S, Switch 2 e PC.",
+      "tipo": "noticia",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PS5", "Xbox Series", "Switch 2", "PC"],
+      "tags": ["saber", "kotor", "game-pass", "star-wars"],
+      "dataFato": "2026-12-22",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "Kotaku",
+        "url": "https://kotaku.com/kotor-wont-be-on-game-pass-day-one-2001012366",
+        "dominio": "kotaku.com"
+      },
+      "fontesSecundarias": [
+        {
+          "nome": "Insider Gaming",
+          "url": "https://insider-gaming.com/knights-of-the-old-republic-not-getting-xbox-game-pass-day-one-yet/",
+          "dominio": "insider-gaming.com"
+        }
+      ],
+      "nota": 7.9,
+      "justificativa": "Esclarece uma dúvida sobre um remake muito aguardado e afeta a decisão de compra.",
+      "pesquisador": "radar-lancamentos-internacionais"
+    },
+    {
+      "posicao": 4,
+      "slug": "furia-foi-o-segundo-time-de-esports-mais-assistido-de-2026",
+      "titulo": "FURIA foi o segundo time de esports mais assistido do mundo em 2026",
+      "resumo": "Segundo a Esports Charts, a FURIA somou mais de 110,6 milhões de horas assistidas em 2026, atrás apenas da T1, com 147 milhões. A equipe brasileira estava fora do top 10 em 2025 e disputou 95 partidas no ano, o maior número entre as dez primeiras.",
+      "tipo": "esports",
+      "escopo": "nacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PC"],
+      "tags": ["furia", "cs2", "audiencia", "esports-charts"],
+      "dataFato": "2026-12-22",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "Dust2 Brasil",
+        "url": "https://www.dust2.com.br/noticias/81286/furia-foi-o-segundo-time-mais-assistido-de-2026",
+        "dominio": "dust2.com.br"
+      },
+      "fontesSecundarias": [],
+      "nota": 7.7,
+      "justificativa": "Marco de audiência para o esport brasileiro, com números concretos.",
+      "pesquisador": "radar-esports"
+    },
+    {
+      "posicao": 5,
+      "slug": "steam-barra-eventos-substitutos-do-next-fest",
+      "titulo": "Steam barra substitutos do Next Fest e endurece regras para eventos de terceiros",
+      "resumo": "Depois de cancelar o Steam Next Fest de fevereiro de 2027, a Valve informou que não aprovará eventos de demos de terceiros criados para substituí-lo, por risco de sobrecarga na fila de análise. A empresa também passará a exigir temas mais específicos nos eventos de terceiros.",
+      "tipo": "noticia",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PC"],
+      "tags": ["valve", "steam", "next-fest", "indie"],
+      "dataFato": "2026-12-22",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "Game Developer",
+        "url": "https://www.gamedeveloper.com/business/steam-tightens-rules-around-third-party-events-and-eliminates-next-fest-replacements",
+        "dominio": "gamedeveloper.com"
+      },
+      "fontesSecundarias": [],
+      "nota": 7.5,
+      "justificativa": "Afeta diretamente a divulgação de estúdios independentes na maior loja de PC.",
+      "pesquisador": "radar-empresas-internacionais"
+    },
+    {
+      "posicao": 6,
+      "slug": "huasopeek-deixa-a-9z-rumo-a-legacy",
+      "titulo": "HUASOPEEK deixa a 9z, com destino apontado para a brasileira Legacy",
+      "resumo": "A 9z anunciou a saída do chileno Matias \"HUASOPEEK\" Hernandez e de Allan \"history\" Lawrenz do elenco de CS2. Segundo Dust2 Brasil e HLTV, HUASOPEEK defenderá a Legacy em 2027, ainda sem anúncio oficial da equipe. A imprensa também aponta que a 9z acertou com dav1deuS e ivz para o novo elenco.",
+      "tipo": "esports",
+      "escopo": "nacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PC"],
+      "tags": ["9z", "legacy", "cs2", "transferencia"],
+      "dataFato": "2026-12-21",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "Dust2 Brasil",
+        "url": "https://www.dust2.com.br/noticias/81269/rumo-a-legacy-huasopeek-deixa-9z-os-levarei-no-coracao",
+        "dominio": "dust2.com.br"
+      },
+      "fontesSecundarias": [
+        {
+          "nome": "HLTV",
+          "url": "https://www.hltv.org/news/46296/9z-part-ways-with-huasopeek-history",
+          "dominio": "hltv.org"
+        },
+        {
+          "nome": "Dust2 Brasil",
+          "url": "https://www.dust2.com.br/noticias/81270/9z-fecha-escalacao-com-ivz",
+          "dominio": "dust2.com.br"
+        },
+        {
+          "nome": "HLTV",
+          "url": "https://www.hltv.org/news/46299/media-9z-to-complete-roster-with-ivz",
+          "dominio": "hltv.org"
+        }
+      ],
+      "nota": 7.3,
+      "justificativa": "Transferência de peso envolvendo um time brasileiro, reunida com a reformulação do elenco da 9z.",
+      "pesquisador": "radar-esports"
+    },
+    {
+      "posicao": 7,
+      "slug": "videos-de-prototipo-do-mass-effect-cancelado-aparecem-na-internet",
+      "titulo": "Vídeos de protótipo do Mass Effect cancelado aparecem na internet",
+      "resumo": "Segundo o VGC, o ex-animador sênior da BioWare Charles Icay publicou clipes de protótipo de uma granada biótica que permitia teletransporte e dano em área. Ele removeu os vídeos depois, mas fãs os republicaram.",
+      "tipo": "vazamento",
+      "escopo": "internacional",
+      "confiabilidade": "rumor",
+      "plataformas": [],
+      "tags": ["bioware", "mass-effect", "vazamento"],
+      "dataFato": "2026-12-22",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "Video Games Chronicle",
+        "url": "https://www.videogameschronicle.com/news/mass-effect-5-footage-appears-online-showing-planned-features/",
+        "dominio": "videogameschronicle.com"
+      },
+      "fontesSecundarias": [],
+      "nota": 7.0,
+      "justificativa": "Material de gameplay de grande franquia; recebe penalidade por ser vazamento.",
+      "pesquisador": "radar-lancamentos-internacionais"
+    },
+    {
+      "posicao": 8,
+      "slug": "staehr-deixa-a-astralis",
+      "titulo": "Staehr deixa a Astralis, último dinamarquês do elenco de CS2",
+      "resumo": "A Astralis anunciou a saída de Victor \"Staehr\" Staehr, que estava na organização desde junho de 2023. Ele ainda jogará a PGL Bucharest, a partir de 17 de janeiro, e diz já ter escolhido seu time para 2027. A saída ocorre após as de jabbi e HooXi.",
+      "tipo": "esports",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PC"],
+      "tags": ["astralis", "cs2", "transferencia"],
+      "dataFato": "2026-12-22",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "HLTV",
+        "url": "https://www.hltv.org/news/46298/staehr-departs-astralis",
+        "dominio": "hltv.org"
+      },
+      "fontesSecundarias": [],
+      "nota": 6.8,
+      "justificativa": "Reformulação profunda em uma organização tradicional do CS.",
+      "pesquisador": "radar-esports"
+    },
+    {
+      "posicao": 9,
+      "slug": "nc-vai-encerrar-os-servidores-de-aion-na-america-do-norte",
+      "titulo": "NC vai encerrar os servidores de Aion na América do Norte",
+      "resumo": "A NC anunciou que os servidores norte-americanos do MMORPG, lançado na região em 2009, fecham em 19 de janeiro de 2027. Compras com dinheiro real feitas entre 20 de outubro e 21 de dezembro de 2026 serão reembolsadas automaticamente, com conclusão prevista até 4 de janeiro.",
+      "tipo": "noticia",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PC"],
+      "tags": ["nc", "aion", "mmorpg", "encerramento"],
+      "dataFato": "2026-12-22",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "NC (aviso oficial)",
+        "url": "https://aiononline.plaync.com/en-us/board/livenotice/view?articleId=6b1b007f42302c745b20d449",
+        "dominio": "aiononline.plaync.com"
+      },
+      "fontesSecundarias": [
+        {
+          "nome": "FullCleared",
+          "url": "https://fullcleared.com/news/aion-is-shutting-down-in-north-america-after-17-years/",
+          "dominio": "fullcleared.com"
+        },
+        {
+          "nome": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/mmo/long-running-mmorpg-aion-is-shutting-down-in-north-america-next-year/",
+          "dominio": "pcgamer.com"
+        }
+      ],
+      "nota": 6.4,
+      "justificativa": "Fim de um MMO tradicional, com alcance restrito à região.",
+      "pesquisador": "radar-empresas-internacionais"
+    },
+    {
+      "posicao": 10,
+      "slug": "resident-evil-requiem-para-pc-cai-a-r-126-na-nuuvem",
+      "titulo": "Resident Evil Requiem para PC cai a R$ 126,56 na Nuuvem com cupom",
+      "resumo": "Segundo o Canaltech, Resident Evil Requiem para PC está por R$ 126,56 na Nuuvem com cupom, ante o preço normal de R$ 299, o menor valor histórico segundo o site. A oferta é por tempo limitado, sem data de término informada.",
+      "tipo": "noticia",
+      "escopo": "nacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PC"],
+      "tags": ["resident-evil", "capcom", "nuuvem", "promocao"],
+      "dataFato": "2026-12-22",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "Canaltech",
+        "url": "https://canaltech.com.br/games/menor-preco-historico-resident-evil-requiem-para-pc-cai-por-pechincha-na-nuuvem/",
+        "dominio": "canaltech.com.br"
+      },
+      "fontesSecundarias": [],
+      "nota": 6.2,
+      "justificativa": "Promoção relevante de um grande título em loja brasileira, de interesse prático para o público.",
+      "pesquisador": "radar-lancamentos-nacionais"
+    }
+  ],
+  "tambemNoRadar": [
+    {
+      "slug": "n1ssim-tem-acerto-para-voltar-a-pain-em-2027",
+      "titulo": "n1ssim tem acerto para voltar à paiN em 2027",
+      "resumo": "Segundo o Dust2 Brasil, Vinicius \"n1ssim\" Pereira já tem acordo para voltar à paiN após o fim do contrato com a Legacy. Ele defendeu a equipe entre 2023 e 2024, e ainda não se sabe quem deixará o time titular.",
+      "tipo": "rumor",
+      "escopo": "nacional",
+      "confiabilidade": "rumor",
+      "plataformas": ["PC"],
+      "tags": ["pain", "legacy", "cs2", "transferencia"],
+      "dataFato": "2026-12-22",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "Dust2 Brasil",
+        "url": "https://www.dust2.com.br/noticias/81280/n1ssim-volta-a-pain",
+        "dominio": "dust2.com.br"
+      },
+      "fontesSecundarias": [
+        {
+          "nome": "HLTV",
+          "url": "https://www.hltv.org/news/46301/media-n1ssim-set-for-pain-return",
+          "dominio": "hltv.org"
+        }
+      ],
+      "nota": 6.1,
+      "justificativa": "Movimentação relevante, mas sem anúncio oficial.",
+      "pesquisador": "radar-esports"
+    },
+    {
+      "slug": "sony-life-negocia-a-venda-do-predio-sede-da-sony-em-toquio",
+      "titulo": "Sony Life negocia a venda do prédio-sede da Sony em Tóquio",
+      "resumo": "A Sony Life, dona do edifício Sony City, escolheu um comprador para negociação exclusiva e estima ganho de cerca de 270 bilhões de ienes; o preço não foi divulgado. A conclusão é prevista para março de 2027, e a Sony continuará usando o prédio.",
+      "tipo": "noticia",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": [],
+      "tags": ["sony", "negocios"],
+      "dataFato": "2026-12-22",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "Generation Amiga",
+        "url": "https://www.generationamiga.com/2026/12/22/sony-life-prepares-to-sell-the-headquarters-that-has-been-sonys-home-since-2007/",
+        "dominio": "generationamiga.com"
+      },
+      "fontesSecundarias": [
+        {
+          "nome": "Push Square",
+          "url": "https://www.pushsquare.com/news/2026/12/sony-to-sell-iconic-sony-city-building-in-tokyo",
+          "dominio": "pushsquare.com"
+        }
+      ],
+      "nota": 5.8,
+      "justificativa": "Movimento financeiro com impacto apenas indireto em games.",
+      "pesquisador": "radar-empresas-internacionais"
+    },
+    {
+      "slug": "divinity-original-sin-2-ganha-multiplayer-entre-geracoes",
+      "titulo": "Divinity: Original Sin 2 ganha multiplayer entre gerações em atualização surpresa",
+      "resumo": "A Larian lançou uma atualização que permite jogar em grupo entre PS4 e PS5 e entre Switch e Switch 2. O upgrade para Switch 2 é gratuito para quem já tem a versão de Switch.",
+      "tipo": "noticia",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PS4", "PS5", "Switch", "Switch 2"],
+      "tags": ["larian", "divinity", "atualizacao"],
+      "dataFato": "2026-12-22",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "Nintendo Life",
+        "url": "https://www.nintendolife.com/news/2026/12/divinity-original-sin-2-adds-cross-gen-multiplayer-in-surprise-game-update",
+        "dominio": "nintendolife.com"
+      },
+      "fontesSecundarias": [],
+      "nota": 5.6,
+      "justificativa": "Melhoria útil, mas de alcance restrito.",
+      "pesquisador": "radar-lancamentos-internacionais"
+    },
+    {
+      "slug": "wildcard-diz-ter-gasto-quase-us-130-mil-em-viagens-para-lans",
+      "titulo": "Wildcard diz ter gasto quase US$ 130 mil em viagens para LANs na temporada",
+      "resumo": "O CEO da Wildcard, John \"Griff\" Griffin, disse em podcast que a organização gastou quase US$ 130 mil em viagens para LANs que valem pontos no ranking da Valve. Ele sugeriu a volta dos RMRs como principal via de classificação para os Majors.",
+      "tipo": "esports",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PC"],
+      "tags": ["wildcard", "cs2", "valve"],
+      "dataFato": "2026-12-22",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "Dust2 Brasil",
+        "url": "https://www.dust2.com.br/noticias/81266/wildcard-gastou-r-735-mil-com-viagens-para-campeonatos-em-2026",
+        "dominio": "dust2.com.br"
+      },
+      "fontesSecundarias": [],
+      "nota": 5.5,
+      "justificativa": "Debate relevante sobre o circuito, porém de nicho.",
+      "pesquisador": "radar-esports"
+    },
+    {
+      "slug": "ps-plus-extra-e-premium-recebem-lego-party-e-marvel-cosmic-invasion",
+      "titulo": "LEGO Party!, Marvel Cosmic Invasion e Tales of the Shire entram no PS Plus em alguns países",
+      "resumo": "Os três jogos estavam programados para entrar no catálogo do PS Plus em 22 de dezembro nos EUA, Reino Unido e Japão. Segundo o Gematsu, no restante do mundo a data foi 15 de dezembro.",
+      "tipo": "lancamento",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PS5", "PS4"],
+      "tags": ["playstation", "ps-plus", "catalogo"],
+      "dataFato": "2026-12-22",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "Gematsu",
+        "url": "https://gematsu.com/2026/12/playstation-plus-game-catalog-and-classics-catalog-lineup-for-december-2026-announced",
+        "dominio": "gematsu.com"
+      },
+      "fontesSecundarias": [
+        {
+          "nome": "Screen Rant",
+          "url": "https://screenrant.com/playstation-plus-free-game-lego-party-december-22",
+          "dominio": "screenrant.com"
+        }
+      ],
+      "nota": 4.8,
+      "justificativa": "Anunciado em 9 de dezembro e já disponível no Brasil desde o dia 15.",
+      "pesquisador": "radar-lancamentos-internacionais"
+    },
+    {
+      "slug": "browserfoot-ganha-partidas-em-16-bits-no-update-de-natal",
+      "titulo": "BrowserFoot, manager de futebol brasileiro, ganha partidas em 16 bits",
+      "resumo": "O jogo gratuito de navegador recebeu uma atualização de Natal com partidas em pixel art, sistema de lesões, Centro de Treinamento e Copinha Sub-18. O título é desenvolvido por Eric Arraché, fundador e editor-chefe do Critical Hits.",
+      "tipo": "lancamento",
+      "escopo": "nacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PC", "Mobile"],
+      "tags": ["browserfoot", "indie", "futebol", "atualizacao"],
+      "dataFato": "2026-12-22",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "Critical Hits",
+        "url": "https://criticalhits.com.br/games/browserfoot-ganha-partidas-em-16-bits-no-update-de-natal/",
+        "dominio": "criticalhits.com.br"
+      },
+      "fontesSecundarias": [],
+      "nota": 4.0,
+      "justificativa": "Alcance restrito e única cobertura no veículo do próprio desenvolvedor.",
+      "pesquisador": "radar-lancamentos-nacionais"
+    },
+    {
+      "slug": "99vidas-completa-10-anos-com-promocao-na-steam",
+      "titulo": "99Vidas completa 10 anos e está em promoção na Steam",
+      "resumo": "O beat 'em up brasileiro da QUByte Interactive completou 10 anos do lançamento para PC em 22 de dezembro. A versão da Steam custa R$ 14,99 até 4 de janeiro de 2027.",
+      "tipo": "noticia",
+      "escopo": "nacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PC"],
+      "tags": ["99vidas", "qubyte", "promocao"],
+      "dataFato": "2026-12-22",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "Critical Hits",
+        "url": "https://criticalhits.com.br/games/99vidas-completa-10-anos-e-segue-disponivel-na-steam/",
+        "dominio": "criticalhits.com.br"
+      },
+      "fontesSecundarias": [],
+      "nota": 3.5,
+      "justificativa": "Efeméride com pouco valor noticioso.",
+      "pesquisador": "radar-lancamentos-nacionais"
+    },
+    {
+      "slug": "fatec-sao-caetano-abre-inscricoes-para-a-global-game-jam-2027",
+      "titulo": "Fatec São Caetano do Sul abre inscrições para a Global Game Jam 2027",
+      "resumo": "A Fatec São Caetano do Sul abriu inscrições gratuitas para sua sede da Global Game Jam 2027, de 29 a 31 de janeiro. O evento terá formato híbrido e é aberto a maiores de 18 anos.",
+      "tipo": "noticia",
+      "escopo": "nacional",
+      "confiabilidade": "confirmado",
+      "plataformas": [],
+      "tags": ["global-game-jam", "desenvolvimento", "evento"],
+      "dataFato": "2026-12-22",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "Drops de Jogos",
+        "url": "https://dropsdejogos.uai.com.br/noticias/indie/fatec-abre-inscricoes-da-global-game-jam-2027/",
+        "dominio": "dropsdejogos.uai.com.br"
+      },
+      "fontesSecundarias": [],
+      "nota": 3.0,
+      "justificativa": "Alcance local.",
+      "pesquisador": "radar-empresas-nacionais"
+    }
+  ],
+  "descartados": [
+    {
+      "titulo": "Arlequim e Nuuvem anunciam parceria para vender PC gamer virtual",
+      "motivo": "Fora da janela: release publicado em 21/12 às 09h02 (Brasília), antes do início, com dateline de 17/12."
+    },
+    {
+      "titulo": "9z acerta com ivz para fechar o elenco de 2027",
+      "motivo": "Duplicata de história: incorporado ao item da saída de HUASOPEEK e da reformulação da 9z."
+    },
+    {
+      "titulo": "Primeiro trailer do filme de Zelda (radar-lancamentos-internacionais)",
+      "motivo": "Duplicata: unificado com o item 1."
+    },
+    {
+      "titulo": "Queda da Xbox Live (radar-lancamentos-internacionais)",
+      "motivo": "Duplicata: unificado com o item 2."
+    },
+    {
+      "titulo": "Imagens do Mass Effect cancelado vazam (radar-empresas-internacionais)",
+      "motivo": "Duplicata: unificado com o item 7."
+    }
+  ]
+}
