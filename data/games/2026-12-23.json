@@ -1,0 +1,501 @@
+{
+  "categoria": "games",
+  "data": "2026-12-23",
+  "geradoEm": "2026-12-23T21:00:00-03:00",
+  "janela": {
+    "inicio": "2026-12-22T21:00:00-03:00",
+    "fim": "2026-12-23T21:00:00-03:00"
+  },
+  "observacao": null,
+  "itens": [
+    {
+      "posicao": 1,
+      "slug": "team-cherry-anuncia-steelslayer-expansao-gratuita-de-silksong",
+      "titulo": "Team Cherry anuncia Steelslayer, expansão gratuita de Hollow Knight: Silksong",
+      "resumo": "A expansão gratuita Steelslayer trará novos chefes, ferramentas e músicas a Hollow Knight: Silksong em 2027. No mesmo dia, o jogo recebeu o patch 1.1.33502, voltado a correções, em sua maioria ligadas à expansão Sea of Sorrow.",
+      "tipo": "lancamento",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PS5", "PS4", "Xbox Series", "Xbox One", "Switch 2", "Switch", "PC"],
+      "tags": ["team-cherry", "hollow-knight", "expansao", "indie"],
+      "dataFato": "2026-12-23",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/hollow-knight-silksong-free-expansion-steelslayer-announced",
+        "dominio": "gematsu.com"
+      },
+      "fontesSecundarias": [
+        {
+          "nome": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/hollow-knight-silksongs-latest-update-is-now-live-here-are-the-full-patch-notes",
+          "dominio": "nintendolife.com"
+        }
+      ],
+      "nota": 9.0,
+      "justificativa": "Anúncio do dia, gratuito e ligado a um jogo de enorme apelo.",
+      "pesquisador": "radar-lancamentos-internacionais"
+    },
+    {
+      "posicao": 2,
+      "slug": "sony-envia-alerta-de-seguranca-apos-relatos-de-contas-playstation-invadidas",
+      "titulo": "Sony envia alerta de segurança após relatos de contas PlayStation invadidas",
+      "resumo": "A Sony enviou aos usuários, por e-mail e pelo PlayStation App, um aviso que recomenda ativar passkey e ter cuidado com phishing e QR codes suspeitos. O alerta vem após relatos de contas roubadas mesmo com passkey, supostamente por engenharia social contra o suporte, como no caso do youtuber SpawnPoiint. O comunicado não trata desses casos, e as alegações de vazamento por funcionários do atendimento não foram comprovadas.",
+      "tipo": "noticia",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PS5", "PS4"],
+      "tags": ["sony", "playstation", "seguranca", "contas"],
+      "dataFato": "2026-12-22",
+      "janelaEstendida": true,
+      "fonte": {
+        "nome": "Notebookcheck",
+        "url": "https://www.notebookcheck.net/PlayStation-warns-about-PSN-account-hacks-but-ignores-customer-support-leak-allegiations.1487336.0.html",
+        "dominio": "notebookcheck.net"
+      },
+      "fontesSecundarias": [
+        {
+          "nome": "Push Square",
+          "url": "https://www.pushsquare.com/news/2026/12/sony-sends-security-tips-to-all-ps5-players-amid-ongoing-social-engineering-scandal",
+          "dominio": "pushsquare.com"
+        },
+        {
+          "nome": "CyberPress",
+          "url": "https://cyberpress.org/sony-warns-of-playstation-account-takeovers/",
+          "dominio": "cyberpress.org"
+        }
+      ],
+      "nota": 8.7,
+      "justificativa": "Afeta diretamente a segurança da base PlayStation, inclusive no Brasil.",
+      "pesquisador": "radar-empresas-internacionais"
+    },
+    {
+      "posicao": 3,
+      "slug": "capcom-abre-pre-venda-da-dlc-echoes-of-spencer-de-resident-evil-requiem",
+      "titulo": "Capcom abre pré-venda de Echoes of Spencer, DLC de Resident Evil Requiem",
+      "resumo": "A expansão de história custa US$ 9,99 e chega em 19 de março de 2027. O Anniversary Kit (US$ 29,99) inclui um traje de Grace inspirado no Babymetal e um traje de Dante para Leon, e a Anniversary Edition, com o jogo base, sai por US$ 69,99. A pré-venda no Switch 2 ainda será aberta.",
+      "tipo": "lancamento",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PS5", "Switch 2"],
+      "tags": ["capcom", "resident-evil", "dlc", "pre-venda"],
+      "dataFato": "2026-12-23",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "Push Square",
+        "url": "https://www.pushsquare.com/news/2026/12/resident-evil-requiems-grace-becomes-the-fourth-member-of-babymetal-in-ps5-dlc",
+        "dominio": "pushsquare.com"
+      },
+      "fontesSecundarias": [
+        {
+          "nome": "Gaming Route",
+          "url": "https://gamingroute.com/gaming-news-today-december-23-2026/",
+          "dominio": "gamingroute.com"
+        }
+      ],
+      "nota": 8.3,
+      "justificativa": "Franquia de grande peso, com data e preços definidos.",
+      "pesquisador": "radar-lancamentos-internacionais"
+    },
+    {
+      "posicao": 4,
+      "slug": "platinumgames-confirma-que-project-gg-esta-em-espera",
+      "titulo": "PlatinumGames confirma que o Project G.G. está em espera",
+      "resumo": "Em entrevista no blog oficial, a PlatinumGames informou que o Project G.G., anunciado em 2020 sob o comando de Hideki Kamiya, foi suspenso porque sua base se mostrou frágil diante dos desafios de desenvolvimento. O estúdio priorizou outro projeto e não descarta retomá-lo. O CEO Atsushi Inaba atribuiu as saídas dos últimos anos a divergências sobre os rumos da empresa.",
+      "tipo": "noticia",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": [],
+      "tags": ["platinumgames", "project-gg", "estudio"],
+      "dataFato": "2026-12-23",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "PlatinumGames",
+        "url": "https://www.platinumgames.com/official-blog/article/14112",
+        "dominio": "platinumgames.com"
+      },
+      "fontesSecundarias": [
+        {
+          "nome": "Video Games Chronicle",
+          "url": "https://www.videogameschronicle.com/news/platinum-boss-has-no-regrets-over-major-departures-confirms-project-gg-on-hold/",
+          "dominio": "videogameschronicle.com"
+        }
+      ],
+      "nota": 8.0,
+      "justificativa": "Fonte primária sobre um projeto conhecido e a situação de um estúdio relevante.",
+      "pesquisador": "radar-empresas-internacionais"
+    },
+    {
+      "posicao": 5,
+      "slug": "brotato-suspende-steam-workshop-por-causa-de-mods-maliciosos",
+      "titulo": "Brotato suspende a Steam Workshop por causa de mods maliciosos",
+      "resumo": "Os desenvolvedores de Brotato suspenderam temporariamente os novos mods na Steam Workshop após o aumento de envios maliciosos, que o estúdio associa ao uso de IA. Quando o recurso voltar, os mods precisarão de aprovação antes de ficarem disponíveis ao público.",
+      "tipo": "noticia",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PC"],
+      "tags": ["brotato", "steam", "mods", "seguranca", "ia"],
+      "dataFato": "2026-12-23",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "PC Gamer",
+        "url": "https://www.pcgamer.com/software/ai/brotato-suspends-steam-workshop-support-because-of-malicious-mods-being-made-with-ai-we-feared-for-the-safety-of-brotato-modded-players/",
+        "dominio": "pcgamer.com"
+      },
+      "fontesSecundarias": [
+        {
+          "nome": "Gaming Route",
+          "url": "https://gamingroute.com/gaming-news-today-december-23-2026/",
+          "dominio": "gamingroute.com"
+        }
+      ],
+      "nota": 7.3,
+      "justificativa": "Alerta de segurança para jogadores de PC, com tema atual.",
+      "pesquisador": "radar-empresas-internacionais"
+    },
+    {
+      "posicao": 6,
+      "slug": "nip-e-omg-suspendem-participacao-na-lpl-2027",
+      "titulo": "NIP e OMG suspendem participação na LPL 2027",
+      "resumo": "OMG e Ninjas in Pyjamas anunciaram no Weibo a suspensão de sua participação na liga chinesa de League of Legends, e a NIP confirmou que ficará fora da temporada 2027 com aprovação da liga. A OMG informou ter solicitado a suspensão, sem dar prazo. A liga ainda não confirmou quais equipes ocuparão as vagas.",
+      "tipo": "esports",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PC"],
+      "tags": ["league-of-legends", "lpl", "nip", "omg", "esports"],
+      "dataFato": "2026-12-23",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "The Esports Advocate",
+        "url": "https://esportsadvocate.net/2026/12/omg-nip-group-suspend-lpl-2027/",
+        "dominio": "esportsadvocate.net"
+      },
+      "fontesSecundarias": [
+        {
+          "nome": "The Loadout",
+          "url": "https://theloadout.com/ninjas-in-pyjamas-omg-leave-lpl-2027",
+          "dominio": "theloadout.com"
+        },
+        {
+          "nome": "Esports.net",
+          "url": "https://www.esports.net/news/gaming/nip-and-omg-exit-2027-lpl-as-nip-writes-down-its-league-rights-by-41-3-million/",
+          "dominio": "esports.net"
+        }
+      ],
+      "nota": 7.2,
+      "justificativa": "Saída de duas organizações de uma das principais ligas do mundo; principal notícia de esports do dia.",
+      "pesquisador": "radar-esports"
+    },
+    {
+      "posicao": 7,
+      "slug": "level-5-adia-inazuma-eleven-re-sem-nova-data",
+      "titulo": "Level-5 adia Inazuma Eleven RE sem nova data",
+      "resumo": "A Level-5 adiou o remake Inazuma Eleven RE, antes previsto para 2026, sem definir nova janela de lançamento. A empresa diz estar revisando vários aspectos do jogo, incluindo possíveis mudanças de design e recursos.",
+      "tipo": "noticia",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PS5", "Switch 2", "Switch", "PC"],
+      "tags": ["level-5", "inazuma-eleven", "adiamento"],
+      "dataFato": "2026-12-23",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/inazuma-eleven-re-delayed-to-unannounced-date",
+        "dominio": "gematsu.com"
+      },
+      "fontesSecundarias": [
+        {
+          "nome": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/level-5s-inazuma-eleven-remake-has-been-delayed",
+          "dominio": "nintendolife.com"
+        }
+      ],
+      "nota": 6.7,
+      "justificativa": "Adiamento oficial de uma série com público fiel.",
+      "pesquisador": "radar-empresas-internacionais"
+    },
+    {
+      "posicao": 8,
+      "slug": "nuntius-games-anuncia-babel-metroidvania-da-cosmos-estudios",
+      "titulo": "Nuntius Games anuncia Babel, metroidvania brasileiro da Cosmos Estúdios",
+      "resumo": "Anunciado no Coelho Awards 2026, Babel é o projeto de estreia da Cosmos Estúdios, feito principalmente pelo desenvolvedor Dairan Caetano e inspirado em histórias bíblicas. O jogo terá publicação da Nuntius Games e ainda não tem data nem preço, mas a página na Steam já está no ar.",
+      "tipo": "noticia",
+      "escopo": "nacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PC", "PS5", "Xbox Series", "Switch"],
+      "tags": ["nuntius-games", "cosmos-estudios", "metroidvania", "indie-brasileiro"],
+      "dataFato": "2026-12-23",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "Critical Hits",
+        "url": "https://criticalhits.com.br/games/babel-chega-ao-catalogo-da-nuntius-games-para-pc-e-consoles/",
+        "dominio": "criticalhits.com.br"
+      },
+      "fontesSecundarias": [
+        {
+          "nome": "GameHall",
+          "url": "https://gamehall.com.br/babel-metroidvania-brasileiro-torre-biblica/",
+          "dominio": "gamehall.com.br"
+        },
+        {
+          "nome": "Steam",
+          "url": "https://store.steampowered.com/app/3880760/Babel/",
+          "dominio": "store.steampowered.com"
+        }
+      ],
+      "nota": 6.6,
+      "justificativa": "Melhor anúncio nacional do dia, com publisher e versões para PC e consoles.",
+      "pesquisador": "radar-empresas-nacionais"
+    },
+    {
+      "posicao": 9,
+      "slug": "brasil-direct-2027-define-cinco-jogos-finalistas",
+      "titulo": "Brasil Direct 2027 define cinco jogos brasileiros finalistas",
+      "resumo": "Os finalistas são Amazon Warrior (PA), Shadow Sacrament: The Roots of Evil (BA), Na Cabeça do Bicho (GO), [AFANTASIA] (RJ) e Sunny Trails (SC). A final presencial será na gamescom latam 2027, em São Paulo.",
+      "tipo": "noticia",
+      "escopo": "nacional",
+      "confiabilidade": "confirmado",
+      "plataformas": [],
+      "tags": ["brasil-direct", "gamescom-latam", "indie-brasileiro", "premiacao"],
+      "dataFato": "2026-12-21",
+      "janelaEstendida": true,
+      "fonte": {
+        "nome": "WarpZone",
+        "url": "https://warpzone.me/brasil-direct-2027-define-seus-5-finalistas-com-representatividade-de-todas-as-regioes/",
+        "dominio": "warpzone.me"
+      },
+      "fontesSecundarias": [],
+      "nota": 6.2,
+      "justificativa": "Relevante para o desenvolvimento nacional. A data segue a WarpZone (21/12, publicação em 23/12). O IndieBrasilis foi removido das fontes porque diz cinco finalistas, mas lista seis (inclui ROD HAND).",
+      "pesquisador": "radar-empresas-nacionais"
+    },
+    {
+      "posicao": 10,
+      "slug": "belcity-jogo-de-mundo-aberto-em-belem-previsto-para-2027",
+      "titulo": "BelCity, jogo de mundo aberto ambientado em Belém, é previsto para 2027",
+      "resumo": "Um estúdio de Belém desenvolve BelCity, jogo de exploração livre que recria pontos da capital paraense, como o Theatro da Paz e a Estação das Docas. A previsão de lançamento é entre fevereiro e março de 2027, e as plataformas não foram informadas.",
+      "tipo": "noticia",
+      "escopo": "nacional",
+      "confiabilidade": "confirmado",
+      "plataformas": [],
+      "tags": ["belcity", "belem", "mundo-aberto", "indie-brasileiro"],
+      "dataFato": "2026-12-23",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "IndieBrasilis",
+        "url": "https://indiebrasilis.com.br/?p=4131",
+        "dominio": "indiebrasilis.com.br"
+      },
+      "fontesSecundarias": [],
+      "nota": 5.0,
+      "justificativa": "Entra pela cota Brasil, com apelo regional; fonte única e poucos dados sobre o projeto.",
+      "pesquisador": "radar-empresas-nacionais"
+    }
+  ],
+  "tambemNoRadar": [
+    {
+      "slug": "scs-mira-2027-para-truck-simulator-no-ps5",
+      "titulo": "SCS mira 2027 para Euro e American Truck Simulator no PS5",
+      "resumo": "A SCS Software atribuiu o atraso das versões de console a obstáculos de desenvolvimento e mudanças na empresa. O estúdio aponta 2027 como meta, sem data, e afirma que o trabalho também trará melhorias ao PC.",
+      "tipo": "noticia",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PS5", "PC"],
+      "tags": ["scs-software", "truck-simulator", "port"],
+      "dataFato": "2026-12-23",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "Push Square",
+        "url": "https://www.pushsquare.com/news/2026/12/thank-you-for-your-admirable-patience-truck-simulator-devs-give-update-on-ps5-ports",
+        "dominio": "pushsquare.com"
+      },
+      "fontesSecundarias": [
+        {
+          "nome": "Gaming Route",
+          "url": "https://gamingroute.com/gaming-news-today-december-23-2026/",
+          "dominio": "gamingroute.com"
+        }
+      ],
+      "nota": 5.8,
+      "justificativa": "Série popular no Brasil, mas é uma atualização sem data.",
+      "pesquisador": "radar-empresas-internacionais"
+    },
+    {
+      "slug": "ceo-da-saber-diz-estar-aberto-a-fazer-um-mass-effect",
+      "titulo": "CEO da Saber diz estar aberto a fazer um jogo de Mass Effect",
+      "resumo": "Matthew Karch, CEO da Saber, disse que a empresa está aberta a desenvolver um Mass Effect e que a ideia já foi discutida internamente. Ele não confirmou se houve contato com a EA, dona da franquia.",
+      "tipo": "noticia",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": [],
+      "tags": ["saber", "mass-effect", "bioware"],
+      "dataFato": "2026-12-23",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "Video Games Chronicle",
+        "url": "https://www.videogameschronicle.com/news/star-wars-kotor-remake-publisher-saber-open-to-mass-effect-revival/",
+        "dominio": "videogameschronicle.com"
+      },
+      "fontesSecundarias": [],
+      "nota": 5.6,
+      "justificativa": "Declaração de interesse, sem acordo nem projeto.",
+      "pesquisador": "radar-empresas-internacionais"
+    },
+    {
+      "slug": "starladder-anuncia-starseries-21-na-china",
+      "titulo": "StarLadder anuncia StarSeries 21 na China com US$ 1,5 milhão em premiação",
+      "resumo": "O torneio de CS2 será disputado de 21 a 24 de outubro de 2027, com oito equipes, sendo sete convidadas pelo VRS e uma vinda de qualificatória. A premiação total de US$ 1,5 milhão será dividida entre jogadores e organizações.",
+      "tipo": "esports",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PC"],
+      "tags": ["cs2", "starladder", "torneio"],
+      "dataFato": "2026-12-23",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "HLTV",
+        "url": "https://www.hltv.org/news/46305/starladder-announce-starseries-21-in-china",
+        "dominio": "hltv.org"
+      },
+      "fontesSecundarias": [
+        {
+          "nome": "Dust2 Brasil",
+          "url": "https://www.dust2.com.br/noticias/81305/starladder-anuncia-starseries-na-china-em-2027",
+          "dominio": "dust2.com.br"
+        }
+      ],
+      "nota": 5.5,
+      "justificativa": "Evento de alto nível, mas distante no calendário.",
+      "pesquisador": "radar-esports"
+    },
+    {
+      "slug": "s1mple-nega-ter-tentado-deixar-a-bcgame",
+      "titulo": "s1mple nega ter tentado deixar a BC.Game no meio da temporada",
+      "resumo": "s1mple negou no X a afirmação de Joaquim Regadas, CEO da SAW, de que teria tentado sair da BC.Game para uma equipe que precisava de um AWPer. A declaração de Regadas foi feita no podcast À Prova de Bala.",
+      "tipo": "noticia",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PC"],
+      "tags": ["cs2", "s1mple", "bcgame"],
+      "dataFato": "2026-12-23",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "Dust2 Brasil",
+        "url": "https://www.dust2.com.br/noticias/81304/s1mple-rebate-rumores-sobre-saida-da-bcgame",
+        "dominio": "dust2.com.br"
+      },
+      "fontesSecundarias": [],
+      "nota": 4.8,
+      "justificativa": "Troca de declarações sem mudança de elenco.",
+      "pesquisador": "radar-esports"
+    },
+    {
+      "slug": "hltv-coloca-dem0n-em-20-no-top-20-de-2026",
+      "titulo": "HLTV coloca dem0n em 20º no Top 20 de jogadores de 2026",
+      "resumo": "O ucraniano Dmytro \"dem0n\" Myroshnychenko foi anunciado como o 20º melhor jogador de CS2 de 2026 pela HLTV, em sua primeira aparição no ranking. Entre os destaques estão EVPs e o título do PGL Bucharest com a FUT.",
+      "tipo": "esports",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PC"],
+      "tags": ["cs2", "hltv", "ranking"],
+      "dataFato": "2026-12-23",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "HLTV",
+        "url": "https://www.hltv.org/news/46300/top-20-players-of-2026-dem0n-20",
+        "dominio": "hltv.org"
+      },
+      "fontesSecundarias": [
+        {
+          "nome": "Dust2 Brasil",
+          "url": "https://www.dust2.com.br/noticias/81301/dem0n-e-20-melhor-jogador-do-mundo-em-2026",
+          "dominio": "dust2.com.br"
+        }
+      ],
+      "nota": 4.5,
+      "justificativa": "Abre o Top 20 anual, mas com pouco apelo para o público geral.",
+      "pesquisador": "radar-esports"
+    },
+    {
+      "slug": "warhounds-jogo-tatico-inspirado-em-xcom-chega-ao-xbox",
+      "titulo": "Warhounds, jogo tático inspirado em XCOM, chega ao Xbox",
+      "resumo": "O jogo de táticas por turnos estreou em 23 de dezembro no Xbox Series X|S por US$ 34,99, com suporte a Xbox Play Anywhere. A versão de PC já estava disponível desde antes, em 2026.",
+      "tipo": "lancamento",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["Xbox Series", "PC"],
+      "tags": ["warhounds", "tatico", "xbox"],
+      "dataFato": "2026-12-23",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "Pure Xbox",
+        "url": "https://www.purexbox.com/news/2026/12/five-xbox-games-are-releasing-today-including-the-xcom-inspired-warhounds-december-23",
+        "dominio": "purexbox.com"
+      },
+      "fontesSecundarias": [],
+      "nota": 4.3,
+      "justificativa": "Lançamento de nicho em console.",
+      "pesquisador": "radar-lancamentos-internacionais"
+    },
+    {
+      "slug": "school-days-remastered-sai-em-25-de-dezembro-com-portugues",
+      "titulo": "School Days Remastered sai em 25 de dezembro com texto em português",
+      "resumo": "A JAST lança em 25 de dezembro o remaster da visual novel adulta School Days, com português entre os idiomas. Segundo o Critical Hits, a tradução é em português do Brasil e quem tem o original recebe a atualização de graça.",
+      "tipo": "noticia",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PC"],
+      "tags": ["school-days", "jast", "localizacao"],
+      "dataFato": "2026-12-23",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "Critical Hits",
+        "url": "https://criticalhits.com.br/games/school-days-ganha-remaster-com-traducao-oficial-em-portugues/",
+        "dominio": "criticalhits.com.br"
+      },
+      "fontesSecundarias": [
+        {
+          "nome": "JAST",
+          "url": "https://jast.games/collection/school-days-remastered",
+          "dominio": "jast.games"
+        }
+      ],
+      "nota": 4.0,
+      "justificativa": "Público de nicho e conteúdo adulto.",
+      "pesquisador": "radar-lancamentos-nacionais"
+    },
+    {
+      "slug": "99vidas-da-qubyte-completa-10-anos",
+      "titulo": "99Vidas, beat 'em up brasileiro da QUByte, completa 10 anos",
+      "resumo": "O jogo, fruto de parceria entre a QUByte Interactive e o podcast 99Vidas, chega aos 10 anos. A versão para PC aparece na Steam por R$ 14,99, preço informado como válido até 4 de janeiro de 2027.",
+      "tipo": "noticia",
+      "escopo": "nacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PC"],
+      "tags": ["qubyte", "99vidas", "indie-brasileiro", "aniversario"],
+      "dataFato": "2026-12-22",
+      "janelaEstendida": true,
+      "fonte": {
+        "nome": "Critical Hits",
+        "url": "https://criticalhits.com.br/games/99vidas-completa-10-anos-e-segue-disponivel-na-steam/",
+        "dominio": "criticalhits.com.br"
+      },
+      "fontesSecundarias": [
+        {
+          "nome": "GameHall",
+          "url": "https://gamehall.com.br/99vidas-10-anos-jogo-podcast-qubyte/",
+          "dominio": "gamehall.com.br"
+        }
+      ],
+      "nota": 3.5,
+      "justificativa": "Efeméride sem novidade relevante; a cota Brasil já está atendida.",
+      "pesquisador": "radar-empresas-nacionais"
+    }
+  ],
+  "descartados": [
+    {
+      "titulo": "BOSSLEFT, do Maroze Studio, é lançado no Steam",
+      "motivo": "Lançamento confirmado na Steam, mas a origem brasileira do estúdio não pôde ser verificada e não foi encontrada repercussão na imprensa."
+    }
+  ]
+}
