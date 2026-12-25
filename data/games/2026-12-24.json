@@ -1,0 +1,443 @@
+{
+  "categoria": "games",
+  "data": "2026-12-24",
+  "geradoEm": "2026-12-24T21:00:00-03:00",
+  "janela": {
+    "inicio": "2026-12-23T21:00:00-03:00",
+    "fim": "2026-12-24T21:00:00-03:00"
+  },
+  "observacao": null,
+  "itens": [
+    {
+      "posicao": 1,
+      "slug": "nintendo-vai-elevar-para-70-por-cento-sua-participacao-na-pux",
+      "titulo": "Nintendo vai assumir 70% da PUX Corporation",
+      "resumo": "A Nintendo vai elevar sua participação na PUX, especializada em software e reconhecimento de imagem, de 49,22% para 70%, comprando ações da Morpho por 210 milhões de ienes. A conclusão está prevista para 1º de abril de 2027, a Panasonic mantém os 30% restantes e a Nintendo espera efeito pequeno nos resultados.",
+      "tipo": "noticia",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": [],
+      "tags": ["nintendo", "pux", "aquisicao"],
+      "dataFato": "2026-12-24",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "Nintendo",
+        "url": "https://www.nintendo.co.jp/corporate/release/en/2026/261224.html",
+        "dominio": "nintendo.co.jp"
+      },
+      "fontesSecundarias": [
+        {
+          "nome": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/nintendo-to-acquire-new-subsidiary-to-strengthen-its-game-development",
+          "dominio": "nintendolife.com"
+        }
+      ],
+      "nota": 8.2,
+      "justificativa": "Aquisição anunciada no dia por uma dona de plataforma, com fonte primária conferida. O valor baixo limita a nota.",
+      "pesquisador": "radar-empresas-internacionais"
+    },
+    {
+      "posicao": 2,
+      "slug": "epic-games-store-libera-sea-of-stars-sunset-edition-de-graca",
+      "titulo": "Epic Games Store libera Sea of Stars: Sunset Edition de graça na véspera de Natal",
+      "resumo": "O RPG Sea of Stars: Sunset Edition, que custa normalmente US$ 34,99, é o jogo gratuito de 24 de dezembro nas ofertas de fim de ano da Epic Games Store. O resgate vai até as 13h de 25 de dezembro, no horário de Brasília.",
+      "tipo": "noticia",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PC"],
+      "tags": ["epic-games-store", "sea-of-stars", "jogo-gratis"],
+      "dataFato": "2026-12-24",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "Notebookcheck",
+        "url": "https://www.notebookcheck.net/2026-Christmas-Eve-mystery-free-game-on-Epic-Games-Store-happens-to-be-an-acclaimed-RPG.1488030.0.html",
+        "dominio": "notebookcheck.net"
+      },
+      "fontesSecundarias": [
+        {
+          "nome": "Blizzard Watch",
+          "url": "https://blizzardwatch.com/2026/12/24/all-the-free-games-in-the-2026-daily-epic-games-store-advent-calendar/",
+          "dominio": "blizzardwatch.com"
+        }
+      ],
+      "nota": 8.0,
+      "justificativa": "Utilidade direta para o leitor, com um RPG aclamado, mas com prazo curto. O Drops de Jogos foi retirado das fontes por informar duração diferente, e o GameGrin não pôde ser aberto.",
+      "pesquisador": "radar-lancamentos-internacionais"
+    },
+    {
+      "posicao": 3,
+      "slug": "activision-diz-que-modern-warfare-4-fez-call-of-duty-crescer",
+      "titulo": "Activision diz que Modern Warfare 4 fez Call of Duty crescer, sem divulgar números",
+      "resumo": "Em declaração à IGN, a Activision afirmou que Modern Warfare 4 trouxe crescimento anual relevante para a franquia, sem informar dados de vendas. Segundo a Circana, o jogo é o quinto mais vendido de 2026 nos EUA até o momento. A empresa também prometeu para a Temporada 2 uma das maiores expansões de mapa já feitas.",
+      "tipo": "noticia",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": [],
+      "tags": ["activision", "call-of-duty", "vendas"],
+      "dataFato": "2026-12-24",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "Nintendo Life",
+        "url": "https://www.nintendolife.com/news/2026/12/activision-shares-statement-as-call-of-duty-struggles-against-tough-competition",
+        "dominio": "nintendolife.com"
+      },
+      "fontesSecundarias": [
+        {
+          "nome": "TweakTown",
+          "url": "https://www.tweaktown.com/news/115447/modern-warfare-4-delivered-meaningful-growth-for-call-of-duty-franchise-activision-says/index.html",
+          "dominio": "tweaktown.com"
+        },
+        {
+          "nome": "GodisaGeek",
+          "url": "https://godisageek.com/2026/12/modern-warfare-4-sales-activision-statement/",
+          "dominio": "godisageek.com"
+        }
+      ],
+      "nota": 7.6,
+      "justificativa": "Posicionamento sobre o desempenho de uma das maiores franquias do mercado. O dia exato da declaração não está explícito na fonte.",
+      "pesquisador": "radar-empresas-internacionais"
+    },
+    {
+      "posicao": 4,
+      "slug": "legacy-contrata-huasopeek-para-a-vaga-de-n1ssim",
+      "titulo": "Legacy contrata o chileno HUASOPEEK para a vaga de n1ssim",
+      "resumo": "A Legacy anunciou Matias \"HUASOPEEK\" Ibañez, de 23 anos, ex-9z, para a temporada 2027 de CS2, no lugar de Vinicius \"n1ssim\" Pereira. Segundo a Dust2 Brasil, n1ssim vai para a paiN. O primeiro torneio previsto do reforço é a PGL Bucharest, de 17 a 24 de janeiro.",
+      "tipo": "esports",
+      "escopo": "nacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PC"],
+      "tags": ["cs2", "legacy", "transferencia"],
+      "dataFato": "2026-12-24",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "Dust2 Brasil",
+        "url": "https://www.dust2.com.br/noticias/81323/legacy-anuncia-a-contratacao-de-huasopeek",
+        "dominio": "dust2.com.br"
+      },
+      "fontesSecundarias": [
+        {
+          "nome": "Dust2 Brasil",
+          "url": "https://www.dust2.com.br/noticias/81317/legacy-se-despede-de-n1ssim",
+          "dominio": "dust2.com.br"
+        },
+        {
+          "nome": "HLTV",
+          "url": "https://www.hltv.org/news/46296/9z-part-ways-with-huasopeek-history",
+          "dominio": "hltv.org"
+        }
+      ],
+      "nota": 7.5,
+      "justificativa": "Mudança oficial de elenco em um dos principais times brasileiros de CS2.",
+      "pesquisador": "radar-esports"
+    },
+    {
+      "posicao": 5,
+      "slug": "yekindar-da-furia-e-o-19-melhor-jogador-de-2026-na-hltv",
+      "titulo": "YEKINDAR, da FURIA, é o 19º melhor jogador de 2026 no ranking da HLTV",
+      "resumo": "O letão Mareks \"YEKINDAR\" Gaļinskis ficou em 19º no Top 20 da HLTV, em sua quarta aparição na lista. No ano, teve rating 1.08, conquistou quatro troféus e foi eleito EVP (um dos destaques) do IEM Cologne Major, em que a FURIA foi vice-campeã.",
+      "tipo": "esports",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PC"],
+      "tags": ["cs2", "hltv", "furia", "ranking"],
+      "dataFato": "2026-12-24",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "Dust2 Brasil",
+        "url": "https://www.dust2.com.br/noticias/81324/yekindar-e-o-19-melhor-jogador-do-mundo-em-2026",
+        "dominio": "dust2.com.br"
+      },
+      "fontesSecundarias": [],
+      "nota": 7.1,
+      "justificativa": "Ranking de referência no CS2, com interesse brasileiro pela FURIA. A informação sobre o prêmio no Major foi corrigida de melhor jogador para EVP, conforme a fonte.",
+      "pesquisador": "radar-esports"
+    },
+    {
+      "posicao": 6,
+      "slug": "ftc-envia-mais-de-48-milhoes-de-dolares-a-jogadores-de-fortnite",
+      "titulo": "FTC envia mais de US$ 48 milhões em reembolsos a jogadores de Fortnite",
+      "resumo": "A FTC, órgão de defesa do consumidor dos EUA, está enviando 669.977 pagamentos, somando mais de US$ 48 milhões, a jogadores do país que fizeram pedido válido até 9 de julho de 2025. O dinheiro vem do acordo com a Epic Games sobre Fortnite.",
+      "tipo": "noticia",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": [],
+      "tags": ["ftc", "epic-games", "fortnite", "reembolso"],
+      "dataFato": "2026-12-24",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "FTC",
+        "url": "https://www.ftc.gov/Fortnite",
+        "dominio": "ftc.gov"
+      },
+      "fontesSecundarias": [
+        {
+          "nome": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/battle-royale/fortnite-players-get-another-usd48-million-in-refunds-from-the-us-government/",
+          "dominio": "pcgamer.com"
+        }
+      ],
+      "nota": 6.8,
+      "justificativa": "Valor alto e jogo de grande alcance, mas restrito aos EUA. A página da FTC indica apenas dezembro de 2026; a data usada é a da cobertura do PC Gamer.",
+      "pesquisador": "radar-empresas-internacionais"
+    },
+    {
+      "posicao": 7,
+      "slug": "novo-gameplay-de-tomb-raider-mostra-a-grecia",
+      "titulo": "Novo gameplay de Tomb Raider mostra a Grécia e divide opiniões",
+      "resumo": "Um vídeo divulgado pela Game Informer mostra exploração e combate na Grécia no novo Tomb Raider, previsto para 12 de fevereiro de 2027. Parte do público criticou a animação e o motion blur, e o Nintendo Life observa que as imagens têm pelo menos alguns meses.",
+      "tipo": "noticia",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PS5", "Xbox Series", "Switch 2"],
+      "tags": ["tomb-raider", "crystal-dynamics", "gameplay"],
+      "dataFato": "2026-12-24",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "Nintendo Life",
+        "url": "https://www.nintendolife.com/news/2026/12/new-tomb-raider-gameplay-gets-mixed-response-but-it-looks-cool",
+        "dominio": "nintendolife.com"
+      },
+      "fontesSecundarias": [],
+      "nota": 6.4,
+      "justificativa": "Franquia de grande peso, mas com material possivelmente antigo e data de publicação do vídeo não informada.",
+      "pesquisador": "radar-empresas-internacionais"
+    },
+    {
+      "posicao": 8,
+      "slug": "thq-nordic-levara-mais-dois-jogos-do-bob-esponja-ao-switch-2",
+      "titulo": "THQ Nordic levará mais dois jogos do Bob Esponja ao Switch 2 em 2027",
+      "resumo": "Battle for Bikini Bottom - Rehydrated está previsto para cerca de março de 2027 no Switch 2, e The Cosmic Shake para junho de 2027. As edições físicas serão Game-Key Cards, que exigem o download completo do jogo.",
+      "tipo": "lancamento",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["Switch 2"],
+      "tags": ["thq-nordic", "bob-esponja", "port"],
+      "dataFato": "2026-12-24",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "Nintendo Life",
+        "url": "https://www.nintendolife.com/news/2026/12/thq-nordic-is-releasing-two-more-spongebob-squarepants-games-on-switch-2",
+        "dominio": "nintendolife.com"
+      },
+      "fontesSecundarias": [
+        {
+          "nome": "Nintendo Everything",
+          "url": "https://nintendoeverything.com/spongebob-squarepants-battle-for-bikini-bottom-rehydrated-the-cosmic-shake-coming-to-nintendo-switch-2/",
+          "dominio": "nintendoeverything.com"
+        }
+      ],
+      "nota": 5.8,
+      "justificativa": "Anúncio concreto de jogos conhecidos, mas são versões de títulos já lançados.",
+      "pesquisador": "radar-lancamentos-internacionais"
+    },
+    {
+      "posicao": 9,
+      "slug": "controles-voadores-anuncia-documentario-sobre-unsighted",
+      "titulo": "Podcast Controles Voadores anuncia documentário sobre o brasileiro Unsighted",
+      "resumo": "O podcast anunciou o documentário Unsighted: Desafiando o Tempo, sobre o metroidvania brasileiro de Tiani Pixel e ironfairy42. A primeira parte estreia em 28 de dezembro, e apoiadores da campanha no Catarse têm acesso a prévias.",
+      "tipo": "noticia",
+      "escopo": "nacional",
+      "confiabilidade": "confirmado",
+      "plataformas": [],
+      "tags": ["unsighted", "indie-brasileiro", "documentario"],
+      "dataFato": "2026-12-24",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "Drops de Jogos",
+        "url": "https://dropsdejogos.uai.com.br/noticias/indie/podcast-controles-voadores-anuncia-documentario-sobre-game-brasileiro-unsighted-desafiando-o-tempo/",
+        "dominio": "dropsdejogos.uai.com.br"
+      },
+      "fontesSecundarias": [],
+      "nota": 5.4,
+      "justificativa": "Registro sobre um indie nacional conhecido; entra também pela cota Brasil.",
+      "pesquisador": "radar-lancamentos-nacionais"
+    },
+    {
+      "posicao": 10,
+      "slug": "diozera-deixa-a-oddik-e-fica-livre-no-mercado",
+      "titulo": "diozera deixa a ODDIK e fica livre no mercado de CS2",
+      "resumo": "Diogo \"diozera\" Oliveira, de 19 anos, anunciou a saída da ODDIK, onde estava desde novembro de 2025 e no banco desde setembro. A organização pausou o investimento em Counter-Strike neste semestre, e nardes e togs seguem no banco.",
+      "tipo": "esports",
+      "escopo": "nacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PC"],
+      "tags": ["cs2", "oddik", "transferencia"],
+      "dataFato": "2026-12-24",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "Dust2 Brasil",
+        "url": "https://www.dust2.com.br/noticias/81327/diozera-fica-livre-no-mercado",
+        "dominio": "dust2.com.br"
+      },
+      "fontesSecundarias": [],
+      "nota": 5.1,
+      "justificativa": "Movimentação confirmada no cenário nacional, de alcance restrito; entra também pela cota Brasil.",
+      "pesquisador": "radar-esports"
+    }
+  ],
+  "tambemNoRadar": [
+    {
+      "slug": "blg-renova-com-bin-ate-2028",
+      "titulo": "BLG, campeã mundial de League of Legends, renova com Bin até 2028",
+      "resumo": "A Bilibili Gaming estendeu o contrato do topo Bin até 2028, em 24 de dezembro. A organização já havia anunciado em 22 de dezembro a contratação do atirador sul-coreano Diable até 2029.",
+      "tipo": "esports",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PC"],
+      "tags": ["league-of-legends", "blg", "renovacao"],
+      "dataFato": "2026-12-24",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "Esports.net",
+        "url": "https://www.esports.net/news/gaming/world-champions-blg-sign-diable-through-2029-as-young-backups-eye-league-cup-starts/",
+        "dominio": "esports.net"
+      },
+      "fontesSecundarias": [],
+      "nota": 5.0,
+      "justificativa": "Envolve o campeão mundial, mas é uma renovação com fonte única.",
+      "pesquisador": "radar-esports"
+    },
+    {
+      "slug": "switch-2-vende-87-mil-unidades-na-semana-no-japao",
+      "titulo": "Switch 2 vende 87 mil unidades em uma semana no Japão",
+      "resumo": "Segundo a Famitsu, entre 14 e 20 de dezembro o Switch 2 vendeu 87.138 unidades no Japão e o PS5 Digital Edition, 35.041. Rhythm Heaven Groove liderou em software, com 39.858 cópias, seguido de Nintendo Switch Sports Resort, com 34.537.",
+      "tipo": "noticia",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["Switch 2", "Switch", "PS5"],
+      "tags": ["vendas", "japao", "famitsu"],
+      "dataFato": "2026-12-24",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/famitsu-sales-12-14-26-12-20-26",
+        "dominio": "gematsu.com"
+      },
+      "fontesSecundarias": [
+        {
+          "nome": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/japanese-charts-nintendos-dominance-holds-as-the-year-end-approaches",
+          "dominio": "nintendolife.com"
+        }
+      ],
+      "nota": 4.9,
+      "justificativa": "Dado de mercado rotineiro e de interesse regional.",
+      "pesquisador": "radar-empresas-internacionais"
+    },
+    {
+      "slug": "coletanea-raiden-i-ii-dx-e-anunciada",
+      "titulo": "Coletânea Raiden I, II e DX é anunciada",
+      "resumo": "A MOSS anunciou uma coletânea com os shooters de arcade Raiden, Raiden II e Raiden DX, acompanhada de trailer. Plataformas e data de lançamento não foram informadas.",
+      "tipo": "lancamento",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": [],
+      "tags": ["moss", "raiden", "coletanea"],
+      "dataFato": "2026-12-24",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/raiden-i-ii-dx-collection-announced",
+        "dominio": "gematsu.com"
+      },
+      "fontesSecundarias": [],
+      "nota": 4.3,
+      "justificativa": "Apelo retrô, sem data nem plataformas.",
+      "pesquisador": "radar-lancamentos-internacionais"
+    },
+    {
+      "slug": "tyloo-move-jee-para-a-reserva",
+      "titulo": "TYLOO move Jee para a reserva",
+      "resumo": "A TYLOO colocou Dongkai \"Jee\" Ji na reserva, com efeito imediato e por acordo mútuo. L1haNg, que estava em testes, passou ao time titular.",
+      "tipo": "esports",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PC"],
+      "tags": ["cs2", "tyloo", "elenco"],
+      "dataFato": "2026-12-24",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "Dust2 Brasil",
+        "url": "https://www.dust2.com.br/noticias/81321/tyloo-move-jee-para-a-reserva",
+        "dominio": "dust2.com.br"
+      },
+      "fontesSecundarias": [],
+      "nota": 3.6,
+      "justificativa": "Pouco impacto para o público brasileiro.",
+      "pesquisador": "radar-esports"
+    },
+    {
+      "slug": "efeso-o-herdeiro-da-luz-busca-apoio-no-catarse",
+      "titulo": "ÉFESO: O Herdeiro da Luz, indie brasileiro, busca apoio no Catarse",
+      "resumo": "O jogo de aventura com foco em exploração e narrativa tem campanha no Catarse com meta de R$ 3,5 mil. O desenvolvedor afirma que o jogo já está pronto e procura parceiros para divulgá-lo.",
+      "tipo": "noticia",
+      "escopo": "nacional",
+      "confiabilidade": "confirmado",
+      "plataformas": [],
+      "tags": ["indie-brasileiro", "financiamento-coletivo", "catarse"],
+      "dataFato": "2026-12-24",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "Drops de Jogos",
+        "url": "https://dropsdejogos.uai.com.br/noticias/indie/conheca-o-jogo-indie-brasileiro-efeso-com-foco-em-narrativa-e-campanha-no-catarse/",
+        "dominio": "dropsdejogos.uai.com.br"
+      },
+      "fontesSecundarias": [],
+      "nota": 3.3,
+      "justificativa": "Projeto muito pequeno, com fonte única; a cota Brasil já está atendida.",
+      "pesquisador": "radar-empresas-nacionais"
+    },
+    {
+      "slug": "zeverland-chega-em-acesso-antecipado-em-fevereiro-de-2027",
+      "titulo": "Zeverland chega em acesso antecipado em 17 de fevereiro de 2027",
+      "resumo": "A desenvolvedora Quantum Quirks marcou o acesso antecipado de Zeverland para 17 de fevereiro de 2027, no PC, via Steam.",
+      "tipo": "lancamento",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PC"],
+      "tags": ["zeverland", "acesso-antecipado", "steam"],
+      "dataFato": "2026-12-24",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/zeverland-launches-in-early-access-on-february-17-2027",
+        "dominio": "gematsu.com"
+      },
+      "fontesSecundarias": [],
+      "nota": 3.0,
+      "justificativa": "Título de baixa projeção.",
+      "pesquisador": "radar-lancamentos-internacionais"
+    },
+    {
+      "slug": "roman-imperium-cup-season-2-e-anunciada-em-portugal",
+      "titulo": "Roman Imperium Cup Season 2 é anunciada em Portugal com até € 21 mil",
+      "resumo": "O torneio de CS2 será disputado de 27 a 30 de janeiro na SAW Esports Arena, em Vila Nova de Gaia, com até 20 equipes. A premiação total chega a € 21 mil, e a inscrição custa € 1.250, com abertura em 26 de dezembro.",
+      "tipo": "esports",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PC"],
+      "tags": ["cs2", "torneio", "portugal"],
+      "dataFato": "2026-12-24",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "Dust2 Brasil",
+        "url": "https://www.dust2.com.br/noticias/81325/roman-imperium-cup-season-2-e-anunciada",
+        "dominio": "dust2.com.br"
+      },
+      "fontesSecundarias": [],
+      "nota": 2.8,
+      "justificativa": "Torneio de pequeno porte, sem times confirmados.",
+      "pesquisador": "radar-esports"
+    }
+  ],
+  "descartados": [
+    {
+      "titulo": "Nuntius Games anuncia Babel, metroidvania brasileiro da Cosmos Estúdios",
+      "motivo": "Já publicado na edição de 2026-12-23 (posição 8), sem desdobramento novo; o anúncio também é anterior à janela."
+    },
+    {
+      "titulo": "School Days: Remaster terá tradução oficial em português do Brasil",
+      "motivo": "Já listado em tambemNoRadar na edição de 2026-12-23, sem desdobramento novo; a matéria do JBox (23/12, 15h25) é anterior à janela."
+    }
+  ]
+}
