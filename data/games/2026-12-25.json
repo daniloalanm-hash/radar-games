@@ -1,0 +1,306 @@
+{
+  "categoria": "games",
+  "data": "2026-12-25",
+  "geradoEm": "2026-12-25T21:00:00-03:00",
+  "janela": {
+    "inicio": "2026-12-24T21:00:00-03:00",
+    "fim": "2026-12-25T21:00:00-03:00"
+  },
+  "observacao": "Edição com 9 destaques: o Natal teve poucas notícias de peso com fonte confirmada.",
+  "itens": [
+    {
+      "posicao": 1,
+      "slug": "kingdom-hearts-iv-2027-e-planos-de-criadores-japoneses-na-famitsu",
+      "titulo": "Codiretor de Kingdom Hearts IV diz que 2027 será o ano de concluir e lançar o jogo",
+      "resumo": "No especial anual da Famitsu com 182 criadores, Tai Yasue afirmou que o desenvolvimento de Kingdom Hearts IV deve ser concluído e o jogo lançado em 2027. Na mesma publicação, Katsura Hashino diz dirigir um novo RPG, cujo anúncio ainda está distante, e a Marvelous informa que Rune Factory 6 segue em produção.",
+      "tipo": "noticia",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": [],
+      "tags": ["square-enix", "kingdom-hearts", "famitsu"],
+      "dataFato": "2026-12-25",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "Famitsu",
+        "url": "https://www.famitsu.com/article/202612/97305",
+        "dominio": "famitsu.com"
+      },
+      "fontesSecundarias": [
+        {
+          "nome": "Gematsu",
+          "url": "https://www.gematsu.com/2026/12/japanese-game-creators-discuss-2027-ambitions",
+          "dominio": "gematsu.com"
+        }
+      ],
+      "nota": 7.6,
+      "justificativa": "Sinais sobre franquias de grande alcance, em especial Kingdom Hearts IV. São declarações de intenção, não uma data de lançamento. O especial da Famitsu saiu dentro da janela; o resumo do Gematsu é posterior e serve de apoio.",
+      "pesquisador": "radar-lancamentos-internacionais"
+    },
+    {
+      "posicao": 2,
+      "slug": "epic-games-store-libera-deathloop-de-graca-no-natal",
+      "titulo": "Epic Games Store libera Deathloop de graça no Natal",
+      "resumo": "Deathloop, da Arkane, é o jogo gratuito de 25 de dezembro na campanha de fim de ano da Epic Games Store. O resgate vai até as 13h de 26 de dezembro, no horário de Brasília, e o jogo fica na biblioteca de quem resgatar.",
+      "tipo": "noticia",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PC"],
+      "tags": ["epic-games-store", "deathloop", "jogo-gratis"],
+      "dataFato": "2026-12-25",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "Flow Games",
+        "url": "https://flowgames.gg/deathloop-9-jogo-gratis-natal-epic-games-store/",
+        "dominio": "flowgames.gg"
+      },
+      "fontesSecundarias": [
+        {
+          "nome": "Notebookcheck",
+          "url": "https://www.notebookcheck.net/Well-rated-1960s-themed-FPS-headlines-as-2026-Christmas-mystery-free-game-on-Epic-Games-Store.1488527.0.html",
+          "dominio": "notebookcheck.net"
+        },
+        {
+          "nome": "IndieGameBundles",
+          "url": "https://www.indiegamebundles.com/deathloop-is-free-on-epic-games-store-for-christmas/",
+          "dominio": "indiegamebundles.com"
+        },
+        {
+          "nome": "GameBeacon",
+          "url": "https://gamebeacon.co/deathloop-free-epic-games-store-christmas-mystery-game-how-to-claim/",
+          "dominio": "gamebeacon.co"
+        }
+      ],
+      "nota": 7.3,
+      "justificativa": "Utilidade direta e jogo de grande porte, com prazo muito curto. O número do jogo na campanha foi omitido porque as fontes divergem (9º ou 10º).",
+      "pesquisador": "radar-lancamentos-internacionais"
+    },
+    {
+      "posicao": 3,
+      "slug": "spirit-anuncia-a-saida-de-zont1x-no-cs2",
+      "titulo": "Spirit anuncia a saída de zont1x do time de CS2",
+      "resumo": "A Spirit anunciou a saída de Myroslav \"zont1x\" Plakhotia, de 21 anos, que estava na organização desde julho de 2023 e conquistou 12 títulos pela equipe. O substituto ainda não foi anunciado.",
+      "tipo": "esports",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PC"],
+      "tags": ["cs2", "spirit", "transferencia"],
+      "dataFato": "2026-12-25",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "Dust2 Brasil",
+        "url": "https://www.dust2.com.br/noticias/81336/zont1x-deixa-a-spirit",
+        "dominio": "dust2.com.br"
+      },
+      "fontesSecundarias": [
+        {
+          "nome": "Strafe",
+          "url": "https://www.strafe.com/news/read/team-spirit-parts-ways-with-zont1x-ahead-of-2027-season/",
+          "dominio": "strafe.com"
+        }
+      ],
+      "nota": 7.0,
+      "justificativa": "Mudança oficial em uma das equipes de elite do CS2.",
+      "pesquisador": "radar-esports"
+    },
+    {
+      "posicao": 4,
+      "slug": "times-brasileiros-de-cs2-sem-organizacao-planejam-seguir-em-2027",
+      "titulo": "Times brasileiros de CS2 sem organização planejam seguir juntos em 2027",
+      "resumo": "Segundo levantamento da Dust2 Brasil, tão toma, LOS NINOS e Underworld vão continuar juntos em 2027 mesmo sem organização, enquanto Turma do Pagode e BORRACHEIROS devem seguir, mas ainda discutem o futuro. A temporada nacional começa em 2 de janeiro, com a seletiva fechada sul-americana da BLAST Bounty.",
+      "tipo": "esports",
+      "escopo": "nacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PC"],
+      "tags": ["cs2", "cenario-brasileiro", "mercado"],
+      "dataFato": "2026-12-25",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "Dust2 Brasil",
+        "url": "https://www.dust2.com.br/noticias/81332/com-mercado-em-baixa-times-seguem-para-2027-mesmo-sem-organizacao",
+        "dominio": "dust2.com.br"
+      },
+      "fontesSecundarias": [],
+      "nota": 6.4,
+      "justificativa": "Retrato do mercado de CS no Brasil, relevante para o público local. É o único candidato nacional inédito do dia.",
+      "pesquisador": "radar-esports"
+    },
+    {
+      "posicao": 5,
+      "slug": "post-de-natal-da-nintendo-reacende-debate-sobre-fim-dos-discos-no-playstation",
+      "titulo": "Post de Natal da Nintendo reacende debate sobre fim dos discos no PlayStation",
+      "resumo": "A Nintendo of Europe publicou fotos de Ocarina of Time no Nintendo 64 e no Switch 2, com a legenda \"1998 ➡️ 2026\" e sem citar a Sony. Alguns usuários do X associaram o post à decisão da Sony, anunciada em julho, de deixar de produzir discos para novos jogos de PlayStation a partir de janeiro de 2028.",
+      "tipo": "noticia",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["Switch 2", "PS5"],
+      "tags": ["nintendo", "sony", "midia-fisica"],
+      "dataFato": "2026-12-25",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "Inven Global",
+        "url": "https://www.invenglobal.com/articles/30484/nintendo-shows-physical-games-under-the-tree-sonys-disc-phase-out-draws-christmas-backlash",
+        "dominio": "invenglobal.com"
+      },
+      "fontesSecundarias": [],
+      "nota": 5.8,
+      "justificativa": "Tema de forte apelo sobre mídia física, mas a relação com a Sony é leitura do público e há apenas uma fonte.",
+      "pesquisador": "radar-empresas-internacionais"
+    },
+    {
+      "posicao": 6,
+      "slug": "school-days-remastered-chega-ao-pc-com-texto-em-portugues",
+      "titulo": "School Days Remastered chega ao PC com texto em português",
+      "resumo": "A visual novel School Days Remastered tem lançamento em 25 de dezembro na loja da JAST, com texto em português e dublagem completa em inglês, além do áudio japonês. Segundo o Critical Hits, a tradução é oficial em português do Brasil e quem tem a versão original recebe a atualização de graça.",
+      "tipo": "lancamento",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PC"],
+      "tags": ["school-days", "visual-novel", "localizacao"],
+      "dataFato": "2026-12-25",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "JAST",
+        "url": "https://jast.games/collection/school-days-remastered",
+        "dominio": "jast.games"
+      },
+      "fontesSecundarias": [
+        {
+          "nome": "Critical Hits",
+          "url": "https://criticalhits.com.br/games/school-days-ganha-remaster-com-traducao-oficial-em-portugues/",
+          "dominio": "criticalhits.com.br"
+        }
+      ],
+      "nota": 5.3,
+      "justificativa": "Lançamento do dia com localização em português, de público de nicho. O anúncio da tradução já havia sido listado em edição anterior; a novidade é a chegada do jogo.",
+      "pesquisador": "radar-lancamentos-nacionais"
+    },
+    {
+      "posicao": 7,
+      "slug": "xertion-e-o-18-melhor-jogador-de-2026-na-hltv",
+      "titulo": "xertioN, da MOUZ, é o 18º melhor jogador de 2026 no ranking da HLTV",
+      "resumo": "Dorian \"xertioN\" Berman ficou em 18º no Top 20 da HLTV, em sua terceira aparição consecutiva na lista. No ano, ele passou a atuar como líder da equipe, teve rating 1.12 e conquistou seu primeiro MVP, na IEM Beijing.",
+      "tipo": "esports",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PC"],
+      "tags": ["cs2", "hltv", "ranking"],
+      "dataFato": "2026-12-25",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "Dust2 Brasil",
+        "url": "https://www.dust2.com.br/noticias/81337/xertion-e-o-18-melhor-jogador-do-mundo-em-2026",
+        "dominio": "dust2.com.br"
+      },
+      "fontesSecundarias": [],
+      "nota": 4.8,
+      "justificativa": "Ranking de referência no CS2, mas é uma posição intermediária de uma série diária.",
+      "pesquisador": "radar-esports"
+    },
+    {
+      "posicao": 8,
+      "slug": "genone-contrata-ex3rcice-chucky-e-jackz-para-2027",
+      "titulo": "GenOne contrata Ex3rcice, Chucky e o técnico JACKZ para 2027",
+      "resumo": "A GenOne anunciou Pierre \"Ex3rcice\" Bulinge como capitão, Jordan \"Chucky\" Molnar como AWPer e Audric \"JACKZ\" Jug como técnico, com SIXER e Keoz deixando o elenco ativo. Ex3rcice e Chucky tiveram os contratos rescindidos após a falência da entidade responsável pelo Counter-Strike da OG.",
+      "tipo": "esports",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PC"],
+      "tags": ["cs2", "genone", "transferencia"],
+      "dataFato": "2026-12-25",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "Dust2 Brasil",
+        "url": "https://www.dust2.com.br/noticias/81341/genone-reformula-elenco-para-2027",
+        "dominio": "dust2.com.br"
+      },
+      "fontesSecundarias": [],
+      "nota": 4.4,
+      "justificativa": "Reformulação de equipe de segundo escalão. A matéria da HLTV sobre a falência da OG foi retirada das fontes por não tratar da contratação, e o post no X não foi verificado.",
+      "pesquisador": "radar-esports"
+    },
+    {
+      "posicao": 9,
+      "slug": "remake-de-fas-de-lego-racers-ganha-quatro-novas-pistas",
+      "titulo": "Remake de fãs de Lego Racers ganha quatro novas pistas",
+      "resumo": "Step On It, remake gratuito de navegador criado por fãs, recebeu um circuito de quatro pistas, um editor de karts aprimorado e um rival inspirado no Japão feudal. Segundo o Kotaku, alguns desenvolvedores do jogo original de 1999 contribuíram com o novo conteúdo.",
+      "tipo": "noticia",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PC"],
+      "tags": ["lego-racers", "projeto-de-fas", "retro"],
+      "dataFato": "2026-12-25",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "Kotaku",
+        "url": "https://kotaku.com/lego-racers-receives-brand-new-tracks-nearly-30-years-after-release-2001013486",
+        "dominio": "kotaku.com"
+      },
+      "fontesSecundarias": [],
+      "nota": 4.2,
+      "justificativa": "Curiosidade com apelo nostálgico, em projeto não oficial. A data é a da cobertura do Kotaku.",
+      "pesquisador": "radar-lancamentos-internacionais"
+    }
+  ],
+  "tambemNoRadar": [
+    {
+      "slug": "sugar-lies-chega-ao-switch-no-japao-em-abril-de-2027",
+      "titulo": "Sugar Lies chega ao Switch no Japão em abril de 2027",
+      "resumo": "A Kogado Studio anunciou a visual novel de romance Sugar Lies para Nintendo Switch no Japão em 28 de abril de 2027, em edições física e digital. A versão de PC saiu no Steam em 9 de dezembro.",
+      "tipo": "lancamento",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["Switch", "PC"],
+      "tags": ["sugar-lies", "visual-novel", "japao"],
+      "dataFato": "2026-12-25",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/sugar-lies-for-switch-launches-april-28-2027",
+        "dominio": "gematsu.com"
+      },
+      "fontesSecundarias": [],
+      "nota": 2.5,
+      "justificativa": "Título de nicho, com lançamento anunciado apenas para o Japão.",
+      "pesquisador": "radar-lancamentos-internacionais"
+    },
+    {
+      "slug": "lgd-estreia-com-vitoria-na-lcq-chinesa-do-six-invitational-2027",
+      "titulo": "LGD estreia com vitória na classificatória chinesa para o Six Invitational 2027",
+      "resumo": "A LGD Gaming venceu a Four Angry Men por 2 a 1 no primeiro dia da classificatória de última chance da China para o Six Invitational 2027, de Rainbow Six Siege. A equipe enfrenta a KINGZERO em 27 de dezembro.",
+      "tipo": "esports",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PC"],
+      "tags": ["rainbow-six-siege", "six-invitational", "classificatoria"],
+      "dataFato": "2026-12-25",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "Esports News UK",
+        "url": "https://esports-news.co.uk/2026/12/25/lgd-gaming-edge-four-angry-men-in-three-maps-at-six-invitational-china-lcq/",
+        "dominio": "esports-news.co.uk"
+      },
+      "fontesSecundarias": [],
+      "nota": 2.2,
+      "justificativa": "Fase inicial de uma classificatória regional, com pouco interesse para o público brasileiro.",
+      "pesquisador": "radar-esports"
+    }
+  ],
+  "descartados": [
+    {
+      "titulo": "Nintendo vai assumir o controle da PUX",
+      "motivo": "Já publicado na edição de 2026-12-24 (posição 1), sem desdobramento novo; o anúncio é anterior à janela."
+    },
+    {
+      "titulo": "Activision defende desempenho de Modern Warfare 4",
+      "motivo": "Já publicado na edição de 2026-12-24 (posição 3), sem desdobramento novo; anterior à janela."
+    },
+    {
+      "titulo": "FTC envia mais de US$ 48 milhões em reembolsos a jogadores de Fortnite",
+      "motivo": "Já publicado na edição de 2026-12-24 (posição 6), sem desdobramento novo; anterior à janela."
+    },
+    {
+      "titulo": "ÉFESO: O Herdeiro da Luz abre campanha no Catarse",
+      "motivo": "Já listado em tambemNoRadar na edição de 2026-12-24, sem desdobramento novo; anterior à janela."
+    }
+  ]
+}
