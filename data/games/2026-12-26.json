@@ -1,0 +1,513 @@
+{
+  "categoria": "games",
+  "data": "2026-12-26",
+  "geradoEm": "2026-12-26T21:00:00-03:00",
+  "janela": {
+    "inicio": "2026-12-25T21:00:00-03:00",
+    "fim": "2026-12-26T21:00:00-03:00"
+  },
+  "observacao": null,
+  "itens": [
+    {
+      "posicao": 1,
+      "slug": "fortnite-sauron-um-anel-senhor-dos-aneis",
+      "titulo": "Fortnite terá batalha contra Sauron e o Um Anel em crossover com O Senhor dos Anéis",
+      "resumo": "O Fortnite receberá a partir de 31 de dezembro uma batalha contra o chefe Sauron, que dará o Um Anel a quem o derrotar. Personagens da franquia, como Gandalf, também chegam à loja do jogo, ainda sem data ou preços confirmados.",
+      "tipo": "lancamento",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": [],
+      "tags": [
+        "fortnite",
+        "epic-games",
+        "senhor-dos-aneis",
+        "crossover"
+      ],
+      "dataFato": "2026-12-26",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "Nintendo Life",
+        "url": "https://www.nintendolife.com/news/2026/12/the-lord-of-the-rings-journeys-into-fortnites-next-update",
+        "dominio": "nintendolife.com"
+      },
+      "fontesSecundarias": [
+        {
+          "nome": "Fantasyland News",
+          "url": "https://www.fantasylandnews.com/2026/12/26/fortnite-lord-of-the-rings-sauron-boss-one-ring-december-31/",
+          "dominio": "fantasylandnews.com"
+        },
+        {
+          "nome": "Gaming Route",
+          "url": "https://gamingroute.com/fortnite-lord-of-the-rings/",
+          "dominio": "gamingroute.com"
+        }
+      ],
+      "nota": 8.5,
+      "justificativa": "Crossover de grande apelo em um jogo de público massivo, com data próxima. A publicação original da Epic não foi acessada diretamente, mas três veículos a reproduzem.",
+      "pesquisador": "radar-lancamentos-internacionais"
+    },
+    {
+      "posicao": 2,
+      "slug": "kingdom-hearts-iv-conclusao-e-lancamento-em-2027",
+      "titulo": "Codiretor de Kingdom Hearts IV diz que o jogo será concluído e lançado em 2027",
+      "resumo": "Em entrevista de fim de ano à Famitsu, traduzida pela Gematsu, Tai Yasue afirmou que 2027 será o ano em que o desenvolvimento de Kingdom Hearts IV será finalizado e o jogo, lançado. Não há data específica. Na mesma série, Katsura Hashino, da Atlus, disse estar dirigindo um novo RPG, e Hideaki Itsuno afirmou que seu novo jogo de ação avança bem.",
+      "tipo": "noticia",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": [],
+      "tags": [
+        "square-enix",
+        "kingdom-hearts",
+        "famitsu",
+        "atlus"
+      ],
+      "dataFato": "2026-12-25",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/japanese-game-creators-discuss-2027-ambitions",
+        "dominio": "gematsu.com"
+      },
+      "fontesSecundarias": [
+        {
+          "nome": "Gaming Route",
+          "url": "https://gamingroute.com/gaming-news-today-december-26-2026",
+          "dominio": "gamingroute.com"
+        }
+      ],
+      "nota": 8.3,
+      "justificativa": "Declaração direta sobre o ano de lançamento de um título muito aguardado. Unifica os dois candidatos sobre as entrevistas da Famitsu.",
+      "pesquisador": "radar-lancamentos-internacionais"
+    },
+    {
+      "posicao": 3,
+      "slug": "latto-17-melhor-jogador-de-2026-hltv",
+      "titulo": "Brasileiro latto é eleito o 17º melhor jogador de 2026 pela HLTV",
+      "resumo": "Bruno \"latto\" Rebelatto, da Legacy, entrou pela primeira vez no Top 20 anual da HLTV, na 17ª posição. A lista destaca os prêmios de MVP no CS Asia Championships e no FISSURE Playground 3, além do rating de 1,30 em partidas de playoffs.",
+      "tipo": "esports",
+      "escopo": "nacional",
+      "confiabilidade": "confirmado",
+      "plataformas": [
+        "PC"
+      ],
+      "tags": [
+        "cs2",
+        "hltv",
+        "legacy",
+        "latto"
+      ],
+      "dataFato": "2026-12-26",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "HLTV",
+        "url": "https://www.hltv.org/news/46315/top-20-players-of-2026-latto-17",
+        "dominio": "hltv.org"
+      },
+      "fontesSecundarias": [
+        {
+          "nome": "Dust2 Brasil",
+          "url": "https://www.dust2.com.br/noticias/81348/latto-faz-1-primeira-aparicao-no-top-20-da-hltv",
+          "dominio": "dust2.com.br"
+        }
+      ],
+      "nota": 8.0,
+      "justificativa": "Principal destaque nacional do dia, com fonte primária e reconhecimento inédito para o jogador.",
+      "pesquisador": "radar-esports"
+    },
+    {
+      "posicao": 4,
+      "slug": "spike-chunsoft-vazamentos-danganronpa-2x2",
+      "titulo": "Spike Chunsoft promete agir contra vazamentos de Danganronpa 2x2",
+      "resumo": "A Spike Chunsoft informou que vídeos e imagens de Danganronpa 2x2, aparentemente obtidos por meios não autorizados, circulam antes do lançamento, previsto para janeiro de 2027. A empresa disse que pedirá a remoção do material e que poderá recorrer à Justiça nos casos graves, inclusive para identificar quem publicou.",
+      "tipo": "noticia",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": [
+        "Switch 2",
+        "Switch",
+        "PS5",
+        "Xbox Series",
+        "PC"
+      ],
+      "tags": [
+        "spike-chunsoft",
+        "danganronpa",
+        "vazamento"
+      ],
+      "dataFato": "2026-12-25",
+      "janelaEstendida": true,
+      "fonte": {
+        "nome": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/visual-novel/spike-chunsoft-says-it-will-take-firm-action-against-leaked-danganrona-2x2-footage-and-pursue-further-legal-action-in-the-most-serious-cases/",
+        "dominio": "pcgamer.com"
+      },
+      "fontesSecundarias": [
+        {
+          "nome": "Kotaku",
+          "url": "https://kotaku.com/spike-chunsoft-breaks-silence-on-danganronpa-2x2-leaks-we-will-pursue-further-legal-action-2001013676",
+          "dominio": "kotaku.com"
+        },
+        {
+          "nome": "Inven Global",
+          "url": "https://www.invenglobal.com/articles/30485/we-will-not-tolerate-leaked-footage-spike-chunsoft-tells-danganronpa-2x2-fans",
+          "dominio": "invenglobal.com"
+        }
+      ],
+      "nota": 7.2,
+      "justificativa": "Comunicado oficial sobre uma franquia conhecida, com lançamento próximo. A Inven Global data o comunicado em 25/12, e a repercussão é de 26/12.",
+      "pesquisador": "radar-empresas-internacionais"
+    },
+    {
+      "posicao": 5,
+      "slug": "jogos-de-playstation-perdem-servicos-no-inicio-de-2027",
+      "titulo": "Três jogos de PlayStation perdem serviços em janeiro e fevereiro de 2027",
+      "resumo": "Segundo levantamento da Push Square, Conan Exiles Legacy (PS4) deixa de vender itens dentro do jogo em 26 de janeiro, e New World: Aeternum sai do ar em definitivo em 31 de janeiro. PGA Tour 2K23 perde os servidores em 28 de fevereiro, mantendo os modos offline para quem já tem o jogo.",
+      "tipo": "noticia",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": [
+        "PS5",
+        "PS4"
+      ],
+      "tags": [
+        "playstation",
+        "servidores",
+        "new-world",
+        "conan-exiles",
+        "pga-tour"
+      ],
+      "dataFato": "2026-12-26",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "Push Square",
+        "url": "https://www.pushsquare.com/news/2026/12/these-3plus-ps5-games-will-be-delisted-or-disabled-in-january-and-february-2027",
+        "dominio": "pushsquare.com"
+      },
+      "fontesSecundarias": [
+        {
+          "nome": "Gaming Route",
+          "url": "https://gamingroute.com/gaming-news-today-december-26-2026",
+          "dominio": "gamingroute.com"
+        }
+      ],
+      "nota": 6.5,
+      "justificativa": "Serviço útil para quem joga, mas é uma compilação de avisos e não um anúncio novo.",
+      "pesquisador": "radar-lancamentos-internacionais"
+    },
+    {
+      "posicao": 6,
+      "slug": "epic-games-store-unbeatable-de-graca",
+      "titulo": "Epic Games Store oferece Unbeatable de graça por 24 horas",
+      "resumo": "Unbeatable é o 10º jogo grátis da campanha de fim de ano da Epic Games Store. O resgate vai das 13h de 26 de dezembro até 12h59 de 27 de dezembro (horário de Brasília), e o título fica na biblioteca de quem resgatar.",
+      "tipo": "noticia",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": [
+        "PC"
+      ],
+      "tags": [
+        "epic-games-store",
+        "jogo-gratis",
+        "unbeatable"
+      ],
+      "dataFato": "2026-12-26",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "Flow Games",
+        "url": "https://flowgames.gg/epic-games-store-unbeatable-10-jogo-gratis-natal/",
+        "dominio": "flowgames.gg"
+      },
+      "fontesSecundarias": [
+        {
+          "nome": "Flow Games",
+          "url": "https://flowgames.gg/epic-games-traz-16-jogos-gratis-no-fim-de-2026-lista/",
+          "dominio": "flowgames.gg"
+        }
+      ],
+      "nota": 6.3,
+      "justificativa": "Benefício direto ao leitor, mas com prazo muito curto. A fonte do Drops de Jogos foi removida por informar prazo de uma semana, divergente do calendário diário.",
+      "pesquisador": "radar-lancamentos-nacionais"
+    },
+    {
+      "posicao": 7,
+      "slug": "itens-do-major-de-singapura-arrecadam-us-6-6-milhoes",
+      "titulo": "Itens do Major de Singapura já teriam arrecadado US$ 6,6 milhões",
+      "resumo": "Segundo o jornalista Richard Lewis, citado pela Dust2 Brasil, as vendas de stickers e do passe do Major de Singapura somam até agora US$ 6,6 milhões (cerca de R$ 37 milhões). Desse total, cerca de US$ 2,97 milhões caberiam a organizações e jogadores. Os números são parciais e não têm confirmação oficial da Valve ou da PGL.",
+      "tipo": "esports",
+      "escopo": "internacional",
+      "confiabilidade": "rumor",
+      "plataformas": [
+        "PC"
+      ],
+      "tags": [
+        "cs2",
+        "major",
+        "valve",
+        "pgl",
+        "receita"
+      ],
+      "dataFato": "2026-12-26",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "Dust2 Brasil",
+        "url": "https://www.dust2.com.br/noticias/81357/receita-com-itens-do-major-de-singapura-supera-r-37-milhoes-diz-jornalista",
+        "dominio": "dust2.com.br"
+      },
+      "fontesSecundarias": [],
+      "nota": 6.0,
+      "justificativa": "Dado relevante sobre a economia dos Majors, penalizado por depender de uma única apuração sem confirmação oficial.",
+      "pesquisador": "radar-esports"
+    },
+    {
+      "posicao": 8,
+      "slug": "melty-blood-type-lumina-supera-800-mil-unidades",
+      "titulo": "Melty Blood: Type Lumina ultrapassa 800 mil unidades",
+      "resumo": "O jogo de luta superou 800 mil unidades no mundo, somando remessas físicas e vendas digitais, ante 700 mil informadas em 16 de dezembro. A sequência, Melty Blood: Twi-Lumina, está prevista para 22 de abril de 2027.",
+      "tipo": "noticia",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": [
+        "PS4",
+        "Xbox One",
+        "Switch",
+        "PC"
+      ],
+      "tags": [
+        "melty-blood",
+        "vendas",
+        "jogo-de-luta"
+      ],
+      "dataFato": "2026-12-26",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/melty-blood-type-lumina-shipments-and-digital-sales-top-800000",
+        "dominio": "gematsu.com"
+      },
+      "fontesSecundarias": [
+        {
+          "nome": "Gaming Route",
+          "url": "https://gamingroute.com/gaming-news-today-december-26-2026",
+          "dominio": "gamingroute.com"
+        }
+      ],
+      "nota": 5.0,
+      "justificativa": "Marco comercial concreto, de interesse mais restrito ao público de jogos de luta.",
+      "pesquisador": "radar-empresas-internacionais"
+    },
+    {
+      "posicao": 9,
+      "slug": "street-paws-jogo-de-natal-brasileiro-de-graca",
+      "titulo": "Estúdio brasileiro lança de graça Street Paws, aventura com tema de Natal",
+      "resumo": "A ARA Game Studio disponibilizou gratuitamente Street Paws, uma aventura natalina curta e sem violência baseada no livro \"Timmy e a Noite de Natal com Animais\", da Ara Editora. O jogador alimenta animais de rua em Londres enquanto foge do padeiro.",
+      "tipo": "lancamento",
+      "escopo": "nacional",
+      "confiabilidade": "confirmado",
+      "plataformas": [
+        "PC",
+        "Mobile"
+      ],
+      "tags": [
+        "indie",
+        "brasil",
+        "jogo-gratis",
+        "natal"
+      ],
+      "dataFato": "2026-12-25",
+      "janelaEstendida": true,
+      "fonte": {
+        "nome": "Indie Brasilis",
+        "url": "https://indiebrasilis.com.br/?p=4143",
+        "dominio": "indiebrasilis.com.br"
+      },
+      "fontesSecundarias": [],
+      "nota": 4.5,
+      "justificativa": "Lançamento nacional gratuito, pequeno e com fonte única. Entra pela cota Brasil.",
+      "pesquisador": "radar-lancamentos-nacionais"
+    },
+    {
+      "posicao": 10,
+      "slug": "nuuvem-virada-promocao-de-ano-novo",
+      "titulo": "Nuuvem inicia a Virada, fase de Ano-Novo da promoção de fim de ano",
+      "resumo": "A programação da loja brasileira Nuuvem prevê a fase de Virada de 26 de dezembro a 4 de janeiro de 2027. A etapa tem cupom exclusivo, com uso sujeito às condições da campanha.",
+      "tipo": "noticia",
+      "escopo": "nacional",
+      "confiabilidade": "confirmado",
+      "plataformas": [
+        "PC"
+      ],
+      "tags": [
+        "nuuvem",
+        "promocao",
+        "brasil"
+      ],
+      "dataFato": "2026-12-26",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "Antihype",
+        "url": "https://antihype.com.br/c/games/nuuvem-ultima-fase-promocao-jogos-steam-95-desconto-cupom/",
+        "dominio": "antihype.com.br"
+      },
+      "fontesSecundarias": [
+        {
+          "nome": "Jornal dos Jogos",
+          "url": "https://newsletter.jornaldosjogos.com.br/p/promocao-nuuvem-fim-de-ano-cupons-e-indicacoes",
+          "dominio": "newsletter.jornaldosjogos.com.br"
+        }
+      ],
+      "nota": 4.0,
+      "justificativa": "Promoção de loja brasileira, de impacto limitado, incluída pela cota Brasil. Código e percentual do cupom foram omitidos porque a Adrenaline retornou erro 403 e as fontes abertas não os informam; a Adrenaline foi removida das fontes.",
+      "pesquisador": "radar-empresas-nacionais"
+    }
+  ],
+  "tambemNoRadar": [
+    {
+      "slug": "ex-jogador-de-cs-tomsku-morto-na-tailandia",
+      "titulo": "Ex-jogador de CS tomsku é morto a tiros na Tailândia",
+      "resumo": "O finlandês Roope \"tomsku\" Simpanen, de 32 anos, que passou pela ENCE, foi morto a tiros em Pattaya na madrugada de 25 de dezembro (horário local). Um homem de 35 anos admitiu o disparo e, segundo a Pley.gg, foi acusado de homicídio e crimes com arma de fogo.",
+      "tipo": "noticia",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": [],
+      "tags": [
+        "cs",
+        "ence",
+        "obituario"
+      ],
+      "dataFato": "2026-12-25",
+      "janelaEstendida": true,
+      "fonte": {
+        "nome": "Dust2 Brasil",
+        "url": "https://www.dust2.com.br/noticias/81345/ex-jogador-tomsku-e-assassinado-na-tailandia",
+        "dominio": "dust2.com.br"
+      },
+      "fontesSecundarias": [
+        {
+          "nome": "Pley.gg",
+          "url": "https://pley.gg/cs2/former-finnish-awper-tomsku-shot-dead-in-thailand/",
+          "dominio": "pley.gg"
+        }
+      ],
+      "nota": 5.5,
+      "justificativa": "Fato anterior ao início da janela pelo horário de Brasília, noticiado em 26/12. É um caso policial sobre um jogador já afastado da cena.",
+      "pesquisador": "radar-esports"
+    },
+    {
+      "slug": "pokemon-pokopia-segunda-parte-evento-de-fim-de-ano",
+      "titulo": "Pokémon Pokopia inicia a segunda parte do evento de fim de ano",
+      "resumo": "A segunda parte do Delibird's Gift Swap vai de 26 de dezembro a 10 de janeiro de 2027. Os jogadores trocam caixas de presente vermelhas por itens de festa de Ano-Novo.",
+      "tipo": "lancamento",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": [
+        "Switch 2"
+      ],
+      "tags": [
+        "pokemon",
+        "nintendo",
+        "evento"
+      ],
+      "dataFato": "2026-12-26",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "Nintendo Life",
+        "url": "https://www.nintendolife.com/guides/pokemon-pokopia-delibirds-gift-swap-event-guide",
+        "dominio": "nintendolife.com"
+      },
+      "fontesSecundarias": [
+        {
+          "nome": "Gaming Route",
+          "url": "https://gamingroute.com/gaming-news-today-december-26-2026",
+          "dominio": "gamingroute.com"
+        }
+      ],
+      "nota": 4.5,
+      "justificativa": "Atualização sazonal de um evento que já estava em curso.",
+      "pesquisador": "radar-lancamentos-internacionais"
+    },
+    {
+      "slug": "mpkbk-anuncia-cis-lan-2027",
+      "titulo": "MPKBK anuncia as quatro primeiras CIS LAN de 2027",
+      "resumo": "A MPKBK planeja oito edições da CIS LAN em 2027 e divulgou as datas das quatro primeiras, entre 24 de janeiro e 20 de março, na Rússia e em Belarus. As três primeiras têm premiação de US$ 40 mil cada, e a quarta, de US$ 100 mil.",
+      "tipo": "esports",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": [
+        "PC"
+      ],
+      "tags": [
+        "cs2",
+        "cis-lan",
+        "calendario"
+      ],
+      "dataFato": "2026-12-26",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "Dust2 Brasil",
+        "url": "https://www.dust2.com.br/noticias/81342/mpkbk-anuncia-quatro-edicoes-da-cis-lan-para-2027",
+        "dominio": "dust2.com.br"
+      },
+      "fontesSecundarias": [],
+      "nota": 3.5,
+      "justificativa": "Calendário regional com pouco interesse para o público brasileiro.",
+      "pesquisador": "radar-esports"
+    },
+    {
+      "slug": "entergram-anuncia-even-the-student-council-has-its-holes",
+      "titulo": "Entergram anuncia Even the Student Council Has Its Holes! para consoles",
+      "resumo": "A Entergram anunciou o jogo Even the Student Council Has Its Holes! para consoles. Plataformas específicas e data de lançamento não foram divulgadas.",
+      "tipo": "lancamento",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": [],
+      "tags": [
+        "entergram",
+        "anuncio"
+      ],
+      "dataFato": "2026-12-26",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/entergram-announces-even-the-student-council-has-its-holes-game-for-consoles",
+        "dominio": "gematsu.com"
+      },
+      "fontesSecundarias": [],
+      "nota": 2.5,
+      "justificativa": "Anúncio de nicho e com poucas informações.",
+      "pesquisador": "radar-lancamentos-internacionais"
+    },
+    {
+      "slug": "titan-esports-club-vence-4am-lcq-china-six-invitational",
+      "titulo": "Titan Esports Club vence a 4AM no classificatório chinês para o Six Invitational 2027",
+      "resumo": "A Titan Esports Club venceu a Four Angry Men por 2 a 0 na primeira rodada da chave inferior do Last Chance Qualifier da China de Rainbow Six.",
+      "tipo": "esports",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": [
+        "PC"
+      ],
+      "tags": [
+        "rainbow-six",
+        "six-invitational",
+        "china"
+      ],
+      "dataFato": "2026-12-26",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "Esports News UK",
+        "url": "https://esports-news.co.uk/2026/12/26/titan-esports-club-sweep-4am-to-snap-losing-run-at-six-invitational-china-lcq/",
+        "dominio": "esports-news.co.uk"
+      },
+      "fontesSecundarias": [],
+      "nota": 2.5,
+      "justificativa": "Resultado intermediário de um classificatório regional, sem times brasileiros.",
+      "pesquisador": "radar-esports"
+    }
+  ],
+  "descartados": [
+    {
+      "titulo": "School Days Remaster tem lançamento marcado para o Natal com tradução oficial em PT-BR",
+      "motivo": "Matérias de 23/12 e lançamento marcado para 25/12, antes do início da janela; não há confirmação de que o jogo saiu na data."
+    }
+  ]
+}
