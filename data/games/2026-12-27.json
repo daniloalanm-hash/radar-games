@@ -1,0 +1,397 @@
+{
+  "categoria": "games",
+  "data": "2026-12-27",
+  "geradoEm": "2026-12-27T21:00:00-03:00",
+  "janela": {
+    "inicio": "2026-12-26T21:00:00-03:00",
+    "fim": "2026-12-27T21:00:00-03:00"
+  },
+  "observacao": null,
+  "itens": [
+    {
+      "posicao": 1,
+      "slug": "fortnite-crossover-senhor-dos-aneis-sauron",
+      "titulo": "Fortnite recebe crossover com O Senhor dos Anéis e terá Sauron como chefe",
+      "resumo": "Itens de Gandalf, Aragorn, Legolas, Sauron e Gollum chegaram à loja do Fortnite às 21h de 27 de dezembro (horário de Brasília) e ficam disponíveis até 10 de janeiro de 2027. A partir de 31 de dezembro, os jogadores poderão enfrentar Sauron como chefe e, ao derrotá-lo, ganhar o Um Anel.",
+      "tipo": "noticia",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": [],
+      "tags": ["fortnite", "epic-games", "senhor-dos-aneis", "crossover"],
+      "dataFato": "2026-12-27",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "Nintendo Life",
+        "url": "https://www.nintendolife.com/news/2026/12/the-lord-of-the-rings-journeys-into-fortnites-next-update",
+        "dominio": "nintendolife.com"
+      },
+      "fontesSecundarias": [
+        {
+          "nome": "Gaming Route",
+          "url": "https://gamingroute.com/fortnite-lord-of-the-rings/",
+          "dominio": "gamingroute.com"
+        }
+      ],
+      "nota": 8.3,
+      "justificativa": "Franquia de grande apelo em um dos jogos mais populares do mundo, com itens já na loja e evento marcado.",
+      "pesquisador": "radar-empresas-internacionais"
+    },
+    {
+      "posicao": 2,
+      "slug": "spirit-promove-syph0-no-lugar-de-zont1x",
+      "titulo": "Spirit promove syph0 ao elenco principal no lugar de zont1x",
+      "resumo": "A Spirit promoveu o cazaque Daniel \"syph0\" Ageyev, de 18 anos, que volta de empréstimo à Nemiga e ocupa a vaga de Myroslav \"zont1x\" Plakhotia. O elenco de 2027 fica com donk, sh1ro, magixx, tN1R e syph0, com hally como treinador. A estreia prevista é na PGL Bucharest 2027, de 17 a 24 de janeiro.",
+      "tipo": "esports",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PC"],
+      "tags": ["cs2", "spirit", "line-up"],
+      "dataFato": "2026-12-27",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "HLTV",
+        "url": "https://www.hltv.org/news/46316/syph0-promoted-to-main-spirit-roster",
+        "dominio": "hltv.org"
+      },
+      "fontesSecundarias": [
+        {
+          "nome": "Dust2 Brasil",
+          "url": "https://www.dust2.com.br/noticias/81361/spirit-anuncia-contratacao-de-syph0",
+          "dominio": "dust2.com.br"
+        }
+      ],
+      "nota": 7.8,
+      "justificativa": "Mudança de elenco confirmada em uma das principais equipes de CS2 do mundo.",
+      "pesquisador": "radar-esports"
+    },
+    {
+      "posicao": 3,
+      "slug": "gaules-finalista-streamer-do-ano-hltv-awards-2026",
+      "titulo": "Gaules é finalista de Streamer do Ano no HLTV Awards 2026",
+      "resumo": "Alexandre \"Gaules\" disputa o prêmio de Streamer do Ano com fl0m e ohnePixel, em categoria decidida pelo voto da comunidade. A cerimônia do HLTV Awards será em 9 de janeiro de 2027, em Belgrado.",
+      "tipo": "esports",
+      "escopo": "nacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PC"],
+      "tags": ["cs2", "gaules", "hltv-awards", "streaming"],
+      "dataFato": "2026-12-27",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "HLTV",
+        "url": "https://www.hltv.org/news/46314/hltv-awards-2026-community-award-finalists-revealed",
+        "dominio": "hltv.org"
+      },
+      "fontesSecundarias": [
+        {
+          "nome": "Dust2 Brasil",
+          "url": "https://www.dust2.com.br/noticias/81368/gaules-e-finalista-na-categoria-streamer-do-ano-do-hltv-awards",
+          "dominio": "dust2.com.br"
+        }
+      ],
+      "nota": 7.2,
+      "justificativa": "Forte apelo para o público brasileiro, com anúncio do dia e votação da comunidade.",
+      "pesquisador": "radar-esports"
+    },
+    {
+      "posicao": 4,
+      "slug": "steamworks-nova-verificacao-de-identidade-sumsub",
+      "titulo": "Valve muda verificação de identidade no Steamworks, e desenvolvedores relatam aprovação em minutos",
+      "resumo": "A Valve avisou desenvolvedores sobre um novo fluxo de verificação de identidade no Steamworks, operado pela empresa Sumsub. Há relatos de aprovação em cerca de cinco minutos, contra esperas anteriores de até 45 dias ou mais, números que não são oficiais da Valve. A taxa de US$ 100 por produto e a espera de 21 dias antes do lançamento não mudaram.",
+      "tipo": "noticia",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PC"],
+      "tags": ["valve", "steam", "desenvolvedores"],
+      "dataFato": "2026-12-25",
+      "janelaEstendida": true,
+      "fonte": {
+        "nome": "Business Upturn",
+        "url": "https://businessupturn.com/technology/valve-moves-steamworks-identity-checks-to-sumsub-as-developers-report-five-minute-approvals/",
+        "dominio": "businessupturn.com"
+      },
+      "fontesSecundarias": [
+        {
+          "nome": "TheGamer",
+          "url": "https://www.thegamer.com/steam-5-minute-verification-new-devs-2027-even-more-ai-slop/",
+          "dominio": "thegamer.com"
+        }
+      ],
+      "nota": 7.0,
+      "justificativa": "Mudança relevante para quem publica no Steam, repercutida em 27/12. O aviso é de 25/12 nos EUA, por isso a janela estendida.",
+      "pesquisador": "radar-empresas-internacionais"
+    },
+    {
+      "posicao": 5,
+      "slug": "epic-games-store-monument-valley-3-gratis",
+      "titulo": "Epic Games Store libera Monument Valley 3 de graça por 24 horas",
+      "resumo": "Monument Valley 3, da ustwo games, é um dos jogos diários gratuitos da promoção de fim de ano da Epic Games Store. O resgate vai até as 13h (horário de Brasília) de 28 de dezembro, e o jogo resgatado fica na conta.",
+      "tipo": "noticia",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PC"],
+      "tags": ["epic-games-store", "jogo-gratis", "monument-valley"],
+      "dataFato": "2026-12-27",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "Flow Games",
+        "url": "https://flowgames.gg/epic-games-store-libera-o-seu-11o-jogo-natal-gratis/",
+        "dominio": "flowgames.gg"
+      },
+      "fontesSecundarias": [
+        {
+          "nome": "Notebookcheck",
+          "url": "https://www.notebookcheck.net/Cozy-atmospheric-puzzler-stars-as-post-Christmas-Epic-Games-Store-mystery-free-game.1489465.0.html",
+          "dominio": "notebookcheck.net"
+        }
+      ],
+      "nota": 6.8,
+      "justificativa": "Serviço útil e imediato ao leitor, com prazo curto. As fontes divergem sobre a ordem do jogo na promoção (11º ou 12º), por isso o número foi omitido.",
+      "pesquisador": "radar-lancamentos-nacionais"
+    },
+    {
+      "posicao": 6,
+      "slug": "dez-mil-roguelike-brasileiro-pc-2027",
+      "titulo": "Dez Mil, roguelike brasileiro, é previsto para PC em 2027 com dublagem em português",
+      "resumo": "Desenvolvido por Saint Frog e Coletivo Brejo, o roguelike de ação Dez Mil está previsto para Windows e SteamOS/Linux em 2027, com interface, legendas e dublagem em português do Brasil. O jogador controla a Irmã Elena e pode recrutar prisioneiros, inimigos derrotados e criaturas selvagens. Ainda não há data exata, preço ou demo.",
+      "tipo": "noticia",
+      "escopo": "nacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PC"],
+      "tags": ["indie", "jogo-brasileiro", "roguelike", "dublagem"],
+      "dataFato": "2026-12-26",
+      "janelaEstendida": true,
+      "fonte": {
+        "nome": "Critical Hits",
+        "url": "https://criticalhits.com.br/games/dez-mil-chega-ao-pc-em-2027-com-dublagem-em-portugues/",
+        "dominio": "criticalhits.com.br"
+      },
+      "fontesSecundarias": [
+        {
+          "nome": "GameHall",
+          "url": "https://gamehall.com.br/dez-mil-roguelike-portugues-steam-2027/",
+          "dominio": "gamehall.com.br"
+        },
+        {
+          "nome": "Steam",
+          "url": "https://store.steampowered.com/app/5764910/Dez_Mil_10000/?l=brazilian",
+          "dominio": "store.steampowered.com"
+        }
+      ],
+      "nota": 6.7,
+      "justificativa": "Jogo nacional com dublagem em português, confirmado pela página da loja e por dois veículos.",
+      "pesquisador": "radar-lancamentos-nacionais"
+    },
+    {
+      "posicao": 7,
+      "slug": "vrchat-recorde-jogadores-simultaneos-steam",
+      "titulo": "VRChat bate recorde de jogadores simultâneos no Steam",
+      "resumo": "O VRChat atingiu 89.979 jogadores simultâneos no Steam em 26 de dezembro, o maior pico da sua história na plataforma, segundo dados do SteamDB. O recorde veio durante as festas de fim de ano, quase uma década após o lançamento.",
+      "tipo": "noticia",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PC"],
+      "tags": ["vrchat", "steam", "realidade-virtual", "recorde"],
+      "dataFato": "2026-12-26",
+      "janelaEstendida": true,
+      "fonte": {
+        "nome": "PC Gamer",
+        "url": "https://www.pcgamer.com/games/vr/vrchat-hits-a-new-all-time-concurrent-player-count-peak-on-steam-for-the-holidays-nearly-a-decade-after-release/",
+        "dominio": "pcgamer.com"
+      },
+      "fontesSecundarias": [
+        {
+          "nome": "Gaming Route",
+          "url": "https://gamingroute.com/gaming-news-today-december-27-2026/",
+          "dominio": "gamingroute.com"
+        }
+      ],
+      "nota": 6.0,
+      "justificativa": "Marco concreto e noticiado no dia, mas de um título de nicho.",
+      "pesquisador": "radar-empresas-internacionais"
+    },
+    {
+      "posicao": 8,
+      "slug": "kscerato-lider-de-clutches-em-2026",
+      "titulo": "KSCERATO termina 2026 como o jogador com mais clutches vencidos",
+      "resumo": "KSCERATO, da FURIA, venceu 83 clutches em 87 partidas de eventos que contam para o MVP, segundo dados da HLTV citados pela Dust2 Brasil. ZywOo aparece em segundo, com 81, e yuurih, também da FURIA, em quarto, com 69.",
+      "tipo": "esports",
+      "escopo": "nacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PC"],
+      "tags": ["cs2", "furia", "kscerato", "estatisticas"],
+      "dataFato": "2026-12-27",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "Dust2 Brasil",
+        "url": "https://www.dust2.com.br/noticias/81365/kscerato-foi-jogador-com-mais-clutches-vencidos-em-2026",
+        "dominio": "dust2.com.br"
+      },
+      "fontesSecundarias": [],
+      "nota": 5.8,
+      "justificativa": "Destaque brasileiro com data conferida na página, mas é um levantamento estatístico.",
+      "pesquisador": "radar-esports"
+    },
+    {
+      "posicao": 9,
+      "slug": "ever-fables-anunciado-consoles-e-pc",
+      "titulo": "Estúdio vietnamita anuncia Ever Fables para PS5, Xbox Series, Switch 2 e PC",
+      "resumo": "O estúdio independente NorthStar Games, de Ho Chi Minh, anunciou Ever Fables, uma aventura de conto de fadas sombrio em que uma garota atravessa um reino de sombras para libertar animais. A data de lançamento não foi informada.",
+      "tipo": "lancamento",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PS5", "Xbox Series", "Switch 2", "PC"],
+      "tags": ["indie", "anuncio", "aventura"],
+      "dataFato": "2026-12-27",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/dark-fairy-tale-adventure-game-ever-fables-announced-for-ps5-xbox-series-switch-2-and-pc",
+        "dominio": "gematsu.com"
+      },
+      "fontesSecundarias": [],
+      "nota": 4.9,
+      "justificativa": "Anúncio inédito e multiplataforma, mas de estúdio pouco conhecido e sem data.",
+      "pesquisador": "radar-lancamentos-internacionais"
+    },
+    {
+      "posicao": 10,
+      "slug": "sonic-racing-crossworlds-nono-personagem-gratis-ano-2",
+      "titulo": "Página no Steam sugere nono personagem grátis no Ano 2 de Sonic Racing: CrossWorlds",
+      "resumo": "A página do jogo no Steam passou a indicar nove personagens grátis para o Ano 2, um a mais que os oito anunciados pela Sega. A empresa não confirmou a mudança nem identificou o nono personagem.",
+      "tipo": "rumor",
+      "escopo": "internacional",
+      "confiabilidade": "rumor",
+      "plataformas": ["PC"],
+      "tags": ["sega", "sonic", "dlc"],
+      "dataFato": "2026-12-27",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "My Nintendo News",
+        "url": "https://mynintendonews.com/2026/12/27/sonic-racing-crossworlds-year-2-getting-9-free-characters-instead-of-8-according-to-steam/",
+        "dominio": "mynintendonews.com"
+      },
+      "fontesSecundarias": [
+        {
+          "nome": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/sonic-racing-crossworlds-year-two-might-be-getting-more-free-characters-than-expected",
+          "dominio": "nintendolife.com"
+        }
+      ],
+      "nota": 4.5,
+      "justificativa": "Novidade sobre um jogo conhecido, mas baseada apenas na listagem da loja, por isso penalizada como rumor.",
+      "pesquisador": "radar-lancamentos-internacionais"
+    }
+  ],
+  "tambemNoRadar": [
+    {
+      "slug": "wicadia-16-melhor-jogador-de-cs2-de-2026",
+      "titulo": "Wicadia é eleito o 16º melhor jogador de CS2 de 2026 pela HLTV",
+      "resumo": "Ali \"Wicadia\" Haydar Yalçın, da Aurora, ficou em 16º no Top 20 da HLTV em sua primeira aparição na lista. Ele somou quatro prêmios EVP na temporada e teve rating 1,10.",
+      "tipo": "esports",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PC"],
+      "tags": ["cs2", "aurora", "hltv-awards"],
+      "dataFato": "2026-12-27",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "HLTV",
+        "url": "https://www.hltv.org/news/46318/top-20-players-of-2026-wicadia-16",
+        "dominio": "hltv.org"
+      },
+      "fontesSecundarias": [],
+      "nota": 4.4,
+      "justificativa": "Parte de uma série diária de premiação, com interesse limitado no Brasil e tema próximo ao item sobre o HLTV Awards.",
+      "pesquisador": "radar-esports"
+    },
+    {
+      "slug": "bringer-alpha-tecnico-android-janeiro-2027",
+      "titulo": "Bringer abre inscrições para alpha técnico no Android em janeiro de 2027",
+      "resumo": "A YHKT Entertainment abriu inscrições para um alpha técnico de Bringer, RPG de ação feito na Unreal Engine 5. O teste em Android começa em janeiro de 2027.",
+      "tipo": "noticia",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["Mobile"],
+      "tags": ["mobile", "alpha", "rpg"],
+      "dataFato": "2026-12-27",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/bringer-mobile-tech-alpha-for-android-set-for-january-2027",
+        "dominio": "gematsu.com"
+      },
+      "fontesSecundarias": [
+        {
+          "nome": "Gaming Route",
+          "url": "https://gamingroute.com/gaming-news-today-december-27-2026/",
+          "dominio": "gamingroute.com"
+        }
+      ],
+      "nota": 3.2,
+      "justificativa": "Teste técnico de um título pouco conhecido, de baixo alcance.",
+      "pesquisador": "radar-lancamentos-internacionais"
+    },
+    {
+      "slug": "nintendo-music-trilha-de-nintendo-land",
+      "titulo": "Nintendo Music adiciona a trilha sonora de Nintendo Land",
+      "resumo": "O aplicativo Nintendo Music recebeu a trilha de Nintendo Land, do Wii U, com 208 faixas e 5 horas e 12 minutos de duração. O acesso exige assinatura do Nintendo Switch Online.",
+      "tipo": "lancamento",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["Mobile"],
+      "tags": ["nintendo", "trilha-sonora", "nintendo-switch-online"],
+      "dataFato": "2026-12-26",
+      "janelaEstendida": true,
+      "fonte": {
+        "nome": "Nintendo Life",
+        "url": "https://www.nintendolife.com/news/2026/12/nintendo-music-celebrates-the-holiday-season-with-a-wii-u-soundtrack",
+        "dominio": "nintendolife.com"
+      },
+      "fontesSecundarias": [
+        {
+          "nome": "Gaming Route",
+          "url": "https://gamingroute.com/gaming-news-today-december-27-2026/",
+          "dominio": "gamingroute.com"
+        }
+      ],
+      "nota": 3.0,
+      "justificativa": "Atualização pequena de um serviço de assinatura. A data exata não aparece na fonte principal.",
+      "pesquisador": "radar-lancamentos-internacionais"
+    },
+    {
+      "slug": "trace-esports-vence-leviatan-lcq-china-six-invitational",
+      "titulo": "Trace Esports vence Leviatán no qualificatório chinês do Six Invitational 2027",
+      "resumo": "A Trace Esports venceu o Leviatán por 2 a 0 na semifinal da chave superior do China Last Chance Qualifier de Rainbow Six Siege. O qualificatório vai até 10 de janeiro de 2027.",
+      "tipo": "esports",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": [],
+      "tags": ["rainbow-six", "six-invitational", "leviatan"],
+      "dataFato": "2026-12-27",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "Esports News UK",
+        "url": "https://esports-news.co.uk/2026/12/27/trace-esports-sweep-leviatan-in-china-lcq-upper-bracket-semi-final/",
+        "dominio": "esports-news.co.uk"
+      },
+      "fontesSecundarias": [],
+      "nota": 2.8,
+      "justificativa": "Resultado intermediário de um qualificatório regional.",
+      "pesquisador": "radar-esports"
+    }
+  ],
+  "descartados": [
+    {
+      "titulo": "Nuuvem inicia a fase Virada Gamer da promoção de fim de ano",
+      "motivo": "Fase já programada no anúncio de 17/12, fora da janela; a fonte principal é essa matéria antiga e não há fato novo confirmado."
+    },
+    {
+      "titulo": "Epic Games Store libera Monument Valley 3 de graça (versão do radar-lancamentos-internacionais)",
+      "motivo": "Duplicata, unificada no item 5. Os links do X e do ShiftDelete não foram conferidos e ficaram de fora."
+    },
+    {
+      "titulo": "NorthStar Games anuncia Ever Fables (versão do radar-empresas-internacionais)",
+      "motivo": "Duplicata, unificada no item 9."
+    }
+  ]
+}
