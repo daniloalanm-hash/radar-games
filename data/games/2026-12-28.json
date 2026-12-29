@@ -1,0 +1,391 @@
+{
+  "categoria": "games",
+  "data": "2026-12-28",
+  "geradoEm": "2026-12-28T21:00:00-03:00",
+  "janela": {
+    "inicio": "2026-12-27T21:00:00-03:00",
+    "fim": "2026-12-28T21:00:00-03:00"
+  },
+  "observacao": null,
+  "itens": [
+    {
+      "posicao": 1,
+      "slug": "sony-politica-de-privacidade-playstation-treinamento-de-ia",
+      "titulo": "Sony avisa usuários de PlayStation que dados pessoais podem ser usados para treinar IA",
+      "resumo": "A Sony começou a enviar por e-mail uma atualização da Política de Privacidade do PlayStation que permite usar informações pessoais para desenvolver e treinar modelos de IA. A versão vale desde 29 de setembro de 2026 e não traz opção específica para recusar esse uso. A empresa não informou quais dados serão usados no treinamento.",
+      "tipo": "noticia",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PS5", "PS4", "PC"],
+      "tags": ["sony", "playstation", "privacidade", "inteligencia-artificial"],
+      "dataFato": "2026-12-26",
+      "janelaEstendida": true,
+      "fonte": {
+        "nome": "Gizmodo",
+        "url": "https://gizmodo.com/sony-playstation-ai-training-personal-information-2000857342",
+        "dominio": "gizmodo.com"
+      },
+      "fontesSecundarias": [
+        {
+          "nome": "Notebookcheck",
+          "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+          "dominio": "notebookcheck.net"
+        }
+      ],
+      "nota": 9.0,
+      "justificativa": "Maior impacto do dia: privacidade e IA afetando toda a base PlayStation, inclusive no Brasil. Os e-mails começaram pouco antes da janela e a repercussão seguiu em 28/12.",
+      "pesquisador": "radar-empresas-internacionais"
+    },
+    {
+      "posicao": 2,
+      "slug": "furia-termina-2026-como-nona-organizacao-de-esports-mais-assistida",
+      "titulo": "FURIA termina 2026 como a 9ª organização de esports mais assistida do mundo",
+      "resumo": "Segundo a Esports Charts, a FURIA somou 148 milhões de horas assistidas em 2026, alta de 62,65% sobre 2025, em contagem que exclui battle royale e plataformas chinesas. O elenco de CS responde por quase 75% desse total. A Vitality lidera o ranking, com 208 milhões de horas.",
+      "tipo": "noticia",
+      "escopo": "nacional",
+      "confiabilidade": "confirmado",
+      "plataformas": [],
+      "tags": ["furia", "esports", "audiencia"],
+      "dataFato": "2026-12-28",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "Dust2 Brasil",
+        "url": "https://www.dust2.com.br/noticias/81386/vitality-lidera-audiencia-de-esports-em-2026-furia-fica-em-9",
+        "dominio": "dust2.com.br"
+      },
+      "fontesSecundarias": [],
+      "nota": 7.3,
+      "justificativa": "Dado concreto e do dia sobre o alcance de uma organização brasileira.",
+      "pesquisador": "radar-esports"
+    },
+    {
+      "posicao": 3,
+      "slug": "alien-isolation-de-graca-na-epic-games-store",
+      "titulo": "Alien: Isolation fica de graça na Epic Games Store até as 13h de 29 de dezembro",
+      "resumo": "A Epic Games Store liberou o resgate gratuito de Alien: Isolation até as 13h (horário de Brasília) de 29 de dezembro. O jogo tem áudio e textos em português do Brasil, e o preço cheio no Steam é de R$ 179.",
+      "tipo": "noticia",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PC"],
+      "tags": ["epic-games-store", "jogo-gratis", "alien-isolation"],
+      "dataFato": "2026-12-28",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "Flow Games",
+        "url": "https://flowgames.gg/alien-isolation-e-o-12o-jogo-gratis-de-natal-da-epic/",
+        "dominio": "flowgames.gg"
+      },
+      "fontesSecundarias": [
+        {
+          "nome": "Gamers & Games",
+          "url": "https://www.gamersegames.com.br/2026/12/28/alien-isolation-esta-de-graca-na-epic-games-store-ate-as-13h-de-29-de-dezembro/",
+          "dominio": "gamersegames.com.br"
+        }
+      ],
+      "nota": 7.1,
+      "justificativa": "Utilidade imediata para o público brasileiro, mas com prazo curto.",
+      "pesquisador": "radar-lancamentos-nacionais"
+    },
+    {
+      "posicao": 4,
+      "slug": "furia-e-legacy-confirmadas-na-pgl-lodz-2027",
+      "titulo": "FURIA e Legacy estão entre os 14 primeiros times confirmados na PGL Lodz 2027",
+      "resumo": "A PGL anunciou os 14 primeiros times do torneio de CS2 em Lodz, na Polônia, marcado para março de 2027, com FURIA e Legacy na lista ao lado de Vitality, NAVI, G2, Falcons e outros. A premiação é de US$ 1 milhão. As vagas restantes saem de uma seletiva fechada europeia.",
+      "tipo": "esports",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PC"],
+      "tags": ["cs2", "pgl", "furia", "legacy"],
+      "dataFato": "2026-12-28",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "Dust2 Brasil",
+        "url": "https://www.dust2.com.br/noticias/81379/dupla-brasileira-e-confirmada-na-pgl-lodz",
+        "dominio": "dust2.com.br"
+      },
+      "fontesSecundarias": [],
+      "nota": 7.0,
+      "justificativa": "Anúncio do dia com duas equipes brasileiras. As datas exatas foram omitidas porque há divergência entre fontes.",
+      "pesquisador": "radar-esports"
+    },
+    {
+      "posicao": 5,
+      "slug": "coldzera-indica-que-dificilmente-voltara-a-competir-no-cs",
+      "titulo": "coldzera diz ter recusado propostas e indica que dificilmente voltará a competir no CS",
+      "resumo": "Em live, Marcelo \"coldzera\" David disse ter recusado propostas da Europa, da América do Norte e do Brasil, incluindo uma do time de Stewie2k em meados de 2026. Ele afirmou que ganha consideravelmente mais com streaming e que decidiu parar depois de a ODDIK não se classificar para o Major.",
+      "tipo": "noticia",
+      "escopo": "nacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PC"],
+      "tags": ["coldzera", "cs2", "esports"],
+      "dataFato": "2026-12-28",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "Dust2 Brasil",
+        "url": "https://www.dust2.com.br/noticias/81382/coldzera-diz-ter-recusado-propostas-de-3-regioes-e-revela-quando-decidiu-parar-com-o-cs",
+        "dominio": "dust2.com.br"
+      },
+      "fontesSecundarias": [],
+      "nota": 6.8,
+      "justificativa": "Forte apelo para o público brasileiro, mas é declaração em live, sem anúncio formal de aposentadoria.",
+      "pesquisador": "radar-esports"
+    },
+    {
+      "posicao": 6,
+      "slug": "niko-15-no-top-20-da-hltv-de-2026",
+      "titulo": "NiKo é o 15º no Top 20 da HLTV de 2026 e chega a 11 aparições seguidas",
+      "resumo": "A HLTV colocou Nikola \"NiKo\" Kovač na 15ª posição entre os melhores jogadores de 2026, sua 11ª presença consecutiva na lista. A temporada teve rating 1.11 e o título do IEM Cologne Major, o primeiro Major da carreira. O brasileiro latto aparece em 17º.",
+      "tipo": "esports",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PC"],
+      "tags": ["cs2", "hltv", "niko", "latto"],
+      "dataFato": "2026-12-28",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "Dust2 Brasil",
+        "url": "https://www.dust2.com.br/noticias/81384/niko-faz-11-aparicao-seguida-no-top-20-da-hltv",
+        "dominio": "dust2.com.br"
+      },
+      "fontesSecundarias": [],
+      "nota": 6.6,
+      "justificativa": "Marco de carreira de um nome muito popular do CS.",
+      "pesquisador": "radar-esports"
+    },
+    {
+      "posicao": 7,
+      "slug": "tres-jogos-da-ea-vao-sair-do-game-pass-ultimate-em-2027",
+      "titulo": "Três jogos da EA têm saída prevista do Game Pass Ultimate no início de 2027",
+      "resumo": "Segundo o Pure Xbox, com base na página de atualizações de serviço da EA, Sea of Solitude sai em 15 de fevereiro e Madden NFL 25 em 16 de março de 2027. College Football 25 também sai, mas há duas datas informadas, 14 de janeiro e 5 de maio, e o site recomenda considerar a de janeiro.",
+      "tipo": "noticia",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["Xbox Series"],
+      "tags": ["ea", "game-pass", "xbox", "assinatura"],
+      "dataFato": "2026-12-28",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "Pure Xbox",
+        "url": "https://www.purexbox.com/news/2026/12/three-ea-games-are-leaving-xbox-game-pass-ultimate-in-early-2027",
+        "dominio": "purexbox.com"
+      },
+      "fontesSecundarias": [],
+      "nota": 6.3,
+      "justificativa": "Afeta assinantes, mas há conflito em uma das datas.",
+      "pesquisador": "radar-lancamentos-internacionais"
+    },
+    {
+      "posicao": 8,
+      "slug": "warhounds-reduz-download-no-xbox-de-100gb-para-18gb",
+      "titulo": "Atualização de Warhounds reduz download no Xbox de cerca de 100 GB para 18 GB",
+      "resumo": "A nova versão de Warhounds para Xbox Series X|S reduz o download de cerca de 100 GB para 18 GB. Segundo o estúdio, uma configuração de build inflava o tamanho e o uso de memória, contribuindo para travamentos após o lançamento em 23 de dezembro, e não houve remoção de conteúdo nem redução gráfica.",
+      "tipo": "noticia",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["Xbox Series"],
+      "tags": ["warhounds", "atualizacao", "xbox"],
+      "dataFato": "2026-12-28",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "Pure Xbox",
+        "url": "https://www.purexbox.com/news/2026/12/warhounds-dev-cuts-xbox-version-from-100gb-to-18gb-in-major-christmas-update",
+        "dominio": "purexbox.com"
+      },
+      "fontesSecundarias": [
+        {
+          "nome": "Gaming Route",
+          "url": "https://gamingroute.com/gaming-news-today-december-28-2026/",
+          "dominio": "gamingroute.com"
+        }
+      ],
+      "nota": 5.9,
+      "justificativa": "Correção com efeito concreto para os jogadores, em um título de porte médio.",
+      "pesquisador": "radar-lancamentos-internacionais"
+    },
+    {
+      "posicao": 9,
+      "slug": "pm-studios-convenceu-parceiros-a-evitar-game-key-cards",
+      "titulo": "PM Studios diz ter convencido parceiros a não usar Game-Key Cards no Switch 2",
+      "resumo": "Michael Yum, CEO da PM Studios, disse ao Nintendo Everything que a empresa nunca considerou usar Game-Key Cards e que convenceu vários parceiros a evitar o formato. Ele admitiu que alguns títulos ainda podem sair assim em regiões onde a empresa não controla a decisão.",
+      "tipo": "noticia",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["Switch 2"],
+      "tags": ["pm-studios", "nintendo", "midia-fisica"],
+      "dataFato": "2026-12-28",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "Nintendo Life",
+        "url": "https://www.nintendolife.com/news/2026/12/switch-2-game-publisher-pm-studios-says-its-convinced-a-lot-of-its-partners-to-avoid-game-key-cards",
+        "dominio": "nintendolife.com"
+      },
+      "fontesSecundarias": [],
+      "nota": 5.3,
+      "justificativa": "Toca no debate sobre mídia física, mas é declaração em entrevista.",
+      "pesquisador": "radar-empresas-internacionais"
+    },
+    {
+      "posicao": 10,
+      "slug": "caorreria-jogo-brasileiro-de-corrida-de-cachorros-em-beta-aberto",
+      "titulo": "Cãorreria, jogo brasileiro de corrida de cachorros em 3D, está em beta aberto no navegador",
+      "resumo": "O Cãorreria pode ser jogado de graça no navegador, em celular e computador, sem download nem conta obrigatória. O modo Copa Maluca reúne até 8 jogadores em três corridas, com robôs nas vagas livres, e o jogo não tem chat, anúncios nem compras com dinheiro real.",
+      "tipo": "lancamento",
+      "escopo": "nacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PC", "Mobile"],
+      "tags": ["indie", "brasil", "beta", "navegador"],
+      "dataFato": "2026-12-28",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "Drops de Jogos",
+        "url": "https://dropsdejogos.uai.com.br/noticias/indie/caorreria-jogo-brasileiro-de-corrida-de-cachorros-em-3d-direto-no-navegador/",
+        "dominio": "dropsdejogos.uai.com.br"
+      },
+      "fontesSecundarias": [
+        {
+          "nome": "Cãorreria (site oficial)",
+          "url": "https://caorreria.app/conheca",
+          "dominio": "caorreria.app"
+        }
+      ],
+      "nota": 4.3,
+      "justificativa": "Terceiro item nacional da cota: produto brasileiro jogável e confirmado no site oficial, mas de porte pequeno. A data é a da publicação da matéria.",
+      "pesquisador": "radar-lancamentos-nacionais"
+    }
+  ],
+  "tambemNoRadar": [
+    {
+      "slug": "kit-de-marvel-rivals-para-switch-2-aparece-em-lojas",
+      "titulo": "Kit temático de Marvel Rivals para Switch 2 aparece em lojas e sugere versão próxima",
+      "resumo": "Um kit de acessórios de Marvel Rivals para Switch 2, da fabricante Flytech, teria aparecido em lojas físicas e online. A NetEase não anunciou data para o jogo no console.",
+      "tipo": "rumor",
+      "escopo": "internacional",
+      "confiabilidade": "rumor",
+      "plataformas": ["Switch 2"],
+      "tags": ["marvel-rivals", "netease", "rumor"],
+      "dataFato": "2026-12-27",
+      "janelaEstendida": true,
+      "fonte": {
+        "nome": "Nintendo Life",
+        "url": "https://www.nintendolife.com/news/2026/12/marvel-rivals-switch-2-accessory-pack-supposedly-spotted-in-stores",
+        "dominio": "nintendolife.com"
+      },
+      "fontesSecundarias": [],
+      "nota": 4.8,
+      "justificativa": "Penalizado por ser rumor: o acessório não confirma data de lançamento.",
+      "pesquisador": "radar-empresas-internacionais"
+    },
+    {
+      "slug": "fate-extra-record-ganha-trailer-das-arenas",
+      "titulo": "Fate/EXTRA Record ganha trailer das arenas antes do lançamento em 28 de janeiro",
+      "resumo": "Um novo trailer apresenta as arenas de Fate/EXTRA Record. O jogo tem lançamento mundial marcado para 28 de janeiro de 2027 e já conta com uma demo.",
+      "tipo": "noticia",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PS5", "PS4", "Switch 2", "Switch", "PC"],
+      "tags": ["fate", "type-moon", "trailer"],
+      "dataFato": "2026-12-28",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/fate-extra-record-arenas-trailer",
+        "dominio": "gematsu.com"
+      },
+      "fontesSecundarias": [],
+      "nota": 4.2,
+      "justificativa": "Trailer sem data nova, de interesse sobretudo para fãs da franquia.",
+      "pesquisador": "radar-lancamentos-internacionais"
+    },
+    {
+      "slug": "the-end-of-history-sai-do-acesso-antecipado-em-11-de-janeiro",
+      "titulo": "The End of History sai do acesso antecipado em 11 de janeiro e chega a consoles",
+      "resumo": "O RPG de estratégia da Tatamibeya, publicado pela WorldMap, terá a versão 1.0 em 11 de janeiro de 2027 para PC, PS5 e Xbox Series X|S. O jogo está em acesso antecipado no Steam desde 10 de dezembro de 2025.",
+      "tipo": "lancamento",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PC", "PS5", "Xbox Series"],
+      "tags": ["indie", "rpg", "estrategia"],
+      "dataFato": "2026-12-28",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/the-end-of-history-launches-january-11-2027",
+        "dominio": "gematsu.com"
+      },
+      "fontesSecundarias": [],
+      "nota": 4.0,
+      "justificativa": "Data confirmada para um título independente de alcance limitado.",
+      "pesquisador": "radar-lancamentos-internacionais"
+    },
+    {
+      "slug": "documentario-sobre-unsighted-tem-estreia-marcada",
+      "titulo": "Documentário sobre o jogo brasileiro Unsighted tem primeira parte marcada para 28 de dezembro",
+      "resumo": "O podcast Controles Voadores anunciou o documentário \"Desafiando o Tempo\", sobre o indie brasileiro Unsighted. A estreia da primeira parte foi marcada para 28 de dezembro.",
+      "tipo": "noticia",
+      "escopo": "nacional",
+      "confiabilidade": "confirmado",
+      "plataformas": [],
+      "tags": ["unsighted", "documentario", "brasil", "indie"],
+      "dataFato": "2026-12-28",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "Drops de Jogos",
+        "url": "https://dropsdejogos.uai.com.br/noticias/indie/podcast-controles-voadores-anuncia-documentario-sobre-game-brasileiro-unsighted-desafiando-o-tempo/",
+        "dominio": "dropsdejogos.uai.com.br"
+      },
+      "fontesSecundarias": [],
+      "nota": 3.9,
+      "justificativa": "Anúncio de 24/12 com uma só fonte e sem confirmação de que o vídeo foi ao ar.",
+      "pesquisador": "radar-empresas-nacionais"
+    },
+    {
+      "slug": "ever-fables-e-anunciado-para-consoles-e-pc",
+      "titulo": "Estúdio vietnamita NorthStar Games anuncia Ever Fables para consoles e PC",
+      "resumo": "A NorthStar Games, estúdio independente de Ho Chi Minh, anunciou a aventura de conto de fadas sombrio Ever Fables. O jogo ainda não tem data de lançamento.",
+      "tipo": "noticia",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PS5", "Xbox Series", "Switch 2", "PC"],
+      "tags": ["indie", "anuncio", "vietna"],
+      "dataFato": "2026-12-27",
+      "janelaEstendida": true,
+      "fonte": {
+        "nome": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/dark-fairy-tale-adventure-game-ever-fables-announced-for-ps5-xbox-series-switch-2-and-pc",
+        "dominio": "gematsu.com"
+      },
+      "fontesSecundarias": [],
+      "nota": 3.4,
+      "justificativa": "Anúncio sem data e com pouca repercussão.",
+      "pesquisador": "radar-empresas-internacionais"
+    },
+    {
+      "slug": "the-awakener-battle-tendency-chega-ao-ps5",
+      "titulo": "The Awakener: Battle Tendency é lançado no PS5",
+      "resumo": "O RPG de ação The Awakener: Battle Tendency, da Taner Games, chegou ao PS5 por US$ 14,49. A versão para PC havia saído no Steam em 5 de maio.",
+      "tipo": "lancamento",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PS5", "PC"],
+      "tags": ["indie", "rpg-de-acao"],
+      "dataFato": "2026-12-28",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/the-awakener-battle-tendency-now-available-for-ps5",
+        "dominio": "gematsu.com"
+      },
+      "fontesSecundarias": [
+        {
+          "nome": "Gaming Route",
+          "url": "https://gamingroute.com/gaming-news-today-december-28-2026/",
+          "dominio": "gamingroute.com"
+        }
+      ],
+      "nota": 3.0,
+      "justificativa": "Lançamento real na janela, mas de baixa repercussão.",
+      "pesquisador": "radar-lancamentos-internacionais"
+    }
+  ],
+  "descartados": []
+}
