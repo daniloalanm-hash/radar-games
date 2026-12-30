@@ -1,0 +1,375 @@
+{
+  "categoria": "games",
+  "data": "2026-12-29",
+  "geradoEm": "2026-12-29T21:00:00-03:00",
+  "janela": {
+    "inicio": "2026-12-28T21:00:00-03:00",
+    "fim": "2026-12-29T21:00:00-03:00"
+  },
+  "observacao": null,
+  "itens": [
+    {
+      "posicao": 1,
+      "slug": "warhammer-40000-dark-heresy-adiado-para-25-de-fevereiro-de-2027",
+      "titulo": "Warhammer 40,000: Dark Heresy é adiado para 25 de fevereiro de 2027",
+      "resumo": "A Owlcat Games adiou o RPG de 28 de janeiro para 25 de fevereiro de 2027, alegando que o jogo precisa de mais tempo para chegar no melhor estado possível. Os Founder's Packs podem ser comprados até 4 de fevereiro, o beta para fundadores fecha em 11 de fevereiro e a versão de Switch 2 sai depois.",
+      "tipo": "noticia",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PS5", "Xbox Series", "PC", "Switch 2"],
+      "tags": ["adiamento", "owlcat-games", "rpg", "warhammer"],
+      "dataFato": "2026-12-29",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/warhammer-40000-dark-heresy-delayed-to-february-25-2027",
+        "dominio": "gematsu.com"
+      },
+      "fontesSecundarias": [
+        {
+          "nome": "Push Square",
+          "url": "https://www.pushsquare.com/news/2026/12/anticipated-warhammer-rpg-dark-heresy-retreats-from-january-release-date",
+          "dominio": "pushsquare.com"
+        }
+      ],
+      "nota": 8.3,
+      "justificativa": "Adiamento oficial de um RPG de franquia forte a um mês do lançamento, trazido por dois pesquisadores e conferido na fonte.",
+      "pesquisador": "radar-lancamentos-internacionais"
+    },
+    {
+      "posicao": 2,
+      "slug": "vivo-vai-encerrar-o-vivo-cloud-gaming-em-29-de-janeiro-de-2027",
+      "titulo": "Vivo vai encerrar o serviço Vivo Cloud Gaming em 29 de janeiro de 2027",
+      "resumo": "Segundo o Minha Operadora, a Vivo vai desativar em 29 de janeiro de 2027 o serviço de jogos em nuvem feito em parceria com a Blacknut, que custa R$ 20 por mês. As assinaturas ativas serão canceladas automaticamente, e o aviso não informa o motivo.",
+      "tipo": "noticia",
+      "escopo": "nacional",
+      "confiabilidade": "confirmado",
+      "plataformas": [],
+      "tags": ["vivo", "cloud-gaming", "encerramento", "brasil"],
+      "dataFato": "2026-12-29",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "Minha Operadora",
+        "url": "https://www.minhaoperadora.com.br/2026/12/vivo-vai-descontinuar-servico-em-janeiro-e-cancelar-assinaturas.html",
+        "dominio": "minhaoperadora.com.br"
+      },
+      "fontesSecundarias": [],
+      "nota": 8.0,
+      "justificativa": "Impacto direto em assinantes brasileiros. Fica abaixo do primeiro por ter fonte única. A página institucional da Vivo foi removida das fontes porque não confirma o encerramento.",
+      "pesquisador": "radar-lancamentos-nacionais"
+    },
+    {
+      "posicao": 3,
+      "slug": "arknights-endfield-recebe-a-versao-2-0-em-7-de-janeiro",
+      "titulo": "Arknights: Endfield receberá a versão 2.0 em 7 de janeiro de 2027",
+      "resumo": "A GRYPHLINE anunciou a atualização gratuita \"The Pallid's End\", com quatro novos mapas, os operadores Warfarin e Namtch e um modo de combate roguelike. O pacote também traz construção de assentamentos, comboios comerciais e eventos de aniversário.",
+      "tipo": "lancamento",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PC", "PS5", "Mobile"],
+      "tags": ["arknights-endfield", "atualizacao", "gryphline", "free-to-play"],
+      "dataFato": "2026-12-29",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/arknights-endfield-version-2-0-update-the-pallids-end-launches-january-7-2027",
+        "dominio": "gematsu.com"
+      },
+      "fontesSecundarias": [],
+      "nota": 7.2,
+      "justificativa": "Grande atualização com data marcada para um jogo gratuito de alcance global.",
+      "pesquisador": "radar-lancamentos-internacionais"
+    },
+    {
+      "posicao": 4,
+      "slug": "imperial-encaminha-felps-e-tomate-para-os-lugares-de-noway-e-chelo",
+      "titulo": "Imperial encaminha as chegadas de felps e tomate para os lugares de noway e chelo",
+      "resumo": "Segundo apuração da Dust2 Brasil, a Imperial tem acordos encaminhados com João \"felps\" Vasconcellos e Moisés \"tomate\" Lima, que substituiriam Kaiky \"noway\" Santos e Marcelo \"chelo\" Cespedes no CS2. A organização ainda não fez anúncio oficial.",
+      "tipo": "rumor",
+      "escopo": "nacional",
+      "confiabilidade": "rumor",
+      "plataformas": ["PC"],
+      "tags": ["imperial", "cs2", "transferencias", "esports"],
+      "dataFato": "2026-12-29",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "Dust2 Brasil",
+        "url": "https://www.dust2.com.br/noticias/81394/imperial-muda-dois-jogadores-e-traz-felps-de-volta",
+        "dominio": "dust2.com.br"
+      },
+      "fontesSecundarias": [
+        {
+          "nome": "HLTV",
+          "url": "https://www.hltv.org/news/46329/media-imperial-to-sign-felps-and-tomate-to-replace-noway-and-chelo",
+          "dominio": "hltv.org"
+        }
+      ],
+      "nota": 7.0,
+      "justificativa": "Troca de dois titulares em uma das principais organizações brasileiras. Penalizada por ser rumor; a HLTV apenas repercute a Dust2 Brasil.",
+      "pesquisador": "radar-esports"
+    },
+    {
+      "posicao": 5,
+      "slug": "final-fantasy-tactics-the-ivalice-chronicles-tera-conteudo-revelado-em-2027",
+      "titulo": "Diretor de Final Fantasy Tactics: The Ivalice Chronicles promete revelar conteúdo novo em 2027",
+      "resumo": "Em declaração ao site japonês 4Gamer, o diretor Kazutoyo Maehiro disse que 2027 será o ano de revelar o conteúdo que a equipe vem preparando. Não foram informados detalhes, formato ou data.",
+      "tipo": "noticia",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PS5", "PS4", "Xbox Series", "Xbox One", "Switch 2", "Switch", "PC"],
+      "tags": ["square-enix", "final-fantasy", "novo-conteudo"],
+      "dataFato": "2026-12-29",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "Game Informer",
+        "url": "https://gameinformer.com/news/2026/12/29/final-fantasy-tactics-the-ivalice-chronicles-director-says-new-content-is-coming-in",
+        "dominio": "gameinformer.com"
+      },
+      "fontesSecundarias": [
+        {
+          "nome": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/final-fantasy-tactics-ivalice-chronicles-team-to-unveil-new-content-in-2027",
+          "dominio": "nintendolife.com"
+        }
+      ],
+      "nota": 6.5,
+      "justificativa": "Sinal oficial de novidade para uma franquia relevante, ainda sem nada concreto.",
+      "pesquisador": "radar-empresas-internacionais"
+    },
+    {
+      "posicao": 6,
+      "slug": "hltv-coloca-heavygod-em-14-no-top-20-de-2026",
+      "titulo": "HLTV coloca HeavyGod em 14º no Top 20 de 2026",
+      "resumo": "A HLTV elegeu o israelense Nikita \"HeavyGod\" Martynenko, da G2, o 14º melhor jogador de CS2 de 2026. É a primeira aparição dele na lista, e o texto destaca o rating de 1,25 em Majors.",
+      "tipo": "esports",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PC"],
+      "tags": ["hltv", "cs2", "g2", "premiacao"],
+      "dataFato": "2026-12-29",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "HLTV",
+        "url": "https://www.hltv.org/news/46328/top-20-players-of-2026-heavygod-14",
+        "dominio": "hltv.org"
+      },
+      "fontesSecundarias": [
+        {
+          "nome": "Dust2 Brasil",
+          "url": "https://www.dust2.com.br/noticias/81404/heavygod-entra-no-top-20-da-hltv-pela-1-vez",
+          "dominio": "dust2.com.br"
+        }
+      ],
+      "nota": 6.2,
+      "justificativa": "Premiação anual de peso no CS2, mas é uma única posição de uma lista divulgada aos poucos.",
+      "pesquisador": "radar-esports"
+    },
+    {
+      "posicao": 7,
+      "slug": "seletiva-sul-americana-da-blast-bounty-tem-confrontos-definidos",
+      "titulo": "Seletiva sul-americana da BLAST Bounty tem confrontos definidos",
+      "resumo": "O RES Showdown 5, de 2 a 4 de janeiro, abre com DENDELE x FAKEDOI, ShindeN x tao toma, Imperial x DKR e paiN x Telas, em eliminação simples e séries MD3. O campeão leva a vaga sul-americana na BLAST Bounty Season 1, disputada em Malta de 13 a 24 de janeiro com US$ 1,25 milhão em prêmios.",
+      "tipo": "esports",
+      "escopo": "nacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PC"],
+      "tags": ["blast-bounty", "cs2", "imperial", "pain", "esports"],
+      "dataFato": "2026-12-29",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "Dust2 Brasil",
+        "url": "https://www.dust2.com.br/noticias/81406/seletiva-sa-da-blast-bounty-tem-jogos-definidos",
+        "dominio": "dust2.com.br"
+      },
+      "fontesSecundarias": [],
+      "nota": 6.1,
+      "justificativa": "Define o primeiro caminho das equipes brasileiras na temporada 2027 de CS2.",
+      "pesquisador": "radar-esports"
+    },
+    {
+      "posicao": 8,
+      "slug": "xbox-anuncia-controle-especial-de-ano-novo-lunar",
+      "titulo": "Xbox anuncia controle especial de Ano Novo Lunar por US$ 79,99",
+      "resumo": "O Xbox revelou um controle sem fio em vermelho e dourado, com direcional dourado metálico, pelo preço sugerido de US$ 79,99. O lançamento é em 26 de janeiro de 2027, com pré-venda a partir da semana seguinte ao anúncio, e o modelo é o quarto e último da Breaker Series.",
+      "tipo": "lancamento",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["Xbox Series"],
+      "tags": ["xbox", "hardware", "controle", "edicao-especial"],
+      "dataFato": "2026-12-29",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "Xbox Wire",
+        "url": "https://news.xbox.com/en-us/2026/12/29/xbox-lunar-new-year-special-edition-controller/",
+        "dominio": "news.xbox.com"
+      },
+      "fontesSecundarias": [
+        {
+          "nome": "Pure Xbox",
+          "url": "https://www.purexbox.com/news/2026/12/xbox-unveils-lunar-new-year-special-edition-controller",
+          "dominio": "purexbox.com"
+        }
+      ],
+      "nota": 6.0,
+      "justificativa": "Anúncio oficial com fonte primária, mas restrito a um acessório cosmético.",
+      "pesquisador": "radar-lancamentos-internacionais"
+    },
+    {
+      "posicao": 9,
+      "slug": "asleep-ato-final-fica-para-o-primeiro-semestre-de-2027",
+      "titulo": "Jogo brasileiro Asleep: Ato Final fica para o primeiro semestre de 2027",
+      "resumo": "A Black Hole Games informou que o capítulo final do survival horror Asleep, antes previsto para 2026, sai no primeiro semestre de 2027. O estúdio quer evitar os problemas de polimento do Ato 2, promete revelar a data em um novo trailer e disponibilizou uma nova demo do Ato 1.",
+      "tipo": "noticia",
+      "escopo": "nacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PC"],
+      "tags": ["indie-brasileiro", "black-hole-games", "adiamento", "survival-horror"],
+      "dataFato": "2026-12-29",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "Drops de Jogos",
+        "url": "https://dropsdejogos.uai.com.br/noticias/indie/jogo-indie-brasileiro-asleep-ato-final-chega-em-2027/",
+        "dominio": "dropsdejogos.uai.com.br"
+      },
+      "fontesSecundarias": [],
+      "nota": 5.8,
+      "justificativa": "Desenvolvimento nacional com novidade datada, de alcance limitado e fonte única. A página do estúdio foi removida das fontes porque não informa o adiamento.",
+      "pesquisador": "radar-empresas-nacionais"
+    },
+    {
+      "posicao": 10,
+      "slug": "slime-rancher-2-chega-ao-switch-2-em-13-de-janeiro",
+      "titulo": "Slime Rancher 2 chega ao Switch 2 em 13 de janeiro com item exclusivo",
+      "resumo": "A versão de Switch 2 de Slime Rancher 2, antes prevista apenas para janeiro de 2027, ganhou a data de 13 de janeiro. A edição inclui o Glo Glo Squiggle, um brinquedo de slime exclusivo para uso dentro do jogo.",
+      "tipo": "lancamento",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["Switch 2"],
+      "tags": ["slime-rancher", "nintendo", "data-de-lancamento", "indie"],
+      "dataFato": "2026-12-28",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "Nintendo Life",
+        "url": "https://www.nintendolife.com/news/2026/12/slime-rancher-2-launches-for-switch-2-early-next-month-includes-nintendo-exclusive-in-game-toy",
+        "dominio": "nintendolife.com"
+      },
+      "fontesSecundarias": [],
+      "nota": 5.4,
+      "justificativa": "Data de versão para um indie popular, publicada no limite inicial da janela. A matéria de outubro do Gematsu e o resumo do Gaming Route foram removidos por não sustentarem a data nova.",
+      "pesquisador": "radar-lancamentos-internacionais"
+    }
+  ],
+  "tambemNoRadar": [
+    {
+      "slug": "dragonsword-awakening-passa-de-500-mil-copias-vendidas",
+      "titulo": "DragonSword: Awakening passa de 500 mil cópias vendidas",
+      "resumo": "O RPG de ação da HOUND13, disponível no PC via Steam, ultrapassou 500 mil cópias vendidas. O estúdio informa que versões para PS5 e Switch 2 estão em preparação.",
+      "tipo": "noticia",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PC"],
+      "tags": ["hound13", "vendas", "rpg"],
+      "dataFato": "2026-12-29",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/dragonsword-awakening-sales-top-500000",
+        "dominio": "gematsu.com"
+      },
+      "fontesSecundarias": [],
+      "nota": 5.2,
+      "justificativa": "Marco comercial concreto, mas de um título com pouco alcance no Brasil.",
+      "pesquisador": "radar-empresas-internacionais"
+    },
+    {
+      "slug": "inner-circle-libera-o-ucraniano-dawy",
+      "titulo": "Inner Circle libera o ucraniano Dawy",
+      "resumo": "A Inner Circle liberou o rifler David \"Dawy\" Bibik, que estava na equipe desde setembro de 2025, e ficou com três jogadores. A HLTV lembra relatos de que ele está próximo da Astralis, o que ainda não foi confirmado.",
+      "tipo": "esports",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PC"],
+      "tags": ["cs2", "inner-circle", "transferencias"],
+      "dataFato": "2026-12-29",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "HLTV",
+        "url": "https://www.hltv.org/news/46327/dawy-departs-inner-circle",
+        "dominio": "hltv.org"
+      },
+      "fontesSecundarias": [],
+      "nota": 4.9,
+      "justificativa": "Movimentação de interesse restrito ao cenário competitivo, com o destino ainda especulado.",
+      "pesquisador": "radar-esports"
+    },
+    {
+      "slug": "dendele-negocia-com-diozera-e-pode-passar-gafolo-para-a-awp",
+      "titulo": "DENDELE negocia com diozera e pode passar gafolo para a AWP",
+      "resumo": "Segundo a Dust2 Brasil, a DENDELE está perto de um acordo com Diogo \"diozera\" Oliveira para o lugar de Máximo \"maxxkor\" Cortina, que pediu para ir ao banco. Victor \"gafolo\" Andrade passaria a atuar como awper, com estreia prevista para sábado no RES Showdown 5.",
+      "tipo": "rumor",
+      "escopo": "nacional",
+      "confiabilidade": "rumor",
+      "plataformas": ["PC"],
+      "tags": ["dendele", "cs2", "transferencias"],
+      "dataFato": "2026-12-29",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "Dust2 Brasil",
+        "url": "https://www.dust2.com.br/noticias/81407/dendele-avanca-por-diozera-e-tera-gafolo-em-nova-funcao",
+        "dominio": "dust2.com.br"
+      },
+      "fontesSecundarias": [],
+      "nota": 4.8,
+      "justificativa": "Acordo ainda não fechado e de menor alcance que a mudança na Imperial.",
+      "pesquisador": "radar-esports"
+    },
+    {
+      "slug": "epic-games-store-libera-the-survivalists-de-graca-ate-30-de-dezembro",
+      "titulo": "Epic Games Store libera The Survivalists de graça até 30 de dezembro",
+      "resumo": "A Epic Games Store liberou The Survivalists, jogo de sobrevivência do universo de The Escapists, como parte da campanha de fim de ano. Segundo o Flow Games, o resgate vai até as 13h de 30 de dezembro.",
+      "tipo": "noticia",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PC"],
+      "tags": ["epic-games-store", "jogo-gratis", "promocao"],
+      "dataFato": "2026-12-29",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "Flow Games",
+        "url": "https://flowgames.gg/epic-games-store-libera-o-seu-13o-jogo-natal-gratis/",
+        "dominio": "flowgames.gg"
+      },
+      "fontesSecundarias": [],
+      "nota": 4.5,
+      "justificativa": "Oferta de prazo muito curto, que perde utilidade poucas horas depois da edição.",
+      "pesquisador": "radar-lancamentos-nacionais"
+    },
+    {
+      "slug": "scream-shox-e-smithzz-devem-se-reunir-na-oldboys",
+      "titulo": "ScreaM, shox e SmithZz devem se reunir na OldBoys",
+      "resumo": "Os franceses ScreaM, shox e SmithZz devem jogar juntos pela OldBoys na ESEA Advanced, segundo informação divulgada pelo streamer VECTIZZ e noticiada pela Dust2 Brasil. SmithZz está fora do competitivo desde 2023.",
+      "tipo": "rumor",
+      "escopo": "internacional",
+      "confiabilidade": "rumor",
+      "plataformas": ["PC"],
+      "tags": ["cs2", "oldboys", "veteranos"],
+      "dataFato": "2026-12-29",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "Dust2 Brasil",
+        "url": "https://www.dust2.com.br/noticias/81396/dupla-francesa-campea-de-major-vai-se-reunir",
+        "dominio": "dust2.com.br"
+      },
+      "fontesSecundarias": [],
+      "nota": 4.0,
+      "justificativa": "Apelo nostálgico, mas em divisão secundária e sem confirmação oficial.",
+      "pesquisador": "radar-esports"
+    }
+  ],
+  "descartados": [
+    {
+      "titulo": "Sucumba Awards 2026 elege A Investigação Póstuma como melhor jogo nacional",
+      "motivo": "Fato de 27/12, fora da janela; premiação de alcance limitado e fonte única."
+    }
+  ]
+}
