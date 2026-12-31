@@ -1,0 +1,426 @@
+{
+  "categoria": "games",
+  "data": "2026-12-30",
+  "geradoEm": "2026-12-30T21:00:00-03:00",
+  "janela": {
+    "inicio": "2026-12-29T21:00:00-03:00",
+    "fim": "2026-12-30T21:00:00-03:00"
+  },
+  "observacao": null,
+  "itens": [
+    {
+      "posicao": 1,
+      "slug": "ps-plus-janeiro-2027-ghost-of-yotei-legends-kena-party-animals-tails-of-iron-2",
+      "titulo": "PS Plus de janeiro de 2027 terá Ghost of Yōtei Legends, Kena, Party Animals e Tails of Iron 2",
+      "resumo": "A Sony anunciou os jogos mensais do PS Plus: Ghost of Yōtei Legends, Kena: Bridge of Spirits, Party Animals e Tails of Iron 2: Whiskers of Winter. O resgate vai de 5 de janeiro a 1º de fevereiro de 2027. Ghost of Yōtei Legends é o multiplayer independente e não inclui o jogo base.",
+      "tipo": "lancamento",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PS5", "PS4"],
+      "tags": ["sony", "ps-plus", "assinatura"],
+      "dataFato": "2026-12-30",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "PlayStation Blog",
+        "url": "https://blog.playstation.com/2026/12/30/playstation-plus-monthly-games-for-january-ghost-of-yotei-legends-kena-bridge-of-spirits-party-animals-tails-of-iron-2-whiskers-of-winter/",
+        "dominio": "blog.playstation.com"
+      },
+      "fontesSecundarias": [
+        {
+          "nome": "Gematsu",
+          "url": "https://www.gematsu.com/2026/12/playstation-plus-monthly-games-lineup-for-january-2027-announced",
+          "dominio": "gematsu.com"
+        },
+        {
+          "nome": "Game Informer",
+          "url": "https://gameinformer.com/2026/12/30/ghost-of-yotei-legends-and-kena-bridge-of-spirits-lead-the-january-2027-playstation-plus",
+          "dominio": "gameinformer.com"
+        },
+        {
+          "nome": "Flow Games",
+          "url": "https://flowgames.gg/ps-plus-de-janeiro-2027-traz-kena-mais-jogos/",
+          "dominio": "flowgames.gg"
+        }
+      ],
+      "nota": 9.2,
+      "justificativa": "Anúncio oficial, do dia e de grande alcance entre assinantes, inclusive no Brasil. Três pesquisadores trouxeram o mesmo fato.",
+      "pesquisador": "radar-lancamentos-internacionais"
+    },
+    {
+      "posicao": 2,
+      "slug": "sony-politica-privacidade-dados-playstation-treinamento-ia",
+      "titulo": "Política de privacidade da Sony permite usar dados de usuários do PlayStation para treinar IA",
+      "resumo": "A política de privacidade atualizada autoriza o uso de dados pessoais para desenvolver e treinar modelos de IA e de aprendizado de máquina. Ela vale desde 29 de setembro de 2026, mas os avisos aos usuários começaram só no fim de dezembro. Não há opção específica para recusar o treinamento.",
+      "tipo": "noticia",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PS5", "PS4"],
+      "tags": ["sony", "privacidade", "inteligencia-artificial"],
+      "dataFato": "2026-12-29",
+      "janelaEstendida": true,
+      "fonte": {
+        "nome": "Thurrott",
+        "url": "https://www.thurrott.com/games/345304/sony-is-now-using-playstation-gamers-data-for-ai-training",
+        "dominio": "thurrott.com"
+      },
+      "fontesSecundarias": [
+        {
+          "nome": "SoyaCincau",
+          "url": "https://soyacincau.com/2026/12/30/sony-playstation-ai-training-stop-playing-to-opt-out/",
+          "dominio": "soyacincau.com"
+        }
+      ],
+      "nota": 8.9,
+      "justificativa": "Afeta diretamente a base de usuários do PlayStation. Fica abaixo do PS Plus porque a revelação é de 29/12.",
+      "pesquisador": "radar-empresas-internacionais"
+    },
+    {
+      "posicao": 3,
+      "slug": "pain-traz-n1ssim-como-capitao-e-biguzera-assume-awp-em-2027",
+      "titulo": "paiN traz n1ssim como capitão e passa biguzera para a AWP em 2027",
+      "resumo": "A paiN anunciou Vinicius \"n1ssim\" Pereira, vindo da Legacy, como capitão, enquanto Rodrigo \"biguzera\" Bittencourt assume a AWP e Rafael \"saffee\" Costa deixa o time titular. O quinteto passa a ter gtw, Snow, Rkzinho, biguzera e n1ssim. A estreia está marcada para 2 de janeiro na seletiva sul-americana da BLAST Bounty.",
+      "tipo": "esports",
+      "escopo": "nacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PC"],
+      "tags": ["cs2", "pain-gaming", "elenco"],
+      "dataFato": "2026-12-30",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "Dust2 Brasil",
+        "url": "https://www.dust2.com.br/noticias/81395/pain-tera-biguzera-na-awp-e-novo-igl-para-2027",
+        "dominio": "dust2.com.br"
+      },
+      "fontesSecundarias": [
+        {
+          "nome": "HLTV",
+          "url": "https://www.hltv.org/news/46331/n1ssim-returns-to-pain-as-igl-as-biguzera-takes-up-awp",
+          "dominio": "hltv.org"
+        }
+      ],
+      "nota": 8.6,
+      "justificativa": "Principal mudança de elenco brasileira do dia, em organização de grande torcida.",
+      "pesquisador": "radar-esports"
+    },
+    {
+      "posicao": 4,
+      "slug": "relatorio-estima-13924-demissoes-em-games-em-2026",
+      "titulo": "Relatório estima 13.924 demissões em games em 2026 e até 20 mil em 2027",
+      "resumo": "O levantamento ASGC, de Amir Satvat, estima 13.924 demissões em 232 eventos e o fechamento de 67 empresas de games em 2026. Para 2027, a projeção é de até 20 mil demissões e 83 fechamentos. O pior ano do levantamento segue sendo 2024, com 15.631 cortes.",
+      "tipo": "noticia",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": [],
+      "tags": ["industria", "demissoes", "balanco"],
+      "dataFato": "2026-12-30",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "PocketGamer.biz",
+        "url": "http://www.pocketgamer.biz/amir-satvat-games-industry-layoffs-could-hit-20000-in-2027/",
+        "dominio": "pocketgamer.biz"
+      },
+      "fontesSecundarias": [],
+      "nota": 8.3,
+      "justificativa": "Balanço anual de grande relevância para a indústria. Os números de 2027 são projeção.",
+      "pesquisador": "radar-empresas-internacionais"
+    },
+    {
+      "posicao": 5,
+      "slug": "lck-assume-venda-da-vaga-da-dplus-kia-e-coreia-revisa-contratos",
+      "titulo": "LCK assume venda da vaga da Dplus KIA, e Coreia do Sul anuncia revisão nos esports",
+      "resumo": "A LCK passou a conduzir a venda da vaga da Dplus KIA depois que a operadora do time descumpriu o prazo de pagamento de salários, com propostas aceitas até 22 de janeiro. Em 30 de dezembro, a ministra da Cultura, Kang Yu-jung, reuniu-se com pro players e anunciou uma revisão sobre salários atrasados, condições de trabalho e contratos no setor.",
+      "tipo": "esports",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PC"],
+      "tags": ["lol", "lck", "dplus-kia", "salarios"],
+      "dataFato": "2026-12-30",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "The Esports Advocate",
+        "url": "https://esportsadvocate.net/2026/12/south-korea-esports-pay-survey-dplus-kia-sale/",
+        "dominio": "esportsadvocate.net"
+      },
+      "fontesSecundarias": [
+        {
+          "nome": "Rift Daily",
+          "url": "https://riftdaily.com/lck-takes-over-dplus-kia-slot-sale/",
+          "dominio": "riftdaily.com"
+        },
+        {
+          "nome": "Inven Global",
+          "url": "https://www.invenglobal.com/articles/30636/dplus-kia-pay-dispute-prompts-industry-wide-esports-review",
+          "dominio": "invenglobal.com"
+        },
+        {
+          "nome": "Star News Korea",
+          "url": "https://www.starnewskorea.com/en/sports/2026/12/30/2026123010312650890",
+          "dominio": "starnewskorea.com"
+        }
+      ],
+      "nota": 8.2,
+      "justificativa": "Organização campeã mundial de LoL perde o controle da venda da própria vaga, com reação do governo. Os dois candidatos sobre o caso foram unidos.",
+      "pesquisador": "radar-esports"
+    },
+    {
+      "posicao": 6,
+      "slug": "meccha-chameleon-passa-de-22-milhoes-de-copias-vendidas",
+      "titulo": "Meccha Chameleon passa de 22 milhões de cópias e terá novas plataformas em 2027",
+      "resumo": "A LEMORION informou que Meccha Chameleon chegou a cerca de 22,09 milhões de unidades vendidas. O jogo, lançado para PC em junho e para Switch 2 em setembro, deve ganhar novas plataformas e eventos em 2027. O estúdio também desenvolve outro jogo multiplayer competitivo.",
+      "tipo": "noticia",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PC", "Switch 2"],
+      "tags": ["indie", "vendas", "multiplayer"],
+      "dataFato": "2026-12-30",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/meccha-chameleon-sales-top-22-09-million",
+        "dominio": "gematsu.com"
+      },
+      "fontesSecundarias": [
+        {
+          "nome": "Instant Gaming News",
+          "url": "https://news.instant-gaming.com/en/articles/23791-meccha-chameleon-hits-22-million-in-sales-and-will-be-released-on-other-platforms-in-2027",
+          "dominio": "news.instant-gaming.com"
+        }
+      ],
+      "nota": 7.7,
+      "justificativa": "Marco comercial expressivo de um jogo independente, com número informado pelo próprio estúdio.",
+      "pesquisador": "radar-lancamentos-internacionais"
+    },
+    {
+      "posicao": 7,
+      "slug": "so-30-dos-100-jogos-mais-vendidos-do-steam-em-2026-sao-do-ano",
+      "titulo": "Só 30 dos 100 jogos que mais faturaram no Steam em 2026 foram lançados no ano",
+      "resumo": "Na lista \"Best of 2026\" do Steam, que considera a receita no ano, apenas 30 dos 100 títulos são lançamentos de 2026. Entre os da faixa Platinum estão Crimson Desert, Forza Horizon 6, Wardogs, Subnautica 2 e Resident Evil Requiem.",
+      "tipo": "noticia",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PC"],
+      "tags": ["steam", "vendas", "balanco"],
+      "dataFato": "2026-12-30",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "Game Informer",
+        "url": "https://gameinformer.com/2026/12/30/just-30-of-the-100-best-selling-games-on-steam-in-2026-were-released-this-year",
+        "dominio": "gameinformer.com"
+      },
+      "fontesSecundarias": [],
+      "nota": 7.3,
+      "justificativa": "Retrato relevante do mercado de PC no fechamento do ano.",
+      "pesquisador": "radar-empresas-internacionais"
+    },
+    {
+      "posicao": 8,
+      "slug": "brasfoot-ganha-trailer-da-versao-oficial-para-iphone-ipad-e-mac",
+      "titulo": "Brasfoot ganha trailer da versão oficial para iPhone, iPad e Mac",
+      "resumo": "Caio Agra Lemos divulgou o trailer da nova versão do Brasfoot, desenvolvida sob licença de Emmanuel dos Santos, criador da franquia. O jogo será gratuito para baixar na App Store e na Mac App Store, ainda sem data de lançamento.",
+      "tipo": "noticia",
+      "escopo": "nacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["Mobile", "Mac"],
+      "tags": ["brasfoot", "futebol", "jogo-brasileiro"],
+      "dataFato": "2026-12-28",
+      "janelaEstendida": true,
+      "fonte": {
+        "nome": "Omelete",
+        "url": "https://www.omelete.com.br/games/brasfoot-volta-versao-mobile-iphone-ipad-mac-trailer",
+        "dominio": "omelete.com.br"
+      },
+      "fontesSecundarias": [
+        {
+          "nome": "GameHall",
+          "url": "https://gamehall.com.br/brasfoot-para-iphone-ipad-mac-trailer/",
+          "dominio": "gamehall.com.br"
+        }
+      ],
+      "nota": 7.0,
+      "justificativa": "Franquia brasileira muito conhecida. O trailer é de 28/12, por isso fica abaixo dos fatos do dia.",
+      "pesquisador": "radar-empresas-nacionais"
+    },
+    {
+      "posicao": 9,
+      "slug": "zenless-zone-zero-3-5-chega-em-13-de-janeiro",
+      "titulo": "Zenless Zone Zero 3.5 chega em 13 de janeiro de 2027",
+      "resumo": "A atualização \"In Our Times\" adiciona os agentes de rank S Cecilia e Hugie Hermond, além de novos eventos. O anúncio foi feito em 30 de dezembro.",
+      "tipo": "lancamento",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PS5", "Xbox Series", "PC", "Mobile"],
+      "tags": ["zenless-zone-zero", "atualizacao", "mihoyo"],
+      "dataFato": "2026-12-30",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/zenless-zone-zero-version-3-5-update-in-our-times-launches-january-13-2027",
+        "dominio": "gematsu.com"
+      },
+      "fontesSecundarias": [],
+      "nota": 6.5,
+      "justificativa": "Atualização grande, com data confirmada, de um jogo como serviço popular.",
+      "pesquisador": "radar-lancamentos-internacionais"
+    },
+    {
+      "posicao": 10,
+      "slug": "a-mata-cobra-metroidvania-brasileiro-demo-e-campanha-no-catarse",
+      "titulo": "A Mata Cobra, Metroidvania brasileiro, ganha demo gratuita e campanha no Catarse",
+      "resumo": "O HISEKKEN Studio abriu uma campanha no Catarse com meta de R$ 35 mil para continuar o desenvolvimento de A Mata Cobra, Metroidvania de fantasia sombria inspirado no folclore amazônico. Há uma demo gratuita que roda no navegador, em PC e celular.",
+      "tipo": "lancamento",
+      "escopo": "nacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PC", "Mobile"],
+      "tags": ["indie", "jogo-brasileiro", "financiamento-coletivo"],
+      "dataFato": "2026-12-30",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "IndieBrasilis",
+        "url": "https://indiebrasilis.com.br/?p=4177",
+        "dominio": "indiebrasilis.com.br"
+      },
+      "fontesSecundarias": [],
+      "nota": 5.8,
+      "justificativa": "Indie nacional do dia, com demo jogável. Entra também pela cota Brasil.",
+      "pesquisador": "radar-empresas-nacionais"
+    }
+  ],
+  "tambemNoRadar": [
+    {
+      "slug": "stalker-2-teaser-indica-segunda-expansao",
+      "titulo": "GSC publica teaser que indica segunda expansão de S.T.A.L.K.E.R. 2",
+      "resumo": "A GSC Game World divulgou um vídeo de cerca de 5 minutos chamado \"Make a Wish\", cuja legenda aponta para 2027. O formato lembra o usado para anunciar a expansão Cost of Hope, mas o estúdio não confirmou o conteúdo.",
+      "tipo": "noticia",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PC", "PS5", "Xbox Series"],
+      "tags": ["stalker-2", "teaser", "expansao"],
+      "dataFato": "2026-12-30",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "Instant Gaming News",
+        "url": "https://news.instant-gaming.com/en/articles/23794-s-t-a-l-k-e-r-2-a-mysterious-trailer-teases-a-dlc-for-2027",
+        "dominio": "news.instant-gaming.com"
+      },
+      "fontesSecundarias": [],
+      "nota": 6.4,
+      "justificativa": "A expansão ainda não foi anunciada formalmente e há uma única fonte.",
+      "pesquisador": "radar-empresas-internacionais"
+    },
+    {
+      "slug": "9z-contrata-ivz-e-dav1deus-para-2027",
+      "titulo": "9z contrata ivz e dav1deuS para 2027",
+      "resumo": "Ivan \"ivz\" Quintana deixou a ShindeN e, segundo apuração confirmada pela Dust2 Brasil, será o AWPer da 9z, que também contratou David \"dav1deuS\" Tapia. O time é treinado pelo brasileiro Bruno \"bit\" Lima.",
+      "tipo": "esports",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PC"],
+      "tags": ["cs2", "9z", "elenco"],
+      "dataFato": "2026-12-30",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "Dust2 Brasil",
+        "url": "https://www.dust2.com.br/noticias/81425/ivz-deixa-shinden-rumo-a-9z",
+        "dominio": "dust2.com.br"
+      },
+      "fontesSecundarias": [],
+      "nota": 5.8,
+      "justificativa": "Reformulação relevante no cenário sul-americano, mas de alcance menor que os itens do TOP 10.",
+      "pesquisador": "radar-esports"
+    },
+    {
+      "slug": "asleep-ato-final-fica-para-o-primeiro-semestre-de-2027",
+      "titulo": "Jogo brasileiro Asleep: Ato Final fica para o primeiro semestre de 2027",
+      "resumo": "A Black Hole Games informou que o Ato Final de Asleep sairá no primeiro semestre de 2027, para evitar os problemas do lançamento apressado do Ato 2. Segundo o estúdio, será o maior dos três episódios, e um novo trailer revelará a data exata.",
+      "tipo": "noticia",
+      "escopo": "nacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PC"],
+      "tags": ["indie", "jogo-brasileiro", "adiamento"],
+      "dataFato": "2026-12-29",
+      "janelaEstendida": true,
+      "fonte": {
+        "nome": "Drops de Jogos",
+        "url": "https://dropsdejogos.uai.com.br/noticias/indie/jogo-indie-brasileiro-asleep-ato-final-chega-em-2027/",
+        "dominio": "dropsdejogos.uai.com.br"
+      },
+      "fontesSecundarias": [],
+      "nota": 5.4,
+      "justificativa": "Fato nacional concreto, mas de alcance limitado e anterior à janela principal.",
+      "pesquisador": "radar-lancamentos-nacionais"
+    },
+    {
+      "slug": "gamerlegion-confirma-saida-de-rez",
+      "titulo": "GamerLegion confirma a saída do sueco REZ",
+      "resumo": "A GamerLegion anunciou a saída de Fredrik \"REZ\" Sterner, que estava na equipe desde o início de 2025. Reportagens anteriores o ligam à Luminosity, destino ainda não confirmado.",
+      "tipo": "esports",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PC"],
+      "tags": ["cs2", "gamerlegion", "elenco"],
+      "dataFato": "2026-12-30",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "HLTV",
+        "url": "https://www.hltv.org/news/46330/gamerlegion-bid-rez-farewell",
+        "dominio": "hltv.org"
+      },
+      "fontesSecundarias": [],
+      "nota": 5.3,
+      "justificativa": "Saída já esperada pelo mercado e de pouco apelo para o público brasileiro.",
+      "pesquisador": "radar-esports"
+    },
+    {
+      "slug": "capcom-detalha-comemoracao-dos-40-anos-de-street-fighter",
+      "titulo": "Capcom detalha o período de comemoração dos 40 anos de Street Fighter",
+      "resumo": "Segundo o produtor Shuhei Matsumoto, em entrevista à 4Gamer, as comemorações vão de 1º de janeiro de 2027 a 29 de agosto de 2028. Tifa, de Final Fantasy VII, chega a Street Fighter 6 em 26 de janeiro.",
+      "tipo": "noticia",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": [],
+      "tags": ["capcom", "street-fighter", "aniversario"],
+      "dataFato": "2026-12-30",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "Nintendo Life",
+        "url": "https://www.nintendolife.com/news/2026/12/street-fighters-40th-anniversary-celebrations-start-very-soon",
+        "dominio": "nintendolife.com"
+      },
+      "fontesSecundarias": [],
+      "nota": 4.5,
+      "justificativa": "Pouca informação nova, e a data da entrevista original não foi confirmada.",
+      "pesquisador": "radar-lancamentos-internacionais"
+    },
+    {
+      "slug": "b8-coloca-o-capitao-alex666-no-banco",
+      "titulo": "B8 coloca o capitão alex666 no banco",
+      "resumo": "A B8 anunciou que Alexey \"alex666\" Yarmoshchuk vai para o banco, após cerca de dois anos e meio no time titular. A organização informou estar aberta a propostas de transferência.",
+      "tipo": "esports",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PC"],
+      "tags": ["cs2", "b8", "elenco"],
+      "dataFato": "2026-12-30",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "HLTV",
+        "url": "https://www.hltv.org/news/46333/b8-bench-alex666",
+        "dominio": "hltv.org"
+      },
+      "fontesSecundarias": [],
+      "nota": 4.3,
+      "justificativa": "Mudança em equipe de menor apelo para o público do site.",
+      "pesquisador": "radar-esports"
+    }
+  ],
+  "descartados": [
+    {
+      "titulo": "Epic Games Store libera Another Crab's Treasure de graça por 24 horas",
+      "motivo": "Oferta de resgate só até cerca das 13h de 31/12, sem utilidade para o leitor após esse prazo."
+    },
+    {
+      "titulo": "A Investigação Póstuma é eleito melhor jogo nacional no Sucumba Awards 2026",
+      "motivo": "Fato de 27/12, fora do limite de 48h; premiação de comunidade de baixo impacto."
+    }
+  ]
+}
