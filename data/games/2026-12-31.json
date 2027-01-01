@@ -1,0 +1,400 @@
+{
+  "categoria": "games",
+  "data": "2026-12-31",
+  "geradoEm": "2026-12-31T21:00:00-03:00",
+  "janela": {
+    "inicio": "2026-12-30T21:00:00-03:00",
+    "fim": "2026-12-31T21:00:00-03:00"
+  },
+  "observacao": null,
+  "itens": [
+    {
+      "posicao": 1,
+      "slug": "payday-3-gratis-na-epic-games-store-ate-7-de-janeiro",
+      "titulo": "PAYDAY 3 fica de graça na Epic Games Store até 7 de janeiro",
+      "resumo": "PAYDAY 3, da Starbreeze, é o último jogo surpresa gratuito da promoção de fim de ano da Epic Games Store, na versão para PC. O resgate vai até 7 de janeiro de 2027, às 13h (horário de Brasília), e quem resgatar no prazo fica com o jogo permanentemente.",
+      "tipo": "noticia",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PC"],
+      "tags": ["epic-games-store", "jogo-gratis", "payday-3"],
+      "dataFato": "2026-12-31",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "Flow Games",
+        "url": "https://flowgames.gg/payday-3-download-gratis-pc-na-epic-games-store/",
+        "dominio": "flowgames.gg"
+      },
+      "fontesSecundarias": [
+        {
+          "nome": "Gamemeca",
+          "url": "https://www.gamemeca.com/en/view.php?gid=1786774",
+          "dominio": "gamemeca.com"
+        },
+        {
+          "nome": "Notebookcheck",
+          "url": "https://www.notebookcheck.net/Epic-Games-Store-reveals-final-mystery-free-game-of-the-holiday-season-and-it-s-a-co-op-first-person-shooter.1493157.0.html",
+          "dominio": "notebookcheck.net"
+        },
+        {
+          "nome": "GameCentral",
+          "url": "https://gamecentral.com.br/post/epic-games-store-encerra-jogos-gratis-de-fim-de-ano-com-grande-surpresa-e-detalhe-torna-o-resgate-ainda-mais-imperdivel",
+          "dominio": "gamecentral.com.br"
+        }
+      ],
+      "nota": 9.0,
+      "justificativa": "Oferta do dia, com prazo de uma semana e utilidade direta para o leitor. Trazida por três pesquisadores.",
+      "pesquisador": "radar-lancamentos-internacionais"
+    },
+    {
+      "posicao": 2,
+      "slug": "mibr-anuncia-saida-de-insani-ao-fim-do-contrato",
+      "titulo": "MIBR anuncia saída de insani ao fim do contrato",
+      "resumo": "O MIBR anunciou que Felipe \"insani\" Yuji deixa a equipe com o fim do contrato, em 31 de dezembro. O jogador de 22 anos chegou à academia em 2021 e estava no time principal desde janeiro de 2023. Veículos o ligam à NAVI, sem confirmação oficial.",
+      "tipo": "esports",
+      "escopo": "nacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PC"],
+      "tags": ["cs2", "mibr", "elenco"],
+      "dataFato": "2026-12-31",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "Dust2 Brasil",
+        "url": "https://www.dust2.com.br/noticias/81454/insani-deixa-o-mibr",
+        "dominio": "dust2.com.br"
+      },
+      "fontesSecundarias": [
+        {
+          "nome": "HLTV",
+          "url": "https://www.hltv.org/news/46337/mibr-bid-farewell-to-insani",
+          "dominio": "hltv.org"
+        }
+      ],
+      "nota": 8.7,
+      "justificativa": "Saída de um dos principais nomes de uma das maiores organizações brasileiras de CS2.",
+      "pesquisador": "radar-esports"
+    },
+    {
+      "posicao": 3,
+      "slug": "kojima-diz-que-od-entra-em-fase-crucial-em-2027",
+      "titulo": "Kojima diz que OD entra em fase crucial em 2027, com montagem no hardware",
+      "resumo": "Em mensagem de Ano-Novo, Hideo Kojima afirmou que OD entrará em uma fase crucial em 2027, quando a equipe começará a montar o jogo no hardware real. Ele também disse que as gravações ainda não terminaram. O título, publicado pela Xbox, segue sem data de lançamento.",
+      "tipo": "noticia",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": [],
+      "tags": ["kojima-productions", "od", "xbox"],
+      "dataFato": "2026-12-31",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "ComicBook",
+        "url": "https://comicbook.com/gaming/news/hideo-kojima-od-game-2027-update/",
+        "dominio": "comicbook.com"
+      },
+      "fontesSecundarias": [
+        {
+          "nome": "3DMGame",
+          "url": "https://en.3dmgame.com/news/15108",
+          "dominio": "en.3dmgame.com"
+        },
+        {
+          "nome": "Critical Hits",
+          "url": "https://criticalhits.com.br/games/hideo-kojima-leva-od-a-fase-crucial-em-2027/",
+          "dominio": "criticalhits.com.br"
+        }
+      ],
+      "nota": 8.0,
+      "justificativa": "Informação nova e do dia sobre um projeto de grande apelo, ainda que sem data ou material inédito.",
+      "pesquisador": "radar-empresas-internacionais"
+    },
+    {
+      "posicao": 4,
+      "slug": "oito-jogos-deixam-o-game-pass-em-31-de-dezembro",
+      "titulo": "Oito jogos deixam o Game Pass em 31 de dezembro, incluindo três da série Mana",
+      "resumo": "Saem do catálogo Arkheron, Brews & Bastards, Final Fantasy, House Flipper, Legend of Mana, Nickelodeon All-Star Brawl 2, Trials of Mana e Visions of Mana. No caso de Arkheron, os servidores também são desligados na mesma data, com o fechamento da Bonfire Studios, que prometeu reembolso integral das compras.",
+      "tipo": "noticia",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["Xbox Series", "PC"],
+      "tags": ["xbox", "game-pass", "assinatura", "arkheron"],
+      "dataFato": "2026-12-31",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "Player.One",
+        "url": "https://www.player.one/xbox-game-pass-losing-eight-games-december-31-including-four-square-enix-titles-165012",
+        "dominio": "player.one"
+      },
+      "fontesSecundarias": [
+        {
+          "nome": "RMUpdate",
+          "url": "https://rmupdate.com/2026/12/30/xbox-game-pass-games-leaving-31-december-january-2027/",
+          "dominio": "rmupdate.com"
+        },
+        {
+          "nome": "Arkheron (comunicado oficial)",
+          "url": "https://www.arkheron.com/en_US/news/a-farewell-to-the-arkheron-community/",
+          "dominio": "arkheron.com"
+        },
+        {
+          "nome": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/action/ex-blizzard-ccos-studio-shuts-down-after-its-first-games-early-access-were-clearly-much-better-at-making-games-than-we-are-at-marketing-them/",
+          "dominio": "pcgamer.com"
+        }
+      ],
+      "nota": 7.8,
+      "justificativa": "Afeta assinantes no próprio dia, embora a lista já fosse conhecida. O desligamento de Arkheron foi incorporado para não repetir a história.",
+      "pesquisador": "radar-lancamentos-internacionais"
+    },
+    {
+      "posicao": 5,
+      "slug": "dplus-kia-pede-desculpas-por-salarios-atrasados-e-preve-lck-2027",
+      "titulo": "Dplus KIA pede desculpas por salários atrasados e prevê disputar a LCK 2027",
+      "resumo": "A AD Esports, operadora da Dplus KIA, pediu desculpas pelos novos atrasos salariais e citou falta de caixa e demora na venda de participação. A empresa disse que a equipe pode disputar a LCK e a LCK Challengers em 2027 se cumprir suas obrigações. A liga conduz a venda das vagas e exige que o dinheiro pague primeiro os salários atrasados.",
+      "tipo": "esports",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PC"],
+      "tags": ["lol", "lck", "dplus-kia", "salarios"],
+      "dataFato": "2026-12-31",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "Inven Global",
+        "url": "https://www.invenglobal.com/articles/30688/dplus-kia-plans-2027-lck-season-despite-recurring-salary-delays",
+        "dominio": "invenglobal.com"
+      },
+      "fontesSecundarias": [],
+      "nota": 7.6,
+      "justificativa": "Novo desdobramento, com posição da operadora, de uma crise noticiada na edição anterior. Por ser continuação, fica no meio do ranking.",
+      "pesquisador": "radar-esports"
+    },
+    {
+      "posicao": 6,
+      "slug": "qonzer-anuncia-liquidacao-e-afeta-servidores-de-hell-let-loose-e-wardogs",
+      "titulo": "Provedora de servidores Qonzer entra em liquidação e afeta Hell Let Loose e WARDOGS",
+      "resumo": "A britânica Qonzer informou que foi forçada à liquidação e encerraria as atividades à meia-noite de 31 de dezembro. A medida afeta servidores comunitários de jogos como Hell Let Loose e WARDOGS. A equipe de Hell Let Loose indicou provedores alternativos.",
+      "tipo": "noticia",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PC"],
+      "tags": ["servidores", "hell-let-loose", "wardogs"],
+      "dataFato": "2026-12-31",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "Inven Global",
+        "url": "https://www.invenglobal.com/articles/30689/forced-into-liquidation-server-host-for-hell-let-loose-and-wardogs-communities-shuts-down",
+        "dominio": "invenglobal.com"
+      },
+      "fontesSecundarias": [
+        {
+          "nome": "iGameMag",
+          "url": "https://igamemag.com/qonzer-shutting-down/",
+          "dominio": "igamemag.com"
+        },
+        {
+          "nome": "AntiHype",
+          "url": "https://antihype.com.br/c/games/hell-let-loose-wardogs-servidores-fecham-hospedagem/",
+          "dominio": "antihype.com.br"
+        }
+      ],
+      "nota": 7.0,
+      "justificativa": "Fato novo do dia com efeito direto sobre comunidades, mas restrito a um nicho.",
+      "pesquisador": "radar-empresas-internacionais"
+    },
+    {
+      "posicao": 7,
+      "slug": "power-rangers-battle-for-the-grid-perde-o-online-na-virada-do-ano",
+      "titulo": "Power Rangers: Battle for the Grid perde o online com o fechamento da nWay",
+      "resumo": "Os serviços online do jogo de luta se encerram em 31 de dezembro, incluindo partidas ranqueadas e casuais, lobbies, crossplay e placares. Os modos offline continuam disponíveis para quem já tem o jogo. Na mesma data, os servidores de NBA 2K25 também são desligados.",
+      "tipo": "noticia",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PS4", "Xbox One", "Switch", "PC"],
+      "tags": ["servidores", "power-rangers", "nway", "preservacao"],
+      "dataFato": "2026-12-31",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "TheGamer",
+        "url": "https://thegamer.com/power-rangers-battle-for-the-grid-goes-offline-today-december-31",
+        "dominio": "thegamer.com"
+      },
+      "fontesSecundarias": [
+        {
+          "nome": "Instant Gaming News",
+          "url": "https://news.instant-gaming.com/en/articles/23752-here-are-the-games-that-will-be-removed-from-sale-or-will-shut-down-their-servers-on-december-31-2026",
+          "dominio": "news.instant-gaming.com"
+        },
+        {
+          "nome": "PlayDay",
+          "url": "https://playday.one/2026/12/15/power-rangers-battle-for-the-grid-developer-nway-shutting-down/",
+          "dominio": "playday.one"
+        },
+        {
+          "nome": "Vice",
+          "url": "https://www.vice.com/en/article/power-rangers-video-game-is-shutting-down/",
+          "dominio": "vice.com"
+        }
+      ],
+      "nota": 6.5,
+      "justificativa": "Desligamento efetivo no dia, já anunciado no início de dezembro. Unido à lista de encerramentos da virada do ano.",
+      "pesquisador": "radar-empresas-internacionais"
+    },
+    {
+      "posicao": 8,
+      "slug": "lynn-vision-encerra-operacoes-apos-quase-dez-anos",
+      "titulo": "Lynn Vision encerra operações após quase dez anos",
+      "resumo": "A organização chinesa de CS2 Lynn Vision anunciou o encerramento das atividades, cerca de um mês depois de o CEO retirar o apoio ao projeto por resultados fracos e prejuízos. A expectativa é que o time siga com outro nome, Team Kylin, sob novos donos. O AWPer z4KR foi contratado pela TYLOO.",
+      "tipo": "esports",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PC"],
+      "tags": ["cs2", "lynn-vision", "tyloo"],
+      "dataFato": "2026-12-31",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "HLTV",
+        "url": "https://www.hltv.org/news/46336/lynn-vision-cease-operations",
+        "dominio": "hltv.org"
+      },
+      "fontesSecundarias": [
+        {
+          "nome": "HLTV",
+          "url": "https://www.hltv.org/news/46334/tyloo-confirm-z4kr-signing",
+          "dominio": "hltv.org"
+        },
+        {
+          "nome": "Dust2 Brasil",
+          "url": "https://www.dust2.com.br/noticias/81410/com-nova-logo-lynn-vision-passara-a-ser-chamada-de-team-kylin",
+          "dominio": "dust2.com.br"
+        }
+      ],
+      "nota": 6.3,
+      "justificativa": "Fim de uma organização presente em Majors. A transferência de z4KR foi incorporada por fazer parte da mesma história.",
+      "pesquisador": "radar-esports"
+    },
+    {
+      "posicao": 9,
+      "slug": "nuuvem-promocao-da-virada-jogos-por-ate-25-reais",
+      "titulo": "Nuuvem faz promoção da virada com jogos por até R$ 25 e cupom de 10%",
+      "resumo": "A loja brasileira Nuuvem colocou 20 jogos de PC em oferta por até R$ 25, já considerando os 10% adicionais do cupom VIRADA10. Com o cupom, os preços vão de R$ 6,71 a R$ 22,27. A data de encerramento da oferta não foi informada.",
+      "tipo": "noticia",
+      "escopo": "nacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PC"],
+      "tags": ["nuuvem", "promocao", "loja-brasileira"],
+      "dataFato": "2026-12-30",
+      "janelaEstendida": true,
+      "fonte": {
+        "nome": "Critical Hits",
+        "url": "https://criticalhits.com.br/ofertas/nuuvem-oferece-jogos-por-ate-r-25-e-cupom-da-mais-10-de-desconto/",
+        "dominio": "criticalhits.com.br"
+      },
+      "fontesSecundarias": [
+        {
+          "nome": "Gameplays Cassi",
+          "url": "https://gameplayscassi.com.br/noticias/promocao-da-virada-nuuvem-jogos-por-ate-r-2500/138230/",
+          "dominio": "gameplayscassi.com.br"
+        }
+      ],
+      "nota": 5.8,
+      "justificativa": "Oferta de loja nacional útil ao leitor, porém de porte pequeno e publicada em 30/12. Entra também pela cota Brasil.",
+      "pesquisador": "radar-lancamentos-nacionais"
+    },
+    {
+      "posicao": 10,
+      "slug": "balencyy-deixa-o-gremio-e-fica-livre-no-mercado",
+      "titulo": "balencyy deixa o Grêmio e fica livre no mercado",
+      "resumo": "Nathan \"balencyy\" Marques anunciou que está disponível para projetos em 2027 após o fim do contrato com o Grêmio. Ele havia se juntado ao clube em julho, depois de defender a ALZON.",
+      "tipo": "esports",
+      "escopo": "nacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PC"],
+      "tags": ["cs2", "gremio", "elenco"],
+      "dataFato": "2026-12-31",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "Dust2 Brasil",
+        "url": "https://www.dust2.com.br/noticias/81409/jogador-deixa-o-gremio-e-fica-livre-no-mercado",
+        "dominio": "dust2.com.br"
+      },
+      "fontesSecundarias": [],
+      "nota": 5.0,
+      "justificativa": "Movimentação nacional de menor porte. Entra pela cota Brasil.",
+      "pesquisador": "radar-esports"
+    }
+  ],
+  "tambemNoRadar": [
+    {
+      "slug": "dexter-anuncia-aposentadoria-do-cs2-competitivo",
+      "titulo": "dexter anuncia aposentadoria do CS2 competitivo",
+      "resumo": "O australiano Christopher \"dexter\" Nong, de 32 anos, anunciou a aposentadoria. Ex-capitão da MOUZ, Grayhound e fnatic, ele venceu a Flashpoint 2 e chegou à final da IEM Dallas 2023.",
+      "tipo": "esports",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PC"],
+      "tags": ["cs2", "aposentadoria"],
+      "dataFato": "2026-12-31",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "HLTV",
+        "url": "https://www.hltv.org/news/46335/dexter-announces-retirement",
+        "dominio": "hltv.org"
+      },
+      "fontesSecundarias": [],
+      "nota": 5.2,
+      "justificativa": "Veterano conhecido, mas de impacto limitado para o público brasileiro.",
+      "pesquisador": "radar-esports"
+    },
+    {
+      "slug": "sonic-racing-crossworlds-tera-ajuste-de-balanceamento-em-janeiro",
+      "titulo": "Sonic Racing: CrossWorlds terá ajuste de balanceamento em janeiro",
+      "resumo": "A Sega anunciou que vai ajustar o balanceamento dos Gadgets em janeiro de 2027, com mais mudanças em atualizações futuras. A decisão responde a comentários de jogadores, inclusive competidores do campeonato mundial.",
+      "tipo": "noticia",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["Switch", "Switch 2", "PC", "PS4", "PS5", "Xbox Series"],
+      "tags": ["sega", "sonic", "atualizacao"],
+      "dataFato": "2026-12-31",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "Nintendo Life",
+        "url": "https://www.nintendolife.com/news/2026/12/sonic-racing-crossworlds-balance-update-announced-for-january",
+        "dominio": "nintendolife.com"
+      },
+      "fontesSecundarias": [],
+      "nota": 4.6,
+      "justificativa": "Ainda sem data exata nem notas da atualização.",
+      "pesquisador": "radar-lancamentos-internacionais"
+    },
+    {
+      "slug": "melty-blood-twi-lumina-trailer-de-satsuki-yumizuka",
+      "titulo": "Melty Blood: Twi-Lumina ganha trailer de Satsuki Yumizuka e abertura animada",
+      "resumo": "A Aniplex divulgou um trailer de batalha com a personagem jogável Satsuki Yumizuka e a animação de abertura do jogo de luta. O lançamento está marcado para 22 de abril de 2027.",
+      "tipo": "lancamento",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PS5", "PS4", "Switch 2", "Switch", "Xbox One", "PC"],
+      "tags": ["melty-blood", "jogo-de-luta", "trailer"],
+      "dataFato": "2026-12-31",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/melty-blood-twi-lumina-satsuki-yumizuka-battle-trailer-opening-animation",
+        "dominio": "gematsu.com"
+      },
+      "fontesSecundarias": [],
+      "nota": 4.2,
+      "justificativa": "Trailer de interesse de nicho, sem anúncio novo de data.",
+      "pesquisador": "radar-lancamentos-internacionais"
+    }
+  ],
+  "descartados": [
+    {
+      "titulo": "PS Plus de janeiro de 2027 terá Ghost of Yōtei Legends e Kena",
+      "motivo": "Já publicado na edição de 2026-12-30, sem desdobramento novo."
+    },
+    {
+      "titulo": "HISEKKEN Studio abre campanha no Catarse para o metroidvania A Mata Cobra",
+      "motivo": "Já publicado na edição de 2026-12-30, sem desdobramento novo."
+    }
+  ]
+}
