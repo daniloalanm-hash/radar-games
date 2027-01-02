@@ -1,0 +1,444 @@
+{
+  "categoria": "games",
+  "data": "2027-01-01",
+  "geradoEm": "2027-01-01T21:00:00-03:00",
+  "janela": {
+    "inicio": "2026-12-31T21:00:00-03:00",
+    "fim": "2027-01-01T21:00:00-03:00"
+  },
+  "observacao": null,
+  "itens": [
+    {
+      "posicao": 1,
+      "slug": "cbs-passa-a-incidir-sobre-jogos-digitais-dlcs-e-assinaturas-no-brasil",
+      "titulo": "CBS passa a incidir sobre jogos digitais, DLCs e assinaturas no Brasil",
+      "resumo": "Com a reforma tributária, a CBS substitui PIS e Cofins a partir de 1º de janeiro de 2027, com alíquota de cerca de 10,4%, além de 0,1% de IBS em fase de teste, alcançando compras em lojas digitais. É a alíquota geral, sem imposto específico para games, e não há estimativa oficial de impacto nos preços finais.",
+      "tipo": "noticia",
+      "escopo": "nacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PC", "PS5", "Xbox Series"],
+      "tags": ["impostos", "reforma-tributaria", "lojas-digitais", "brasil"],
+      "dataFato": "2027-01-01",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "Jornal Diretriz",
+        "url": "https://jornaldiretriz.com.br/imposto-jogos-digitais-2027-cbs-steam-playstation/",
+        "dominio": "jornaldiretriz.com.br"
+      },
+      "fontesSecundarias": [
+        {
+          "nome": "Game Central",
+          "url": "https://gamecentral.com.br/post/reforma-tributaria-entra-em-nova-fase-em-2027-e-impacto-nos-precos-de-games-e-consoles-preocupa-jogadores",
+          "dominio": "gamecentral.com.br"
+        },
+        {
+          "nome": "MT24h",
+          "url": "https://mt24h.com.br/noticias/jogos-digitais-terao-nova-regra-de-impostos-em-2027-veja-o-que-muda-para-steam-playstation-e-xbox/",
+          "dominio": "mt24h.com.br"
+        }
+      ],
+      "nota": 9.0,
+      "justificativa": "Mudança tributária que entra em vigor no dia e afeta diretamente o consumidor e o mercado brasileiro.",
+      "pesquisador": "radar-empresas-nacionais"
+    },
+    {
+      "posicao": 2,
+      "slug": "skyblivion-ganha-data-de-lancamento-para-20-de-marco-de-2027",
+      "titulo": "Skyblivion, remake de fãs de Oblivion, ganha data para 20 de março de 2027",
+      "resumo": "A equipe voluntária TESRenewal anunciou que Skyblivion, recriação de Oblivion no motor de Skyrim, sai em 20 de março de 2027 para PC. O mod é gratuito e exige Skyrim Special Edition e Oblivion Game of the Year Edition Deluxe.",
+      "tipo": "lancamento",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PC"],
+      "tags": ["the-elder-scrolls", "mod", "remake", "data-de-lancamento"],
+      "dataFato": "2026-12-31",
+      "janelaEstendida": true,
+      "fonte": {
+        "nome": "KeenGamer",
+        "url": "https://www.keengamer.com/articles/news/skyblivion-launches-march-20-2027-with-a-massive-gameplay-showcase/",
+        "dominio": "keengamer.com"
+      },
+      "fontesSecundarias": [
+        {
+          "nome": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/the-elder-scrolls/its-happening-skyblivion-finally-has-a-release-date/",
+          "dominio": "pcgamer.com"
+        },
+        {
+          "nome": "Dexerto",
+          "url": "https://www.dexerto.com/gaming/skyblivion-gets-a-release-date-after-14-years-of-development-3441121/",
+          "dominio": "dexerto.com"
+        }
+      ],
+      "nota": 8.3,
+      "justificativa": "Projeto aguardado há mais de uma década e com data exata confirmada; não é um lançamento oficial da Bethesda.",
+      "pesquisador": "radar-lancamentos-internacionais"
+    },
+    {
+      "posicao": 3,
+      "slug": "gamers-club-e-ministerio-do-esporte-anunciam-volta-da-games-academy-com-fallen",
+      "titulo": "Gamers Club e Ministério do Esporte anunciam volta da Games Academy com FalleN",
+      "resumo": "A Gamers Club e o Ministério do Esporte anunciaram o retorno da Games Academy, criada em 2012, com participação de Gabriel \"FalleN\" Toledo. O programa prevê cursos online gratuitos e um circuito nacional amador, com metas de alcançar 100 mil jovens, capacitar 10 mil pessoas e inscrever mil competidores. As datas de inscrição e de início ainda não foram divulgadas.",
+      "tipo": "esports",
+      "escopo": "nacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PC"],
+      "tags": ["counter-strike", "fallen", "ministerio-do-esporte", "formacao"],
+      "dataFato": "2026-12-31",
+      "janelaEstendida": true,
+      "fonte": {
+        "nome": "Dust2 Brasil",
+        "url": "https://www.dust2.com.br/noticias/81470/games-academy-retorna-com-fallen-e-parceria-com-ministerio-do-esporte",
+        "dominio": "dust2.com.br"
+      },
+      "fontesSecundarias": [],
+      "nota": 8.0,
+      "justificativa": "Parceria com o governo federal e com FalleN, de forte apelo para o público brasileiro. O horário do anúncio em 31/12 não foi informado.",
+      "pesquisador": "radar-esports"
+    },
+    {
+      "posicao": 4,
+      "slug": "payday-3-fica-gratis-na-epic-games-store-ate-7-de-janeiro",
+      "titulo": "PAYDAY 3 fica de graça na Epic Games Store até 7 de janeiro",
+      "resumo": "A Epic Games Store passou a oferecer a edição base de PAYDAY 3 de graça para PC em 31 de dezembro. O resgate vai até 7 de janeiro, às 13h (horário de Brasília), e não inclui DLCs.",
+      "tipo": "noticia",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PC"],
+      "tags": ["payday-3", "epic-games-store", "jogo-gratis"],
+      "dataFato": "2026-12-31",
+      "janelaEstendida": true,
+      "fonte": {
+        "nome": "GameHall",
+        "url": "https://gamehall.com.br/payday-3-gratis-epic-games-store-janeiro-2027/",
+        "dominio": "gamehall.com.br"
+      },
+      "fontesSecundarias": [
+        {
+          "nome": "Flow Games",
+          "url": "https://flowgames.gg/payday-3-download-gratis-pc-na-epic-games-store/",
+          "dominio": "flowgames.gg"
+        }
+      ],
+      "nota": 7.6,
+      "justificativa": "Jogo conhecido de graça, com prazo ainda aberto e utilidade direta para o leitor.",
+      "pesquisador": "radar-lancamentos-nacionais"
+    },
+    {
+      "posicao": 5,
+      "slug": "mod-spt-de-escape-from-tarkov-vai-encerrar-apos-notificacao-da-battlestate",
+      "titulo": "Mod SPT, de Escape from Tarkov, vai encerrar após notificação da Battlestate",
+      "resumo": "A equipe do SPT, mod single-player de Tarkov, anunciou que encerrará o projeto após receber uma notificação extrajudicial da Battlestate Games, e o hub de mods The Forge fecha em 14 de janeiro. A equipe contesta as alegações, mas diz não ter como arcar com a disputa. Até 1º de janeiro, a Battlestate não havia se pronunciado.",
+      "tipo": "noticia",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PC"],
+      "tags": ["escape-from-tarkov", "battlestate-games", "mod", "disputa-legal"],
+      "dataFato": "2027-01-01",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "Inven Global",
+        "url": "https://www.invenglobal.com/articles/30699/escape-from-tarkov-players-rally-around-spt-as-single-player-mod-closes",
+        "dominio": "invenglobal.com"
+      },
+      "fontesSecundarias": [
+        {
+          "nome": "Notebookcheck",
+          "url": "https://www.notebookcheck.net/Popular-Escape-from-Tarkov-single-player-mod-is-shutting-down-as-team-cites-cease-and-desist-letter.1494362.0.html",
+          "dominio": "notebookcheck.net"
+        }
+      ],
+      "nota": 7.3,
+      "justificativa": "Disputa entre desenvolvedora e comunidade de mods, com prazo definido para o fechamento.",
+      "pesquisador": "radar-empresas-internacionais"
+    },
+    {
+      "posicao": 6,
+      "slug": "nagoshi-fala-pela-primeira-vez-sobre-o-fechamento-do-nagoshi-studio",
+      "titulo": "Nagoshi fala pela primeira vez sobre o fechamento do seu estúdio",
+      "resumo": "Em uma live da Famitsu na semana anterior, Toshihiro Nagoshi, criador de Like a Dragon, pediu desculpas por não entregar Gang of Dragon e disse que a equipe tinha uma versão alpha pronta. Ele afirmou que vai atuar como freelancer. O estúdio, bancado pela NetEase, fechou após o corte de financiamento.",
+      "tipo": "noticia",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": [],
+      "tags": ["nagoshi-studio", "netease", "gang-of-dragon", "fechamento-de-estudio"],
+      "dataFato": "2027-01-01",
+      "janelaEstendida": true,
+      "fonte": {
+        "nome": "Video Games Chronicle",
+        "url": "https://www.videogameschronicle.com/news/toshihiro-nagoshi-breaks-silence-after-seeing-his-studio-closed/",
+        "dominio": "videogameschronicle.com"
+      },
+      "fontesSecundarias": [
+        {
+          "nome": "Automaton",
+          "url": "https://automaton-media.com/en/news/nagoshi-studio-had-gang-of-dragon-alpha-version-ready-right-before-its-closure-toshihiro-nagoshi-reveals-i-wanted-to-see-it-through-to-the-end/",
+          "dominio": "automaton-media.com"
+        }
+      ],
+      "nota": 7.1,
+      "justificativa": "Nome de peso e primeira manifestação sobre o fechamento, mas a live é anterior à janela e só a repercussão é do dia.",
+      "pesquisador": "radar-empresas-internacionais"
+    },
+    {
+      "posicao": 7,
+      "slug": "analista-estima-que-gta-6-passou-de-65-milhoes-de-copias-vendidas",
+      "titulo": "Analista estima que GTA 6 passou de 65 milhões de cópias vendidas",
+      "resumo": "Uma estimativa de analista de mercado indica que GTA 6 já vendeu mais de 65 milhões de cópias. O número não foi confirmado pela Rockstar nem pela Take-Two.",
+      "tipo": "noticia",
+      "escopo": "internacional",
+      "confiabilidade": "rumor",
+      "plataformas": [],
+      "tags": ["gta-6", "rockstar", "take-two", "vendas"],
+      "dataFato": "2026-12-31",
+      "janelaEstendida": true,
+      "fonte": {
+        "nome": "Skip the Critics",
+        "url": "https://skipthecritics.com/news/analyst-estimates-gta-6-has-sold-over-65-million-copies",
+        "dominio": "skipthecritics.com"
+      },
+      "fontesSecundarias": [],
+      "nota": 6.8,
+      "justificativa": "Interesse muito alto, mas é estimativa de terceiros com fonte agregadora. Os links da Eurogamer e da TweakTown não puderam ser conferidos e foram removidos.",
+      "pesquisador": "radar-empresas-internacionais"
+    },
+    {
+      "posicao": 8,
+      "slug": "os-jogos-brasileiros-previstos-para-2027",
+      "titulo": "Os jogos brasileiros previstos para 2027",
+      "resumo": "Levantamento do Canaltech reúne nove produções nacionais previstas para 2027, entre elas Sky Dust, 171 (com a versão 1.0), Arida 2, Changer Seven e Amara. A lista também inclui Neverway, Black Sailors, Obscurium e Alia Domus, este previsto para fevereiro.",
+      "tipo": "noticia",
+      "escopo": "nacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PC", "Switch", "Switch 2", "Xbox"],
+      "tags": ["jogos-brasileiros", "indie", "2027"],
+      "dataFato": "2026-12-31",
+      "janelaEstendida": true,
+      "fonte": {
+        "nome": "Canaltech",
+        "url": "https://canaltech.com.br/games/jogos-brasileiros-mais-esperados-para-2027/",
+        "dominio": "canaltech.com.br"
+      },
+      "fontesSecundarias": [],
+      "nota": 6.0,
+      "justificativa": "Panorama útil da produção nacional, mas é uma compilação sem anúncio novo.",
+      "pesquisador": "radar-empresas-nacionais"
+    },
+    {
+      "posicao": 9,
+      "slug": "big-traz-jboen-de-volta-e-coloca-gr1ks-na-reserva",
+      "titulo": "BIG traz JBOEN de volta como AWPer e coloca gr1ks na reserva",
+      "resumo": "Jason \"JBOEN\" Boe Nielsen volta à BIG após o empréstimo à FaZe e assume a posição de AWPer no lugar de Gleb \"gr1ks\" Gazin no time titular de CS2. A estreia será na seletiva europeia da BLAST Bounty.",
+      "tipo": "esports",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PC"],
+      "tags": ["cs2", "big", "transferencia"],
+      "dataFato": "2027-01-01",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "HLTV",
+        "url": "https://www.hltv.org/news/46340/jboen-returns-to-big-to-replace-gr1ks",
+        "dominio": "hltv.org"
+      },
+      "fontesSecundarias": [
+        {
+          "nome": "Dust2 Brasil",
+          "url": "https://www.dust2.com.br/noticias/81475/gr1ks-vai-para-reserva-e-jboen-retorna-para-big",
+          "dominio": "dust2.com.br"
+        }
+      ],
+      "nota": 5.6,
+      "justificativa": "Mudança de elenco confirmada e dentro da janela em uma organização tradicional do CS.",
+      "pesquisador": "radar-esports"
+    },
+    {
+      "posicao": 10,
+      "slug": "bounty-hunters-anuncia-elenco-de-cs2-para-2027",
+      "titulo": "Bounty Hunters anuncia elenco de CS2 para 2027",
+      "resumo": "A equipe brasileira anunciou neozix (IGL), zock9 (AWP), Lacerda, Deadzin e rw, com DFX como treinador.",
+      "tipo": "esports",
+      "escopo": "nacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PC"],
+      "tags": ["cs2", "bounty-hunters", "elenco"],
+      "dataFato": "2026-12-31",
+      "janelaEstendida": true,
+      "fonte": {
+        "nome": "Dust2 Brasil",
+        "url": "https://www.dust2.com.br/noticias/81468/bounty-hunters-anuncia-elenco-para-2027",
+        "dominio": "dust2.com.br"
+      },
+      "fontesSecundarias": [],
+      "nota": 5.3,
+      "justificativa": "Elenco nacional completo para a temporada, com alcance restrito ao público de CS.",
+      "pesquisador": "radar-esports"
+    }
+  ],
+  "tambemNoRadar": [
+    {
+      "slug": "b1t-e-eleito-o-11-melhor-jogador-de-cs2-de-2026-pela-hltv",
+      "titulo": "b1t é eleito o 11º melhor jogador de CS2 de 2026 pela HLTV",
+      "resumo": "A HLTV colocou b1t, da NAVI, na 11ª posição do Top 20 de 2026, sua quinta aparição na lista. No ano, a NAVI venceu a ESL Pro League S23 e a IEM Atlanta e foi vice do PGL Major Singapore.",
+      "tipo": "esports",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PC"],
+      "tags": ["cs2", "navi", "hltv", "premiacao"],
+      "dataFato": "2027-01-01",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "HLTV",
+        "url": "https://www.hltv.org/news/46341/top-20-players-of-2026-b1t-11",
+        "dominio": "hltv.org"
+      },
+      "fontesSecundarias": [
+        {
+          "nome": "Dust2 Brasil",
+          "url": "https://www.dust2.com.br/noticias/81473/b1t-e-eleito-o-11-melhor-jogador-do-mundo-em-2026",
+          "dominio": "dust2.com.br"
+        }
+      ],
+      "nota": 5.0,
+      "justificativa": "É só uma das posições do ranking anual, ainda fora do top 10.",
+      "pesquisador": "radar-esports"
+    },
+    {
+      "slug": "promocao-de-fim-de-ano-da-steam-tem-jogos-por-menos-de-r-60",
+      "titulo": "Promoção de fim de ano da Steam tem jogos por menos de R$ 60 até 4 de janeiro",
+      "resumo": "O Flow Games listou 15 ofertas da promoção de fim de ano da Steam, válida até 4 de janeiro. Entre os preços estão Resident Evil 4 por R$ 42,25, Hades 2 por R$ 53,39 e It Takes Two por R$ 39,80.",
+      "tipo": "noticia",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PC"],
+      "tags": ["steam", "promocao"],
+      "dataFato": "2027-01-01",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "Flow Games",
+        "url": "https://flowgames.gg/ofertas-da-steam-veja-15-jogos-por-menos-de-r-60/",
+        "dominio": "flowgames.gg"
+      },
+      "fontesSecundarias": [],
+      "nota": 4.8,
+      "justificativa": "Útil ao consumidor, mas a promoção começou antes da janela.",
+      "pesquisador": "radar-lancamentos-nacionais"
+    },
+    {
+      "slug": "melty-blood-twi-lumina-ganha-abertura-animada-e-trailer-de-satsuki",
+      "titulo": "Melty Blood: Twi-Lumina ganha abertura animada e trailer de Satsuki Yumizuka",
+      "resumo": "Aniplex e French-Bread divulgaram a abertura animada e um trailer da personagem jogável Satsuki Yumizuka. O jogo de luta está previsto para 22 de abril de 2027.",
+      "tipo": "lancamento",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PS5", "PS4", "Switch 2", "Switch", "Xbox One", "PC"],
+      "tags": ["melty-blood", "jogo-de-luta", "trailer"],
+      "dataFato": "2026-12-31",
+      "janelaEstendida": true,
+      "fonte": {
+        "nome": "Gematsu",
+        "url": "https://www.gematsu.com/2026/12/melty-blood-twi-lumina-satsuki-yumizuka-battle-trailer-opening-animation",
+        "dominio": "gematsu.com"
+      },
+      "fontesSecundarias": [
+        {
+          "nome": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2027/01/video-melty-blood-twi-lumina-official-opening-animation-unveiled",
+          "dominio": "nintendolife.com"
+        }
+      ],
+      "nota": 4.6,
+      "justificativa": "Material promocional de franquia de nicho, sem grande novidade.",
+      "pesquisador": "radar-lancamentos-internacionais"
+    },
+    {
+      "slug": "the-new-denpa-men-tera-versao-offline-apos-o-fim-do-servico",
+      "titulo": "The New Denpa Men terá versão offline após o fim do serviço",
+      "resumo": "A Heartbeat desenvolve uma versão offline do RPG free-to-play, após o encerramento do serviço online em dezembro. Os dados salvos não serão transferidos, e não há data nem preço.",
+      "tipo": "noticia",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": [],
+      "tags": ["preservacao", "jogo-como-servico", "rpg"],
+      "dataFato": "2027-01-01",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "Nintendo Life",
+        "url": "https://www.nintendolife.com/news/2027/01/switch-1-and-2-f2p-the-new-denpa-men-is-getting-an-offline-version",
+        "dominio": "nintendolife.com"
+      },
+      "fontesSecundarias": [
+        {
+          "nome": "Nintendo Everything",
+          "url": "http://nintendoeverything.com/the-new-denpa-men-getting-offline-release/",
+          "dominio": "nintendoeverything.com"
+        }
+      ],
+      "nota": 4.5,
+      "justificativa": "Interesse de nicho, ainda que relevante para a preservação de jogos.",
+      "pesquisador": "radar-lancamentos-internacionais"
+    },
+    {
+      "slug": "fear-renova-contrato-com-a-fnatic",
+      "titulo": "fEAR renova contrato com a fnatic",
+      "resumo": "Rodion \"fEAR\" Smyk renovou com a fnatic para a temporada de CS2, sem duração divulgada. A renovação ocorre após a organização passar por administração judicial e mudar de donos.",
+      "tipo": "esports",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PC"],
+      "tags": ["cs2", "fnatic", "contrato"],
+      "dataFato": "2027-01-01",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "HLTV",
+        "url": "https://www.hltv.org/news/46339/fear-renews-deal-at-fnatic",
+        "dominio": "hltv.org"
+      },
+      "fontesSecundarias": [],
+      "nota": 4.0,
+      "justificativa": "Renovação de um único jogador, com impacto limitado.",
+      "pesquisador": "radar-esports"
+    },
+    {
+      "slug": "neon-null-bullet-hell-cooperativo-tera-vozes-e-legendas-em-pt-br",
+      "titulo": "Neon Null, bullet hell cooperativo, terá interface, vozes e legendas em PT-BR",
+      "resumo": "O roguelite de naves da Warsong Studios, para até quatro jogadores, lista na Steam o português do Brasil em interface, áudio e legendas. Ainda não há data nem preço, e o estúdio informa ter usado IA generativa em parte do conteúdo.",
+      "tipo": "noticia",
+      "escopo": "internacional",
+      "confiabilidade": "confirmado",
+      "plataformas": ["PC"],
+      "tags": ["indie", "localizacao", "pt-br"],
+      "dataFato": "2027-01-01",
+      "janelaEstendida": false,
+      "fonte": {
+        "nome": "Steam",
+        "url": "https://store.steampowered.com/app/4366350/Neon_Null/?l=brazilian",
+        "dominio": "store.steampowered.com"
+      },
+      "fontesSecundarias": [
+        {
+          "nome": "GameHall",
+          "url": "https://gamehall.com.br/neon-null-steam-bullet-hell-cooperativo/",
+          "dominio": "gamehall.com.br"
+        }
+      ],
+      "nota": 3.5,
+      "justificativa": "Indie pequeno e sem data de lançamento.",
+      "pesquisador": "radar-lancamentos-nacionais"
+    }
+  ],
+  "descartados": [
+    {
+      "titulo": "Nuuvem oferece jogos da Capcom para PC com até 88% de desconto",
+      "motivo": "Promoção comercial de baixo peso jornalístico, sem data de encerramento."
+    },
+    {
+      "titulo": "Qureate confirma Splash Girls para 2027 no Switch e PC",
+      "motivo": "Relevância baixa: atualização de título de nicho."
+    },
+    {
+      "titulo": "splawik deixa o comando técnico da Wildcard",
+      "motivo": "Relevância baixa: saída de treinador em equipe de porte médio."
+    }
+  ]
+}
